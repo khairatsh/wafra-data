@@ -107,5 +107,19 @@
       "dept_personalcare"
     ],
     "featuredInCat": true
+  },
+  {
+    "storeId": "kazyonmarket",
+    "storeNameAr": "كازيون ماركت",
+    "storeNameEn": "Kazyon Market",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8SbgGp3YUPi1g8QYUlnhcj4wgfwW7Jm7Cja-0hlEWDJr3ETMwVDPXAC_P&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_supermarket",
+    "departmentIds": [
+      "dept_grocery",
+      "dept_fresh",
+      "dept_frozen",
+      "dept_personalcare"
+    ]
   }
 ]
