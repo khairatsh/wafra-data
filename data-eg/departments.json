@@ -56,11 +56,19 @@
     "active": true
   },
   {
+    "departmentId": "dept_pastry",
+    "departmentNameAr": "حلويات شرقية وغربية",
+    "departmentNameEn": "Pastry",
+    "icon": "🍰",
+    "sortOrder": 8,
+    "active": true
+  },
+  {
     "departmentId": "dept_fastfood",
     "departmentNameAr": "الوجبات السريعة",
     "departmentNameEn": "Fast Food",
     "icon": "🍔",
-    "sortOrder": 8,
+    "sortOrder": 9,
     "active": true
   },
   {
@@ -80,5 +88,35 @@
     "departmentNameAr": "أجهزة كهربائية",
     "departmentNameEn": "Appliances",
     "icon": "🔌"
+  },
+  {
+    "departmentId": "department_chickenstore",
+    "departmentNameAr": "محلات الدواجن",
+    "departmentNameEn": "Poultary Stores",
+    "icon": "🐔"
+  },
+  {
+    "departmentId": "department_fruit&vegetablesStore",
+    "departmentNameAr": "الخضار والفاكهة",
+    "departmentNameEn": "Fruits & Vegetables",
+    "icon": "🍎"
+  },
+  {
+    "departmentId": "department_butchers",
+    "departmentNameAr": "جزارة",
+    "departmentNameEn": "Butcher's",
+    "icon": "🥩"
+  },
+  {
+    "departmentId": "department_fish",
+    "departmentNameAr": "أسماك",
+    "departmentNameEn": "Fish",
+    "icon": "🐟"
+  },
+  {
+    "departmentId": "department_pastrystores",
+    "departmentNameAr": "حلويات",
+    "departmentNameEn": "Pastry",
+    "icon": "🍰"
   }
 ]

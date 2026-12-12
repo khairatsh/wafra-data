@@ -120,6 +120,251 @@
       "dept_fresh",
       "dept_frozen",
       "dept_personalcare"
-    ]
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "zahranmarket",
+    "storeNameAr": "زهران ماركت",
+    "storeNameEn": "Zahran Market",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8glLaHtit7eqlQ3NoUw-mqpJScSaPtpNKe1Z3_1uyL1pgY_wC7nuC6ig&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_supermarket",
+    "departmentIds": [
+      "dept_grocery",
+      "dept_fresh",
+      "dept_frozen",
+      "dept_personalcare"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "farkhahanem",
+    "storeNameAr": "فرخة هانم للدواجن",
+    "storeNameEn": "Farkha Hanem Poultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFFgAGt_U0G3-NhlyONhTNW4jDwPaK2UhALWCAvOueQwCTZhOq_U0X_CU&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_chickenstore",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "eletewi",
+    "storeNameAr": "العطيوي للدواجن",
+    "storeNameEn": "El Etewei Poultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSEvOfzJvniP5oX5QG5tZNH20cBZ342C-mhDTyYOVeNwgPl9p1gs8-Lqg&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_chickenstore",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "abufadi",
+    "storeNameAr": "أبو فادي للدواجن",
+    "storeNameEn": "Abu Fadi Poultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3KKg4yR7Ku-Vumr67aP2s3RRwExwV0Cm6N9oF8Z66YvasmOXKugmB-rI&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_chickenstore",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "almohandes",
+    "storeNameAr": "المهندس للدواجن",
+    "storeNameEn": "Al Mohandes Poultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8HVof5gbPd7xK6MI0Vd1nP_1g3HBgxYJKKrLaBtHw4JZB4GdvRNQNkCDW&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_chickenstore",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "elmowafystore",
+    "storeNameAr": "الموافي ستور",
+    "storeNameEn": "Elmowafy Store",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiNfH4ogSmVf7iWdtsMnNlOtNTIQDpqejNgTTmPfAyN2s-mu3PP2QtxeY&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_appliancestore",
+    "departmentIds": [
+      "dept_electronics",
+      "dept_home_appliances"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "albdellatifaltarshoubi",
+    "storeNameAr": "صيدليات ال عبد اللطيف الطرشوبي",
+    "storeNameEn": "Al Abdellatif Altarshouby Pharmacy",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQztFdMrfp9XI1bIm70wOuDNr4sJmxgXrZ4SrkguN4TagkqqZhnWxKwgfWC&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_pharmacy",
+    "departmentIds": [
+      "dept_personalcare"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "elbialypharmacy",
+    "storeNameAr": "صيدلية البيلي",
+    "storeNameEn": "El Bialy Pharmacy",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKD-dgeJvwIpzX444SpWTlB1wRvGC2duZUDxfZK8ydjJ1LovKqan6CQzPT&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_pharmacy",
+    "departmentIds": [
+      "dept_personalcare"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "aswaqaljohr",
+    "storeNameAr": "أسواق الجحر",
+    "storeNameEn": "El Johr Market",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSifFZIQgiKxXHKt9YYpoOUp1cWn1kdtnv07fmdO1j47vlzQDVLyFdzcFWC&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fruit&vegetablesStore",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "aleilamarket",
+    "storeNameAr": "أسواق العيلة",
+    "storeNameEn": "Al Eila Market",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHq00sNLh0d8eoRxuA8JdbP5ApWN5i56FKUt4BYpmWrQ&s",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fruit&vegetablesStore",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "abualibutcher's",
+    "storeNameAr": "جزارة أبو علي",
+    "storeNameEn": "Abu Ali Butcher's",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMTQRGyQ3I7ReTQMavJf6M8139pJiDmaOydZg-Pwprj6dMWeD23_RcUnk&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_butchers",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "almashadbutcher's",
+    "storeNameAr": "جزارة المشد",
+    "storeNameEn": "Al Mashad Butcher's",
+    "imageUrl": "https://scontent.fruh4-4.fna.fbcdn.net/v/t39.30808-6/854623969_122111933415491066_5729041818000907554_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=0Avl6gI18fAQ7kNvwG221LL&_nc_oc=AdoILFGy_hr8GtQdY1ilAAZEKuao94HAyFQ3cXXSToA8FT8z0LgfO7-GGtGnw-WpdOyJEZAevChAhnWHqAj1tWsw&_nc_zt=23&_nc_ht=scontent.fruh4-4.fna&_nc_gid=HahXNh9tnuIgzc6b2F5ruw&_nc_ss=723a8&oh=00_AQXvFREw2_affXCA_waPWic3HXv6DUgFhHvH-HWb0Vykew&oe=6B1DFA75",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_butchers",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "beefmarket",
+    "storeNameAr": "بيف ماركت",
+    "storeNameEn": "Beef Market",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKgyoEWHU9AKxNfIbiXW1HMhSTiYaRUnaXrUd-iWog9A&s",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_butchers",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "khaledbutcher's",
+    "storeNameAr": "جزارة خالد",
+    "storeNameEn": "Khaled Butcher's",
+    "imageUrl": "https://scontent.fruh4-4.fna.fbcdn.net/v/t39.30808-6/858441249_1652506599568652_6567805833802595627_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=VwFcJPIU1dYQ7kNvwEqEEQc&_nc_oc=AdqDkmb-RrQyMTXyW01mnpcUf0FbtFmeSzF8IPQzCmuBsYDsuYrBv_mTobcUzFtuDoCCkG11a3UVjY3X1LF-wTAJ&_nc_zt=23&_nc_ht=scontent.fruh4-4.fna&_nc_gid=2g6C5Ck8mq7XLJ7dXsN4oQ&_nc_ss=723a8&oh=00_AQVvq1tYV9aB6e2Cq32Neu4PWduN_K3emvHNcc5yjILb2w&oe=6B1DFD38",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_butchers",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "abunageibfish-newdamietta",
+    "storeNameAr": "أسماك أبو نجيب",
+    "storeNameEn": "Abu Nageib Fish",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KcHCLcWMZhS7VIuJugMDn4oCtI7fFfY7uNwXeYntUU7Sc06y7_ZWYrE&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fish",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "elsehrawyfish-newdamietta",
+    "storeNameAr": "أسماك السحراوي",
+    "storeNameEn": "El Sehrawy Fish",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmmPfU1iNp-ESLhD5clqJA4GYkmCeaulrOmh2ucR_Mlrl7okW0rBgMfrJm&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fish",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "topfish-newdamietta",
+    "storeNameAr": "توب فيش",
+    "storeNameEn": "Top Fish",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL9OQixmKitd-0mU_r8XMEao5iAdE8pEVhz4ERN1_2DBJswHWIvbIko6pf&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fish",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "khaledpastry-newdamietta",
+    "storeNameAr": "حلواني خالد",
+    "storeNameEn": "Khaled Pastry",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKmJea3T5MHUgL6GtdS6FkOsu9sXCjVU1c5CRv5ynRJhu0dhzBojk99_Q&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_pastrystores",
+    "departmentIds": [
+      "dept_pastry"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "algamalpastry-newdamietta",
+    "storeNameAr": "حلواني الجمل ركن النيل",
+    "storeNameEn": "Al Gamal Rokn El Nil Pastry",
+    "imageUrl": "https://algamal.shop/wp-content/uploads/2024/08/cropped-logo.png",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_pastrystores",
+    "departmentIds": [
+      "dept_pastry"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "elbadrypastry-newdamietta",
+    "storeNameAr": "حلواني البدري",
+    "storeNameEn": "El Badry pastry",
+    "imageUrl": "https://elbadrypastry.com/wp-content/uploads/2025/02/logo2025-600x326.png",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_pastrystores",
+    "departmentIds": [
+      "dept_pastry"
+    ],
+    "featuredInCat": true
   }
 ]

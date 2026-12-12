@@ -1,31 +1,45 @@
 [
   {
-    "categoryId": "cat_rice",
-    "categoryNameAr": "أرز",
-    "categoryNameEn": "Rice",
-    "departmentId": "dept_grocery",
-    "icon": "🍚"
+    "categoryId": "cat_airconditiones",
+    "categoryNameAr": "أجهزة التكييف",
+    "categoryNameEn": "Air Conditioners",
+    "departmentId": "dept_home_appliances",
+    "icon": "🥶"
   },
   {
-    "categoryId": "cat_vegoil",
-    "categoryNameAr": "زيوت نباتية",
-    "categoryNameEn": "Vegetable Oils",
-    "departmentId": "dept_grocery",
-    "icon": "🌻"
+    "categoryId": "cat_bedroom",
+    "categoryNameAr": "غرف النوم",
+    "categoryNameEn": "Bedroom",
+    "departmentId": "dept_furniture",
+    "icon": "🛏️"
   },
   {
-    "categoryId": "cat_oliveoil",
-    "categoryNameAr": "زيوت زيتون",
-    "categoryNameEn": "Olive Oils",
+    "categoryId": "cat_beverages",
+    "categoryNameAr": "المشروبات",
+    "categoryNameEn": "Beverages",
     "departmentId": "dept_grocery",
-    "icon": "🫒"
+    "icon": "🧋"
   },
   {
-    "categoryId": "cat_kitchenstaples",
-    "categoryNameAr": "أساسيات الطبخ",
-    "categoryNameEn": "Kitchen Staples",
+    "categoryId": "cat_body&bath",
+    "categoryNameAr": "العناية بالجسم والاستحمام",
+    "categoryNameEn": "Body & Bath",
+    "departmentId": "dept_personalcare",
+    "icon": "🛁"
+  },
+  {
+    "categoryId": "cat_cleaning",
+    "categoryNameAr": "المنظفات والمنتجات المنزلية",
+    "categoryNameEn": "Household & Cleaning",
     "departmentId": "dept_grocery",
-    "icon": "🍲"
+    "icon": "🧴"
+  },
+  {
+    "categoryId": "cat_computers",
+    "categoryNameAr": "الكمبيوتر واللابتوب",
+    "categoryNameEn": "Laptops & Computers",
+    "departmentId": "dept_electronics",
+    "icon": "💻"
   },
   {
     "categoryId": "cat_dairies",
@@ -42,53 +56,18 @@
     "icon": "🥚"
   },
   {
-    "categoryId": "cat_cleaning",
-    "categoryNameAr": "المنظفات والمنتجات المنزلية",
-    "categoryNameEn": "Household & Cleaning",
-    "departmentId": "dept_grocery",
-    "icon": "🧴"
+    "categoryId": "cat_feminine&babycare",
+    "categoryNameAr": "العناية النسائية والطفل",
+    "categoryNameEn": "Feminine & Baby Care",
+    "departmentId": "dept_personalcare",
+    "icon": "🌸"
   },
   {
-    "categoryId": "cat_beverages",
-    "categoryNameAr": "المشروبات",
-    "categoryNameEn": "Beverages",
-    "departmentId": "dept_grocery",
-    "icon": "🧋"
-  },
-  {
-    "categoryId": "cat_sweets",
-    "categoryNameAr": "الوجبات الخفيفة",
-    "categoryNameEn": "Snacks & Sweets",
-    "departmentId": "dept_grocery",
-    "icon": "🍿"
-  },
-  {
-    "categoryId": "cat_freshvegetables",
-    "categoryNameAr": "الخضروات الطازجة",
-    "categoryNameEn": "Fresh Vegetables",
-    "departmentId": "dept_fresh",
-    "icon": "🥬"
-  },
-  {
-    "categoryId": "cat_freshfruits",
-    "categoryNameAr": "الفواكه الطازجة",
-    "categoryNameEn": "Fresh Fruits",
-    "departmentId": "dept_fresh",
-    "icon": "🍎"
-  },
-  {
-    "categoryId": "cat_freshpoultary",
-    "categoryNameAr": "الدواجن الطازجة",
-    "categoryNameEn": "Fresh Poultary",
-    "departmentId": "dept_fresh",
-    "icon": "🐔"
-  },
-  {
-    "categoryId": "cat_freshmeat",
-    "categoryNameAr": "اللحوم الطازجة",
-    "categoryNameEn": "Fresh Meat",
-    "departmentId": "dept_fresh",
-    "icon": "🍖"
+    "categoryId": "cat_frenshfries",
+    "categoryNameAr": "البطاطس المجمدة",
+    "categoryNameEn": "Frensh Fries",
+    "departmentId": "dept_frozen",
+    "icon": "🦐"
   },
   {
     "categoryId": "cat_freshfish",
@@ -98,11 +77,46 @@
     "icon": "🐟"
   },
   {
+    "categoryId": "cat_freshfruits",
+    "categoryNameAr": "الفواكه الطازجة",
+    "categoryNameEn": "Fresh Fruits",
+    "departmentId": "dept_fresh",
+    "icon": "🍎"
+  },
+  {
+    "categoryId": "cat_freshmeat",
+    "categoryNameAr": "اللحوم الطازجة",
+    "categoryNameEn": "Fresh Meat",
+    "departmentId": "dept_fresh",
+    "icon": "🍖"
+  },
+  {
+    "categoryId": "cat_freshpoultary",
+    "categoryNameAr": "الدواجن الطازجة",
+    "categoryNameEn": "Fresh Poultary",
+    "departmentId": "dept_fresh",
+    "icon": "🐔"
+  },
+  {
+    "categoryId": "cat_freshvegetables",
+    "categoryNameAr": "الخضروات الطازجة",
+    "categoryNameEn": "Fresh Vegetables",
+    "departmentId": "dept_fresh",
+    "icon": "🥬"
+  },
+  {
     "categoryId": "cat_frozenchicken",
     "categoryNameAr": "الدواجن المجمدة",
     "categoryNameEn": "Frozen Chicken",
     "departmentId": "dept_frozen",
     "icon": "🍗"
+  },
+  {
+    "categoryId": "cat_frozenfish",
+    "categoryNameAr": "الأسماك المجمدة",
+    "categoryNameEn": "Frozen Fish",
+    "departmentId": "dept_frozen",
+    "icon": "🦐"
   },
   {
     "categoryId": "cat_frozenmeat",
@@ -119,20 +133,6 @@
     "icon": "🫛"
   },
   {
-    "categoryId": "cat_frozenfish",
-    "categoryNameAr": "الأسماك المجمدة",
-    "categoryNameEn": "Frozen Fish",
-    "departmentId": "dept_frozen",
-    "icon": "🦐"
-  },
-  {
-    "categoryId": "cat_frenshfries",
-    "categoryNameAr": "البطاطس المجمدة",
-    "categoryNameEn": "Frensh Fries",
-    "departmentId": "dept_frozen",
-    "icon": "🦐"
-  },
-  {
     "categoryId": "cat_haircare",
     "categoryNameAr": "العناية بالشعر",
     "categoryNameEn": "Hair Care",
@@ -140,74 +140,11 @@
     "icon": "🧴"
   },
   {
-    "categoryId": "cat_body&bath",
-    "categoryNameAr": "العناية بالجسم والاستحمام",
-    "categoryNameEn": "Body & Bath",
-    "departmentId": "dept_personalcare",
-    "icon": "🛁"
-  },
-  {
-    "categoryId": "cat_oralcare",
-    "categoryNameAr": "العناية بالفم والأسنان",
-    "categoryNameEn": "Oral Care",
-    "departmentId": "dept_personalcare",
-    "icon": "🪥"
-  },
-  {
-    "categoryId": "cat_feminine&babycare",
-    "categoryNameAr": "العناية النسائية والطفل",
-    "categoryNameEn": "Feminine & Baby Care",
-    "departmentId": "dept_personalcare",
-    "icon": "🌸"
-  },
-  {
-    "categoryId": "cat_shaving&grooming",
-    "categoryNameAr": "الحلاقة وأجهزة العناية",
-    "categoryNameEn": "Shaving & Grooming",
-    "departmentId": "dept_personalcare",
-    "icon": "🪒"
-  },
-  {
-    "categoryId": "cat_phones",
-    "categoryNameAr": "الهواتف والأجهزة اللوحية",
-    "categoryNameEn": "Smartphones & Tablets",
-    "departmentId": "dept_electronics",
-    "icon": "📱"
-  },
-  {
-    "categoryId": "cat_computers",
-    "categoryNameAr": "الكمبيوتر واللابتوب",
-    "categoryNameEn": "Laptops & Computers",
-    "departmentId": "dept_electronics",
-    "icon": "💻"
-  },
-  {
-    "categoryId": "cat_tv&audio",
-    "categoryNameAr": "التلفزيونات والصوتيات",
-    "categoryNameEn": "TVs & Audio",
-    "departmentId": "dept_electronics",
-    "icon": "📺"
-  },
-  {
-    "categoryId": "cat_majorappliances",
-    "categoryNameAr": "الأجهزة الكبيرة",
-    "categoryNameEn": "Major Appliances",
-    "departmentId": "dept_home_appliances",
-    "icon": "🔌"
-  },
-  {
-    "categoryId": "cat_airconditiones",
-    "categoryNameAr": "أجهزة التكييف",
-    "categoryNameEn": "Air Conditioners",
-    "departmentId": "dept_home_appliances",
-    "icon": "🥶"
-  },
-  {
-    "categoryId": "cat_smallappliances",
-    "categoryNameAr": "الأجهزة الصغيرة",
-    "categoryNameEn": "Small Appliances",
-    "departmentId": "dept_home_appliances",
-    "icon": "🔦"
+    "categoryId": "cat_kitchenstaples",
+    "categoryNameAr": "أساسيات الطبخ",
+    "categoryNameEn": "Kitchen Staples",
+    "departmentId": "dept_grocery",
+    "icon": "🍲"
   },
   {
     "categoryId": "cat_livingroom",
@@ -217,11 +154,11 @@
     "icon": "🛋️"
   },
   {
-    "categoryId": "cat_bedroom",
-    "categoryNameAr": "غرف النوم",
-    "categoryNameEn": "Bedroom",
-    "departmentId": "dept_furniture",
-    "icon": "🛏️"
+    "categoryId": "cat_majorappliances",
+    "categoryNameAr": "الأجهزة الكبيرة",
+    "categoryNameEn": "Major Appliances",
+    "departmentId": "dept_home_appliances",
+    "icon": "🔌"
   },
   {
     "categoryId": "cat_mattresses",
@@ -236,6 +173,76 @@
     "categoryNameEn": "Dining & Office",
     "departmentId": "dept_furniture",
     "icon": "🪑"
+  },
+  {
+    "categoryId": "cat_oliveoil",
+    "categoryNameAr": "زيوت زيتون",
+    "categoryNameEn": "Olive Oils",
+    "departmentId": "dept_grocery",
+    "icon": "🫒"
+  },
+  {
+    "categoryId": "cat_oralcare",
+    "categoryNameAr": "العناية بالفم والأسنان",
+    "categoryNameEn": "Oral Care",
+    "departmentId": "dept_personalcare",
+    "icon": "🪥"
+  },
+  {
+    "categoryId": "cat_phones",
+    "categoryNameAr": "الهواتف والأجهزة اللوحية",
+    "categoryNameEn": "Smartphones & Tablets",
+    "departmentId": "dept_electronics",
+    "icon": "📱"
+  },
+  {
+    "categoryId": "cat_rice",
+    "categoryNameAr": "أرز",
+    "categoryNameEn": "Rice",
+    "departmentId": "dept_grocery",
+    "icon": "🍚"
+  },
+  {
+    "categoryId": "cat_shaving&grooming",
+    "categoryNameAr": "الحلاقة وأجهزة العناية",
+    "categoryNameEn": "Shaving & Grooming",
+    "departmentId": "dept_personalcare",
+    "icon": "🪒"
+  },
+  {
+    "categoryId": "cat_smallappliances",
+    "categoryNameAr": "الأجهزة الصغيرة",
+    "categoryNameEn": "Small Appliances",
+    "departmentId": "dept_home_appliances",
+    "icon": "🔦"
+  },
+  {
+    "categoryId": "cat_sweets",
+    "categoryNameAr": "الوجبات الخفيفة",
+    "categoryNameEn": "Snacks & Sweets",
+    "departmentId": "dept_grocery",
+    "icon": "🍫"
+  },
+  {
+    "categoryId": "cat_tv&audio",
+    "categoryNameAr": "التلفزيونات والصوتيات",
+    "categoryNameEn": "TVs & Audio",
+    "departmentId": "dept_electronics",
+    "icon": "📺"
+  },
+  {
+    "categoryId": "cat_pastry",
+    "categoryNameAr": "حلويات شرقية وغربية",
+    "categoryNameEn": "Pastry",
+    "departmentId": "dept_pastry",
+    "icon": "🍰"
+  },
+  {
+    "categoryId": "cat_vegoil",
+    "categoryNameAr": "زيوت نباتية",
+    "categoryNameEn": "Vegetable Oils",
+    "departmentId": "dept_grocery",
+    "icon": "🌻"
   },
   {
     "categoryId": "cat_supermarket",
@@ -257,5 +264,40 @@
     "categoryNameEn": "Appliances",
     "departmentId": "department_appliancestore",
     "icon": "🔌"
+  },
+  {
+    "categoryId": "cat_chickenstore",
+    "categoryNameAr": "محلات الدواجن",
+    "categoryNameEn": "Poultary Stores",
+    "departmentId": "department_chickenstore",
+    "icon": "🐔"
+  },
+  {
+    "categoryId": "cat_fruit&vegetablesStore",
+    "categoryNameAr": "الخضار والفاكهة",
+    "categoryNameEn": "Fruits & Vegetables",
+    "departmentId": "department_fruit&vegetablesStore",
+    "icon": "🍎"
+  },
+  {
+    "categoryId": "cat_butchers",
+    "categoryNameAr": "جزارة",
+    "categoryNameEn": "Butcher's",
+    "departmentId": "department_butchers",
+    "icon": "🥩"
+  },
+  {
+    "categoryId": "cat_fish",
+    "categoryNameAr": "أسماك",
+    "categoryNameEn": "Fish",
+    "departmentId": "department_fish",
+    "icon": "🐟"
+  },
+  {
+    "categoryId": "cat_pastrystores",
+    "categoryNameAr": "حلويات",
+    "categoryNameEn": "Pastry",
+    "departmentId": "department_pastrystores",
+    "icon": "🍰"
   }
 ]

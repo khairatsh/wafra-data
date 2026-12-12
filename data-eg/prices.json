@@ -1,1 +1,142 @@
-[]
+[
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - *Bolti* Tilapia Fish - Small",
+    "variantId": "*Bolti* Tilapia Fish - Small",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 8500,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - *Bolti* Tilapia Fish - Medium",
+    "variantId": "*Bolti* Tilapia Fish - Medium",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 10500,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - *Bolti* Tilapia Fish - Large",
+    "variantId": "*Bolti* Tilapia Fish - Large",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 11500,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - Tilapia Fish",
+    "variantId": "Tilapia Fish - green",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 17000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - *Bori* Mullet Fish - Big",
+    "variantId": "*Bori* Mullet Fish - Big",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 22000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - Small Crab Female, (7-12 PC/Kg)",
+    "variantId": "Small Crab Female, (7-12 PC/Kg)",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 24000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - Small Male Crab",
+    "variantId": "Small Male Crab",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 15000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - tobar mullet fish - small",
+    "variantId": "tobar mullet fish - small",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 13000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - tobar mullet fish - medium",
+    "variantId": "tobar mullet fish - medium",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 15500,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - tobar mullet fish - large",
+    "variantId": "tobar mullet fish - large",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 24000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - local shrimp - small",
+    "variantId": "local shrimp - small",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 38000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - local shrimp - medium",
+    "variantId": "local shrimp - medium",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 58000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - local shrimp - jumbo",
+    "variantId": "local shrimp - jumbo",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 100000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - PRICES - local sardin",
+    "variantId": "local sardin",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-12",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  }
+]

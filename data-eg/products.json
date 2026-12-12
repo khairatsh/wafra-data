@@ -10,7 +10,8 @@
         "variantId": "Avocado-wafra-32588",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -25,7 +26,8 @@
         "variantId": "Avocado-Ready-to-Eat-wafra-558638",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -40,7 +42,8 @@
         "variantId": "Golden-Pineapples-wafra-330761",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -55,7 +58,8 @@
         "variantId": "Green-papaya-wafra-32561",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -70,7 +74,8 @@
         "variantId": "Passion-Fruit-wafra-350994",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -85,7 +90,8 @@
         "variantId": "Navel-Orange-wafra-32487",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -100,7 +106,8 @@
         "variantId": "Mafa-Navel-Orange-wafra-578907",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -115,7 +122,8 @@
         "variantId": "Red-Plum-wafra-32507",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -130,7 +138,8 @@
         "variantId": "Imported-Plum-wafra-32501",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -145,7 +154,8 @@
         "variantId": "Golden-Apple---Medium-wafra-398517",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -161,7 +171,8 @@
         "variantId": "Red-Apples-wafra-369185",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -176,7 +187,8 @@
         "variantId": "Imported-Green-Apples-wafra-283461",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -191,7 +203,8 @@
         "variantId": "Royal-Gala-Small-Apples-wafra-387719",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -206,7 +219,8 @@
         "variantId": "Royal-Gala-Apples-wafra-398651",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -221,7 +235,8 @@
         "variantId": "Egyptian-Maknoz-Date-wafra-509155",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -236,7 +251,8 @@
         "variantId": "Raspberry-Premium-wafra-401661---125-gram",
         "packageSize": 125,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -251,7 +267,8 @@
         "variantId": "Barshoumy-Fig-wafra-308079",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -266,7 +283,8 @@
         "variantId": "White-Grapefruit-wafra-32493",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -281,7 +299,8 @@
         "variantId": "Pink-Grapefruit-wafra-32494",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -296,7 +315,8 @@
         "variantId": "Guava-wafra-32558",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -311,7 +331,8 @@
         "variantId": "Coconut-wafra-43023",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -326,7 +347,8 @@
         "variantId": "Fresh-Coconut-wafra-673691---1-Pieces",
         "packageSize": 1,
         "unit": "فطعة",
-        "unitEn": "Piece"
+        "unitEn": "Piece",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -341,7 +363,8 @@
         "variantId": "Dragon-Fruit-wafra-460134",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -356,7 +379,8 @@
         "variantId": "Pomegranate-wafra-397729",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -371,7 +395,8 @@
         "variantId": "Sweet-Melon-wafra-32550",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -386,7 +411,8 @@
         "variantId": "Strawberry-wafra-447663",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -401,7 +427,8 @@
         "variantId": "Persimmon-wafra-32569",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -416,7 +443,8 @@
         "variantId": "Cantaloupe-wafra-32551",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -431,7 +459,8 @@
         "variantId": "Cherry-wafra-32533",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -446,7 +475,8 @@
         "variantId": "Clementine-wafra-32495",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -461,7 +491,8 @@
         "variantId": "South-African-Pear-wafra-292807",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -477,7 +508,8 @@
         "variantId": "Chinese-Pears-wafra-43857",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -493,7 +525,8 @@
         "variantId": "Kiwi-wafra-287170",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -508,7 +541,8 @@
         "variantId": "Mango-Keitt-wafra-32523",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -524,7 +558,8 @@
         "variantId": "Mandarin-wafra-32496",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -540,7 +575,8 @@
         "variantId": "Balady-Bananas-wafra-458546",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -555,7 +591,8 @@
         "variantId": "Imported-Banana-wafra-32567",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
       }
     ]
   },
@@ -570,7 +607,8 @@
         "variantId": "Olivetta-Lemon-Safflower-wafra-376758",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -585,7 +623,8 @@
         "variantId": "White-Eggplants-wafra-32607",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -600,7 +639,8 @@
         "variantId": "Black-Eggplants-wafra-32608",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -615,7 +655,8 @@
         "variantId": "Belco-Black-Eggplant-wafra-641464",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -630,7 +671,8 @@
         "variantId": "Eggplant-wafra-33091",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -645,7 +687,8 @@
         "variantId": "Big-Eggplants-wafra-32606",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -660,7 +703,8 @@
         "variantId": "Brocolli-wafra-32820",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -675,7 +719,8 @@
         "variantId": "Spring-Onion---Jumbo-wafra-500831",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -690,7 +735,8 @@
         "variantId": "White-Onion-wafra-32763",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -706,7 +752,8 @@
         "variantId": "Red-Onions-wafra-32762",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -721,7 +768,8 @@
         "variantId": "Sweet-Potatoes-wafra-32882",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -736,7 +784,8 @@
         "variantId": "Sweet-Potato-wafra-377128",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -751,7 +800,8 @@
         "variantId": "Baby-Potato-wafra-662685",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -767,7 +817,8 @@
         "variantId": "Potato-for-Cooking-wafra-32750",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -782,7 +833,8 @@
         "variantId": "Potato-for-Frying-wafra-157967",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -797,7 +849,8 @@
         "variantId": "Beet-wafra-377134",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -812,7 +865,8 @@
         "variantId": "Red-Beets-wafra-32591",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -827,7 +881,8 @@
         "variantId": "Chinese-Garlic-wafra-32760",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -842,7 +897,8 @@
         "variantId": "Carrot-wafra-32634",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -857,7 +913,8 @@
         "variantId": "Lettuce-wafra-32576",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -872,7 +929,8 @@
         "variantId": "Top-Crops-Red-Leaf-Lettuce-wafra-655185---200-gm",
         "packageSize": 200,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -887,7 +945,8 @@
         "variantId": "Top-Crops-Red-Oakleaf-Lettuce-wafra-655188",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -902,7 +961,8 @@
         "variantId": "Top-Crops-Batavia-Lettuce-wafra-655182",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -917,7 +977,8 @@
         "variantId": "Green-Latoga-wafra-443767",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -932,7 +993,8 @@
         "variantId": "Lollo-Rosso-Green-Lettuce-wafra-289478",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -947,7 +1009,8 @@
         "variantId": "Top-Crops-Mixed-Lettuce-wafra-655183---200-gm",
         "packageSize": 200,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -962,7 +1025,8 @@
         "variantId": "Cucumber-wafra-32594",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -977,7 +1041,8 @@
         "variantId": "English-Cucumber-wafra-447582",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -992,7 +1057,8 @@
         "variantId": "Sweet-Corn-wafra-574119",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1007,7 +1073,8 @@
         "variantId": "Rosemary-Balady-wafra-365349---100-g",
         "packageSize": 100,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1022,7 +1089,8 @@
         "variantId": "Italian-Basil-wafra-272347---100gm",
         "packageSize": 100,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1037,7 +1105,8 @@
         "variantId": "Ginger-wafra-32761",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1052,7 +1121,8 @@
         "variantId": "Baby-Spinach-wafra-33201---100-gram",
         "packageSize": 100,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1067,7 +1137,8 @@
         "variantId": "Premium-Spinach-wafra-287354---500-gram",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1082,7 +1153,8 @@
         "variantId": "Shamya-Egyptian-Grape-Leaf-wafra-590278---900gm",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1097,7 +1169,8 @@
         "variantId": "Balady-Tomatoes-wafra-32631",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1112,7 +1185,8 @@
         "variantId": "Grade-A-Tomato-wafra-479987",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1127,7 +1201,8 @@
         "variantId": "Cherry-Tomatoes-wafra-287361---250-gram",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1142,7 +1217,8 @@
         "variantId": "Lemon-Grass-wafra-401239---100-gram",
         "packageSize": 100,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1157,7 +1233,8 @@
         "variantId": "White-Radish-wafra-32597",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1172,7 +1249,8 @@
         "variantId": "Red-Radish-wafra-32598",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1188,7 +1266,8 @@
         "variantId": "Grade-A-Mixed-Capsicum-wafra-287358",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1203,7 +1282,8 @@
         "variantId": "Red-Capsicum-wafra-109429",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1218,7 +1298,8 @@
         "variantId": "Hungarian-Red-Sweet-Capsicum-wafra-609479",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1233,7 +1314,8 @@
         "variantId": "Green-Capsicum-wafra-444979",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1248,7 +1330,8 @@
         "variantId": "Chili-Green-Tall-wafra-396924",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1263,7 +1346,8 @@
         "variantId": "Yellow-Capsicum-wafra-109427",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1278,7 +1362,8 @@
         "variantId": "Balady-Bell-Peppers-wafra-32652",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1293,7 +1378,8 @@
         "variantId": "Cucumis-wafra-32646",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1308,7 +1394,8 @@
         "variantId": "Cauliflower-wafra-32604",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1323,7 +1410,8 @@
         "variantId": "Taro-wafra-32640",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1338,7 +1426,8 @@
         "variantId": "Iceberg-wafra-218900",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1353,7 +1442,8 @@
         "variantId": "Cabbage-wafra-32603",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1368,7 +1458,8 @@
         "variantId": "White-Cabbage-wafra-32601",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1383,7 +1474,8 @@
         "variantId": "Red-Cabbage-wafra-32602",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1398,7 +1490,8 @@
         "variantId": "Zucchini-wafra-32609",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1413,7 +1506,8 @@
         "variantId": "Adalia-Lemon-wafra-32485",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1428,7 +1522,8 @@
         "variantId": "Balady-Lemon-wafra-32483",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1443,7 +1538,8 @@
         "variantId": "Olivetta-Lemon-Mix-wafra-376757",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1458,7 +1554,8 @@
         "variantId": "Mushroom-wafra-447669---200-gm",
         "packageSize": 250,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1473,7 +1570,8 @@
         "variantId": "Brown-Mushroom-wafra-289419----250-gm",
         "packageSize": 250,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1488,7 +1586,8 @@
         "variantId": "Red-Oak-Leaf-wafra-324019",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
       }
     ]
   },
@@ -1505,7 +1604,8 @@
         "variantId": "wafra-466793-Ganna Mixed Butter - 1Kg",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1522,7 +1622,8 @@
         "variantId": "wafra-494256-Sunny Blended Butter - 1 kg",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1539,7 +1640,8 @@
         "variantId": "wafra-195679-Fern Mixed Butter - 1 kg",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1556,7 +1658,8 @@
         "variantId": "wafra-469285-Crystal Blended Butter - 1 Kg",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1573,7 +1676,8 @@
         "variantId": "wafra-587785-Almarai Natural Unsalted Butter - 100 gram",
         "packageSize": 100,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1590,7 +1694,8 @@
         "variantId": "wafra-558588-Almarai Natural Unsalted Butter - 200 gram",
         "packageSize": 200,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1607,7 +1712,8 @@
         "variantId": "wafra-558589-Almarai Natural Unsalted Butter - 400 gram",
         "packageSize": 400,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1624,7 +1730,8 @@
         "variantId": "wafra-682542-Anchor Unsalted Butter - 100 gm",
         "packageSize": 100,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1641,7 +1748,8 @@
         "variantId": "wafra-682543-Anchor Unsalted Butter - 180 gm",
         "packageSize": 180,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1658,7 +1766,8 @@
         "variantId": "wafra-682544-Anchor Unsalted Butter - 380 gm",
         "packageSize": 380,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1675,7 +1784,8 @@
         "variantId": "wafra-373278-Rotana Natural Butter - 400 gram",
         "packageSize": 400,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1692,7 +1802,8 @@
         "variantId": "wafra-373280-Rotana Natural Unsalted Butter - 100 gram",
         "packageSize": 100,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1707,7 +1818,8 @@
         "variantId": "wafra-258082-New Zealand butter",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1724,7 +1836,8 @@
         "variantId": "wafra-99124-Alexandria Pure Cow Ghee - 700 gram",
         "packageSize": 700,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1741,7 +1854,8 @@
         "variantId": "wafra-618578-Alaskandaria Pure Cow Ghee - 450 gm",
         "packageSize": 450,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1758,7 +1872,8 @@
         "variantId": "wafra-18921-Fern Pure Butter Ghee - 1.8 kg",
         "packageSize": 1.8,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1776,7 +1891,8 @@
         "variantId": "wafra-142156-Fern Natural Ghee - 700 gram",
         "packageSize": 700,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1793,7 +1909,8 @@
         "variantId": "wafra-222424-Fern Pure Butter - 1.4 kg",
         "packageSize": 1.4,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1810,7 +1927,8 @@
         "variantId": "wafra-508955-Katilo Natural Ghee - 450 gram",
         "packageSize": 450,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1827,7 +1945,8 @@
         "variantId": "wafra-488922-Katilo Natural Ghee - 900 gram",
         "packageSize": 900,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1844,7 +1963,8 @@
         "variantId": "wafra-20678-Rawaby Vegetable Ghee - 1.5kg",
         "packageSize": 1.5,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1862,7 +1982,8 @@
         "variantId": "wafra-305567-Crystal Vegetable White Ghee - 1.5kg",
         "packageSize": 1.5,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1879,7 +2000,8 @@
         "variantId": "wafra-393103-Crystal Vegetable Gold Ghee - 2.5kg",
         "packageSize": 2.5,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1896,7 +2018,8 @@
         "variantId": "wafra-504713-Crystal White Vegetable Ghee - 700 gram",
         "packageSize": 700,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1913,7 +2036,8 @@
         "variantId": "wafra-305569-Crystal Vegetable Ghee - 1.5kg",
         "packageSize": 1.5,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1930,7 +2054,8 @@
         "variantId": "wafra-622011-Ganna New Zealand Ghee - 1.5 Kg",
         "packageSize": 1.5,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1947,7 +2072,8 @@
         "variantId": "wafra-622012-Ganna New Zealand Ghee - 700 gram",
         "packageSize": 700,
         "unit": "جرام",
-        "unitEn": "G"
+        "unitEn": "G",
+        "categoryId": "cat_kitchenstaples"
       }
     ]
   },
@@ -1964,7 +2090,8 @@
         "variantId": "Ariel Automatic Powder Detergent with Touch of Downy - 4.5 Kg-carrefour-595238",
         "packageSize": 4.5,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_cleaning"
       }
     ]
   },
@@ -1981,7 +2108,8 @@
         "variantId": "Ariel Automatic Laundry Powder Detergent with Touch of Downy - 8 Kg-carrefour-627338",
         "packageSize": 8,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_cleaning"
       }
     ]
   },
@@ -1998,7 +2126,8 @@
         "variantId": "Ariel Automatic Laundry Powder Detergent with Lavendar Scent - 6 Kg-carrefour-647240",
         "packageSize": 6,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_cleaning"
       }
     ]
   },
@@ -2015,7 +2144,8 @@
         "variantId": "Persil Automatic Powder Detergent - 5 Kg-carrefour-585171",
         "packageSize": 5,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_cleaning"
       }
     ]
   },
@@ -2032,7 +2162,8 @@
         "variantId": "Persil Deep Clean Automatic Powder Detergent - 8 kg-carrefour-650315",
         "packageSize": 8,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_cleaning"
       }
     ]
   },
@@ -2050,7 +2181,8 @@
         "variantId": "Oxi Automatic Powder Detergent - Spring Breeze Scent - 2.5 Kg-carrefour-335054",
         "packageSize": 2.5,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_cleaning"
       }
     ]
   },
@@ -2067,7 +2199,8 @@
         "variantId": "Oxi Automatic Lavender Powder Detergent - 4Kg+2Kg-carrefour-499373",
         "packageSize": 6,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_cleaning"
       }
     ]
   },
@@ -2082,7 +2215,8 @@
         "variantId": "wafra-basmati-rice-perkilo",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_rice"
       }
     ]
   },
@@ -2097,7 +2231,8 @@
         "variantId": "balady-beef-cubes",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshmeat"
       }
     ]
   },
@@ -2112,7 +2247,8 @@
         "variantId": "mackrel-premium",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfish"
       }
     ]
   },
@@ -2127,7 +2263,8 @@
         "variantId": "Large-whole-shrimp",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfish"
       }
     ]
   },
@@ -2142,7 +2279,8 @@
         "variantId": "superLarge-whole-shrimp",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfish"
       }
     ]
   },
@@ -2157,7 +2295,8 @@
         "variantId": "Clean-large-shrimp",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfish"
       }
     ]
   },
@@ -2172,7 +2311,8 @@
         "variantId": "medium-tilipia",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfish"
       }
     ]
   },
@@ -2187,7 +2327,8 @@
         "variantId": "balady-beef-mafroom",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshmeat"
       }
     ]
   },
@@ -2202,7 +2343,8 @@
         "variantId": "balady-beef-liver",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshmeat"
       }
     ]
   },
@@ -2217,7 +2359,8 @@
         "variantId": "white-fresh-chicken",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
       }
     ]
   },
@@ -2232,7 +2375,8 @@
         "variantId": "red-fresh-chicken",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
       }
     ]
   },
@@ -2247,7 +2391,8 @@
         "variantId": "chickenbreasts-withbones",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
       }
     ]
   },
@@ -2262,7 +2407,8 @@
         "variantId": "chickenlegs-withbones",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
       }
     ]
   },
@@ -2277,7 +2423,8 @@
         "variantId": "chickenliver/kidnies",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
       }
     ]
   },
@@ -2292,7 +2439,8 @@
         "variantId": "chickenpins-withbones",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
       }
     ]
   },
@@ -2309,7 +2457,8 @@
         "variantId": "Qled-tv-50-q5s-hisense",
         "packageSize": 50,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2326,7 +2475,8 @@
         "variantId": "mini led tv 65 m70H samsung",
         "packageSize": 65,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2343,7 +2493,8 @@
         "variantId": "microwave fresh 20 L 700w",
         "packageSize": 20,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -2360,7 +2511,8 @@
         "variantId": "dishwasher beko 13 person 5 program",
         "packageSize": 5,
         "unit": "برنامج",
-        "unitEn": "Program"
+        "unitEn": "Program",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2377,7 +2529,8 @@
         "variantId": "led tv 32 armadillo raf310f-n",
         "packageSize": 32,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2394,7 +2547,8 @@
         "variantId": "led tv 32 a4Q hisense",
         "packageSize": 32,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2411,7 +2565,8 @@
         "variantId": "led tv 32 v35rp toshiba",
         "packageSize": 32,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2428,7 +2583,8 @@
         "variantId": "led tv 43 je6121f jac",
         "packageSize": 43,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2445,7 +2601,8 @@
         "variantId": "led tv 43 je3120fm jac",
         "packageSize": 43,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2462,7 +2619,8 @@
         "variantId": "led tv 43 a4Q hisense",
         "packageSize": 43,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2479,7 +2637,8 @@
         "variantId": "led tv 43 v35rp toshiba",
         "packageSize": 43,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2496,7 +2655,8 @@
         "variantId": "led tv 43 mf435g fresh",
         "packageSize": 43,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2513,7 +2673,8 @@
         "variantId": "qled tv 43 s5k tcl",
         "packageSize": 43,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2530,7 +2691,8 @@
         "variantId": "led tv 50 u8000h samsung",
         "packageSize": 50,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2547,7 +2709,8 @@
         "variantId": "led tv 50 l50hynda650 hyundai",
         "packageSize": 50,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2564,7 +2727,8 @@
         "variantId": "led tv 50 je8136F jac",
         "packageSize": 50,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2581,7 +2745,8 @@
         "variantId": "qled tv 50 mfq435g fresh",
         "packageSize": 50,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2598,7 +2763,8 @@
         "variantId": "led tv 50 arm50ka4s armadillo",
         "packageSize": 50,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2615,7 +2781,8 @@
         "variantId": "led tv 50 c350rp toshiba",
         "packageSize": 50,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2632,7 +2799,8 @@
         "variantId": "mini led tv 55 m70h samsung",
         "packageSize": 55,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2649,7 +2817,8 @@
         "variantId": "led tv 55 l55hynda650 hyundai",
         "packageSize": 55,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2666,7 +2835,8 @@
         "variantId": "led tv 55 u8000H samsung",
         "packageSize": 55,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2683,7 +2853,8 @@
         "variantId": "led tv 58 je8136f jac",
         "packageSize": 58,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2700,7 +2871,8 @@
         "variantId": "qled tv 58 m450rp toshiba",
         "packageSize": 58,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2718,7 +2890,8 @@
         "variantId": "qled tv 65 z570sp toshiba",
         "packageSize": 65,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2735,7 +2908,8 @@
         "variantId": "led tv 65 je8135f jac",
         "packageSize": 65,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2752,7 +2926,8 @@
         "variantId": "led tv 65 c350rp toshiba",
         "packageSize": 65,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2769,7 +2944,8 @@
         "variantId": "qned tv 65 qn70H samsung",
         "packageSize": 65,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2786,7 +2962,8 @@
         "variantId": "led tv 65 a4Q hisense",
         "packageSize": 65,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2803,7 +2980,8 @@
         "variantId": "led tv 65 u8000h samsung",
         "packageSize": 65,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2820,7 +2998,8 @@
         "variantId": "led tv 75 u8000h samsung",
         "packageSize": 75,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2837,7 +3016,8 @@
         "variantId": "qled tv 75 m450rp toshiba",
         "packageSize": 75,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2854,7 +3034,8 @@
         "variantId": "mini led tv 75 m70h samsung",
         "packageSize": 75,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2871,7 +3052,8 @@
         "variantId": "qned tv 75 qn70h samsung",
         "packageSize": 75,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2888,7 +3070,8 @@
         "variantId": "qled tv 75 z570 sp toshiba",
         "packageSize": 75,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2905,7 +3088,8 @@
         "variantId": "mini qled tv 65 z670sp toshiba",
         "packageSize": 65,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2922,7 +3106,8 @@
         "variantId": "led tv 85 u8000h samsung",
         "packageSize": 85,
         "unit": "بوصة",
-        "unitEn": "Inch"
+        "unitEn": "Inch",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -2939,7 +3124,8 @@
         "variantId": "samsung s26 ultra",
         "packageSize": 256,
         "unit": "GB",
-        "unitEn": "GB"
+        "unitEn": "GB",
+        "categoryId": "cat_phones"
       }
     ]
   },
@@ -2956,7 +3142,8 @@
         "variantId": "barker oven 40 L",
         "packageSize": 40,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -2974,7 +3161,8 @@
         "variantId": "Fresh oven 48 L",
         "packageSize": 48,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -2992,7 +3180,8 @@
         "variantId": "touch oven 50 L",
         "packageSize": 50,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3010,7 +3199,8 @@
         "variantId": "microwave midea 20 L",
         "packageSize": 20,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3027,7 +3217,8 @@
         "variantId": "microwave panasonic 20 L",
         "packageSize": 20,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3044,7 +3235,8 @@
         "variantId": "microwave toshiba 25 L",
         "packageSize": 25,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3061,7 +3253,8 @@
         "variantId": "microwave tornado 25 L",
         "packageSize": 25,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3078,7 +3271,8 @@
         "variantId": "microwave mienta 30 L",
         "packageSize": 30,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3095,7 +3289,8 @@
         "variantId": "microwave fresh 36 L",
         "packageSize": 36,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3112,7 +3307,8 @@
         "variantId": "air fryer barker 7 L",
         "packageSize": 7,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3129,7 +3325,8 @@
         "variantId": "air fryer fresh 5 L",
         "packageSize": 5,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3146,7 +3343,8 @@
         "variantId": "air fryer tornado 4 L",
         "packageSize": 4,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3163,7 +3361,8 @@
         "variantId": "air fryer fresh 7 L",
         "packageSize": 7,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3180,7 +3379,8 @@
         "variantId": "air fryer tornado 8 L - 2door",
         "packageSize": 8,
         "unit": "لتر - 2 باب",
-        "unitEn": "Litre - 2 doors"
+        "unitEn": "Litre - 2 doors",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3197,7 +3397,8 @@
         "variantId": "air fryer black&decker 6 L",
         "packageSize": 6,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3214,7 +3415,8 @@
         "variantId": "air fryer philips 6.2 L",
         "packageSize": 6.2,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3231,7 +3433,8 @@
         "variantId": "air fryer kenwood 7 L",
         "packageSize": 7,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3248,7 +3451,8 @@
         "variantId": "air fryer mienta 8 L",
         "packageSize": 8,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3265,7 +3469,8 @@
         "variantId": "mixer bowl mienta 5.5 L",
         "packageSize": 5.5,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3282,7 +3487,8 @@
         "variantId": "mixer bowl one-life 10 L",
         "packageSize": 10,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3299,7 +3505,8 @@
         "variantId": "mixer bowl smart 11 L",
         "packageSize": 11,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3317,7 +3524,8 @@
         "variantId": "mixer bowl mienta 10 L",
         "packageSize": 10,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_smallappliances"
       }
     ]
   },
@@ -3334,7 +3542,8 @@
         "variantId": "chest freezer fresh - 255 L",
         "packageSize": 255,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3351,7 +3560,8 @@
         "variantId": "upright freezer unionaire - 230 L",
         "packageSize": 230,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3369,7 +3579,8 @@
         "variantId": "upright freezer fresh - 250 L",
         "packageSize": 250,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3386,7 +3597,8 @@
         "variantId": "upright freezer white point - 181 L",
         "packageSize": 181,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3403,7 +3615,8 @@
         "variantId": "upright freezer beko - 168 L",
         "packageSize": 168,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3420,7 +3633,8 @@
         "variantId": "upright freezer midea - 392 L",
         "packageSize": 392,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3437,7 +3651,8 @@
         "variantId": "upright freezer fresh - 255 L",
         "packageSize": 255,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3454,7 +3669,8 @@
         "variantId": "upright freezer kiriazi - 230 L",
         "packageSize": 230,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3471,7 +3687,8 @@
         "variantId": "fridge one door zanussi 320 L",
         "packageSize": 320,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3488,7 +3705,8 @@
         "variantId": "fridge two door unionaire 420 L",
         "packageSize": 420,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3506,7 +3724,8 @@
         "variantId": "fridge two door fresh 329 L",
         "packageSize": 329,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3524,7 +3743,8 @@
         "variantId": "fridge two door midea 379 L",
         "packageSize": 379,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3542,7 +3762,8 @@
         "variantId": "fridge two door toshiba 338 L",
         "packageSize": 338,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3559,7 +3780,8 @@
         "variantId": "fridge two door kiriazi 370 L",
         "packageSize": 370,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3576,7 +3798,8 @@
         "variantId": "fridge two door fresh 397 L",
         "packageSize": 397,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3593,7 +3816,8 @@
         "variantId": "fridge two door fresh 426 L",
         "packageSize": 426,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3610,7 +3834,8 @@
         "variantId": "fridge two door toshiba 411 L",
         "packageSize": 411,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3627,7 +3852,8 @@
         "variantId": "fridge two door fresh 471 L",
         "packageSize": 471,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3644,7 +3870,8 @@
         "variantId": "fridge two door beko 455 L",
         "packageSize": 455,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3661,7 +3888,8 @@
         "variantId": "fridge two door midea 505 L",
         "packageSize": 505,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3678,7 +3906,8 @@
         "variantId": "fridge two door white point 403 L",
         "packageSize": 403,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3695,7 +3924,8 @@
         "variantId": "fridge two door sharp 396 L",
         "packageSize": 396,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3712,7 +3942,8 @@
         "variantId": "fridge two door fresh 570 L",
         "packageSize": 570,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3729,7 +3960,8 @@
         "variantId": "fridge two door ariston 590 L",
         "packageSize": 590,
         "unit": "لتر",
-        "unitEn": "Litre"
+        "unitEn": "Litre",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3746,7 +3978,8 @@
         "variantId": "dishwasher whitepoint 10 person",
         "packageSize": 10,
         "unit": "مكان",
-        "unitEn": "Person"
+        "unitEn": "Person",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3764,7 +3997,8 @@
         "variantId": "dishwasher midea 14 person",
         "packageSize": 14,
         "unit": "مكان",
-        "unitEn": "Person"
+        "unitEn": "Person",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3782,7 +4016,8 @@
         "variantId": "dishwasher whitepoint 14 person",
         "packageSize": 14,
         "unit": "مكان",
-        "unitEn": "Person"
+        "unitEn": "Person",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3800,7 +4035,8 @@
         "variantId": "dishwasher bosch 14 person",
         "packageSize": 14,
         "unit": "مكان",
-        "unitEn": "Person"
+        "unitEn": "Person",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3817,7 +4053,8 @@
         "variantId": "dishwasher ariston 15 person",
         "packageSize": 15,
         "unit": "مكان",
-        "unitEn": "Person"
+        "unitEn": "Person",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3834,7 +4071,8 @@
         "variantId": "dishwasher beko 15 person",
         "packageSize": 15,
         "unit": "مكان",
-        "unitEn": "Person"
+        "unitEn": "Person",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3852,7 +4090,8 @@
         "variantId": "top washing machine fresh 6 kg",
         "packageSize": 6,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3870,7 +4109,8 @@
         "variantId": "top washing machine whitepoint 9 kg",
         "packageSize": 9,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3888,7 +4128,8 @@
         "variantId": "top washing machine haier 10 kg",
         "packageSize": 10,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3905,7 +4146,8 @@
         "variantId": "washing machine whitepoint 7 kg",
         "packageSize": 7,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3922,7 +4164,8 @@
         "variantId": "washing machine tornado 7 kg",
         "packageSize": 7,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3939,7 +4182,8 @@
         "variantId": "washing machine haier 8 kg",
         "packageSize": 8,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3956,7 +4200,8 @@
         "variantId": "washing machine fresh 8 kg",
         "packageSize": 8,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3973,7 +4218,8 @@
         "variantId": "washing machine zanussi 8 kg",
         "packageSize": 8,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -3990,7 +4236,8 @@
         "variantId": "washing machine whitepoint 9 kg",
         "packageSize": 9,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4007,7 +4254,8 @@
         "variantId": "washing machine haier 10 kg xs series",
         "packageSize": 10,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4024,7 +4272,8 @@
         "variantId": "washing machine tornado 10 kg",
         "packageSize": 10,
         "unit": "كيلو",
-        "unitEn": "Kg"
+        "unitEn": "Kg",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4041,7 +4290,8 @@
         "variantId": "gas cooker zanussi 4 burners",
         "packageSize": 4,
         "unit": "شعلة",
-        "unitEn": "Burner"
+        "unitEn": "Burner",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4058,7 +4308,8 @@
         "variantId": "gas cooker toshiba 4 burners",
         "packageSize": 4,
         "unit": "شعلة",
-        "unitEn": "Burner"
+        "unitEn": "Burner",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4075,7 +4326,8 @@
         "variantId": "gas cooker kiriazi 5 burners",
         "packageSize": 5,
         "unit": "شعلة",
-        "unitEn": "Burner"
+        "unitEn": "Burner",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4092,7 +4344,8 @@
         "variantId": "gas cooker zanussi 5 burners",
         "packageSize": 5,
         "unit": "شعلة",
-        "unitEn": "Burner"
+        "unitEn": "Burner",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4109,7 +4362,8 @@
         "variantId": "gas cooker fresh 5 burners - oven fan light",
         "packageSize": 5,
         "unit": "شعلة",
-        "unitEn": "Burner"
+        "unitEn": "Burner",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4126,7 +4380,8 @@
         "variantId": "gas cooker whitepoint 5 burners",
         "packageSize": 5,
         "unit": "شعلة",
-        "unitEn": "Burner"
+        "unitEn": "Burner",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4144,7 +4399,8 @@
         "variantId": "gas cooker fresh 5 burners - cooling fan",
         "packageSize": 5,
         "unit": "شعلة",
-        "unitEn": "Burner"
+        "unitEn": "Burner",
+        "categoryId": "cat_majorappliances"
       }
     ]
   },
@@ -4161,7 +4417,8 @@
         "variantId": "gas cooker toshiba 5 burners",
         "packageSize": 5,
         "unit": "شعلة",
-        "unitEn": "Burner"
+        "unitEn": "Burner",
+        "categoryId": "cat_majorappliances"
       }
     ]
   }
