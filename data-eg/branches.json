@@ -2244,8 +2244,8 @@
     "category": "cat_fruit&vegetablesStore"
   },
   {
-    "branchId": "abualibutcher's - eg_damietta - newdamietta",
-    "storeId": "abualibutcher's",
+    "branchId": "abualibutchers - eg_damietta - newdamietta",
+    "storeId": "abualibutchers",
     "branchNameAr": "جزارة أبو علي",
     "branchNameEn": "Abu Ali Butcher's",
     "governorateId": "eg_damietta",
@@ -2255,8 +2255,8 @@
     "category": "cat_butchers"
   },
   {
-    "branchId": "almashadbutcher's - eg_damietta - newdamietta",
-    "storeId": "almashadbutcher's",
+    "branchId": "almashadbutchers - eg_damietta - newdamietta",
+    "storeId": "almashadbutchers",
     "branchNameAr": "جزارة المشد",
     "branchNameEn": "Al Mashad Butcher's",
     "governorateId": "eg_damietta",
@@ -2288,8 +2288,8 @@
     "category": "cat_butchers"
   },
   {
-    "branchId": "khaledbutcher's - eg_damietta - newdamietta",
-    "storeId": "khaledbutcher's",
+    "branchId": "khaledbutchers - eg_damietta - newdamietta",
+    "storeId": "khaledbutchers",
     "branchNameAr": "جزارة خالد",
     "branchNameEn": "Khaled Butcher's",
     "governorateId": "eg_damietta",

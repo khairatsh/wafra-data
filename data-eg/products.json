@@ -22006,7 +22006,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hdc/h62/10065714085918/33836_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Tuna Fish",
@@ -22025,7 +22024,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h8b/hc8/10065710415902/33895_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Hamour Fish",
@@ -22044,7 +22042,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h12/h71/10065712054302/33865_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Grouper Fish Fillet",
@@ -22061,7 +22058,6 @@
     "productNameEn": "Eel",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hc9/h31/9342678106142/420107_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Big Eel",
@@ -22080,7 +22076,6 @@
     "productNameEn": "Octopus",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h46/h93/9342419173406/323297_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Octopus - Big Size",
@@ -22101,7 +22096,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4d/ha2/10066473713694/316012_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Parrot Fish",
@@ -22120,7 +22114,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h45/hde/9347086876702/192136_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Fresh Parbony Fish",
@@ -22139,7 +22132,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h87/h33/63492371054622/625062_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Bolti* Tilapia Fish - Small",
@@ -22160,7 +22152,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h87/h33/63492371054622/625062_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Bolti* Tilapia Fish - Medium",
@@ -22181,7 +22172,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h87/h33/63492371054622/625062_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Bolti* Tilapia Fish - Large",
@@ -22223,7 +22213,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h69/h71/10065712021534/33864_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Bolti* Tilapia Fish Fillet",
@@ -22242,7 +22231,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h5b/h15/63492371906590/625061_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Bori* Mullet Fish - Big",
@@ -22263,7 +22251,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h02/hb1/9342409736222/33874_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Whiting Fish",
@@ -22280,7 +22267,6 @@
     "productNameEn": "Shrimp",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf9/h81/10066442682398/319422_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Defrosted Shrimp - 50-60",
@@ -22299,7 +22285,6 @@
     "productNameEn": "Shrimp",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/622478/1777185002/622478_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Frozen Clean Shrimps - 40-60",
@@ -22318,7 +22303,6 @@
     "productNameEn": "Squid",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h45/h5e/11007945900062/420130_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Medium Squid - 3-4 Pieces/Kg",
@@ -22337,7 +22321,6 @@
     "productNameEn": "Sea Bream",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h3a/h0e/11007949373470/420098_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Denis* Sea Bream Fish - Medium Sized - 3 Pieces/Kg",
@@ -22358,7 +22341,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/51910/1777185002/51910_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Renga* Herring Super Jumbo",
@@ -22379,7 +22361,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h36/h7b/16629063319582/566748_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Renga* Vacuum Herring",
@@ -22400,7 +22381,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/ha0/h84/15632954884126/566724_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Renga* Gutted Smoked Herring",
@@ -22421,7 +22401,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h7c/h18/16748078825502/569528_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Renga* Herring Fillet",
@@ -22440,7 +22419,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h27/hf0/17582448934942/566729_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Renga* Herring Fillets without Oil",
@@ -22461,7 +22439,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h74/h6d/16407651680286/566739_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Renga* Smoked Herring",
@@ -22482,7 +22459,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf9/h99/62982671466526/629424_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "*Renga* Vacuum Smoked Herring",
@@ -22503,7 +22479,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h72/h94/13953415839774/349743_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Sehlia Fish",
@@ -22522,7 +22497,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h6e/h78/16407651319838/566735_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Salted Sardines",
@@ -22543,7 +22517,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h31/h00/16407649157150/566731_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Salmon Fillets",
@@ -22562,7 +22535,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h42/hb3/10066473222174/314070_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Defrosted Salmon Steak",
@@ -22581,7 +22553,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hbd/he3/9342280499230/33907_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Shour Fish - Big - 700-2kg",
@@ -22602,7 +22573,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h41/he3/9342439620638/437845_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Meduim Sole Fish",
@@ -22623,7 +22593,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h6a/h11/16407652270110/566747_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Fesikh without Bacteria",
@@ -22644,7 +22613,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/he6/h52/14105584369694/33816_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Virginia Fish",
@@ -22663,7 +22631,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h38/h2b/9342411505694/33850_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Sea Bass - Small - 3-4 Pieces/Kg",
@@ -22682,7 +22649,6 @@
     "productNameEn": "Crab",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h64/h01/14569484255262/33825_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Small Crab Female, (7-12 PC/Kg)",
@@ -22701,7 +22667,6 @@
     "productNameEn": "Crab",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hc7/hfd/9342413602846/420103_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Small Male Crab",
@@ -22722,7 +22687,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h47/h6d/9342281809950/316011_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Fresh Red Calamari",
@@ -22743,7 +22707,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h85/hd1/49643553030174/612828_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Big Lott Fish",
@@ -22762,7 +22725,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/he2/ha8/9347489234974/511290_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Defrosted Premium Mackerel",
@@ -22783,7 +22745,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hcc/hd7/16407650631710/566749_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Vacuumed Salty Mackerel",
@@ -22804,7 +22765,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf6/hf1/10066443829278/344829_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Morgan Abo Nadara Fish",
@@ -22823,7 +22783,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4f/h2f/9342408032286/33892_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Macarona Balady Fish",
@@ -22844,7 +22803,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://freshsamak.ae/wp-content/uploads/2022/12/Tobar-%D8%B7%D9%88%D8%A8%D8%A7%D8%B1.jpg",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "tobar mullet fish - small",
@@ -22865,7 +22823,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://freshsamak.ae/wp-content/uploads/2022/12/Tobar-%D8%B7%D9%88%D8%A8%D8%A7%D8%B1.jpg",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "tobar mullet fish - medium",
@@ -22886,7 +22843,6 @@
     "brandEn": "Fish",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://freshsamak.ae/wp-content/uploads/2022/12/Tobar-%D8%B7%D9%88%D8%A8%D8%A7%D8%B1.jpg",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "tobar mullet fish - large",
@@ -22905,7 +22861,6 @@
     "productNameEn": "Shrimp",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5gAyqIW9qC0MRMHQ_o2JaxB3AdOHbFlzjOaC8J0yzpL-3FO5cRFC5mo31&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "local shrimp - small",
@@ -22924,7 +22879,6 @@
     "productNameEn": "Shrimp",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5gAyqIW9qC0MRMHQ_o2JaxB3AdOHbFlzjOaC8J0yzpL-3FO5cRFC5mo31&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "local shrimp - medium",
@@ -22943,7 +22897,6 @@
     "productNameEn": "Shrimp",
     "categoryId": "cat_freshfish",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5gAyqIW9qC0MRMHQ_o2JaxB3AdOHbFlzjOaC8J0yzpL-3FO5cRFC5mo31&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "local shrimp - large",
@@ -23029,27 +22982,20 @@
     ]
   },
   {
-    "productId": "Golden-Pineapples-wafra-330761",
+    "productId": "imported-Golden-Pineapples-wafra-330761",
     "productNameAr": "أناناس",
     "productNameEn": "Pineapples",
+    "brandAr": "ذهبي",
+    "brandEn": "Golden",
     "categoryId": "cat_freshfruits",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h0e/he7/61655066443806/330761_main.jpg?im=Resize=(300,300)",
-    "variants": [
-      {
-        "variantId": "Golden-Pineapples-wafra-330761",
-        "packageSize": 1,
-        "unit": "كيلو",
-        "unitEn": "Kg",
-        "attributesAr": "ذهبي",
-        "attributesEn": "Golden",
-        "categoryId": "cat_freshfruits"
-      }
-    ]
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h0e/he7/61655066443806/330761_main.jpg?im=Resize=(300,300)"
   },
   {
     "productId": "Green-papaya-wafra-32561",
     "productNameAr": "بابايا",
     "productNameEn": "papaya",
+    "brandAr": "خضراء",
+    "brandEn": "Green",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h7d/h7e/35139575742494/32561_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23058,8 +23004,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "خضراء",
-        "attributesEn": "Green",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23083,7 +23027,9 @@
   {
     "productId": "Navel-Orange-wafra-32487",
     "productNameAr": "برتقال",
-    "productNameEn": "Orange",
+    "productNameEn": "Oranges",
+    "brandAr": "بسرة",
+    "brandEn": "Navel",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hee/h06/35139574333470/32487_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23092,8 +23038,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "بسرة",
-        "attributesEn": "Navel",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23101,7 +23045,9 @@
   {
     "productId": "Mafa-Navel-Orange-wafra-578907",
     "productNameAr": "برتقال",
-    "productNameEn": "Orange",
+    "productNameEn": "Oranges",
+    "brandAr": "بسرة مافا",
+    "brandEn": "Mafa Navel",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/ha2/h4f/27806603706398/578907_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23110,8 +23056,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "بسرة مافا",
-        "attributesEn": "Mafa Navel",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23119,7 +23063,9 @@
   {
     "productId": "Red-Plum-wafra-32507",
     "productNameAr": "برقوق",
-    "productNameEn": "Plum",
+    "productNameEn": "Plums",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hc8/h17/10065713987614/32507_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23128,8 +23074,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر",
-        "attributesEn": "Red",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23137,7 +23081,7 @@
   {
     "productId": "Imported-Plum-wafra-32501",
     "productNameAr": "برقوق",
-    "productNameEn": "Plum",
+    "productNameEn": "Plums",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hbf/h0d/35139574530078/32501_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23146,8 +23090,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "مستورد",
-        "attributesEn": "Imported",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23155,7 +23097,9 @@
   {
     "productId": "Golden-Apple---Medium-wafra-398517",
     "productNameAr": "تفاح",
-    "productNameEn": "Apple",
+    "productNameEn": "Apples",
+    "brandAr": "ذهبي وسط",
+    "brandEn": "Medium Golden",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h56/h44/13215861112862/398517_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23173,7 +23117,9 @@
   {
     "productId": "Red-Apples-wafra-369185",
     "productNameAr": "تفاح",
-    "productNameEn": "Apple",
+    "productNameEn": "Apples",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h59/hc5/35139577085982/369185_main.jpg?im=Resize=(300,300)",
     "homeSuggested": true,
@@ -23183,8 +23129,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر",
-        "attributesEn": "Red",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23192,7 +23136,9 @@
   {
     "productId": "Imported-Green-Apples-wafra-283461",
     "productNameAr": "تفاح",
-    "productNameEn": "Apple",
+    "productNameEn": "Apples",
+    "brandAr": "أخضر",
+    "brandEn": "Green",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h05/h0b/35139574497310/283461_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23201,8 +23147,8 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أخضر مستورد",
-        "attributesEn": "Green - Imported",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23210,7 +23156,9 @@
   {
     "productId": "Royal-Gala-Small-Apples-wafra-387719",
     "productNameAr": "تفاح",
-    "productNameEn": "Apple",
+    "productNameEn": "Apples",
+    "brandAr": "رويال جالا صغير",
+    "brandEn": "Royal Gala Small",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hcd/h0f/26615195893790/387719_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23219,8 +23167,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "رويال جالا صغير",
-        "attributesEn": "Royal Gala Small",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23228,7 +23174,9 @@
   {
     "productId": "Royal-Gala-Apples-wafra-398651",
     "productNameAr": "تفاح",
-    "productNameEn": "Apple",
+    "productNameEn": "Apples",
+    "brandAr": "رويال جالا",
+    "brandEn": "Royal Gala",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h95/haa/35139577839646/398651_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23237,8 +23185,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "رويال جالا",
-        "attributesEn": "Royal Gala",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23246,7 +23192,9 @@
   {
     "productId": "Egyptian-Maknoz-Date-wafra-509155",
     "productNameAr": "تمر",
-    "productNameEn": "Date",
+    "productNameEn": "Dates",
+    "brandAr": "مكنوز مصري",
+    "brandEn": "Egyptian Maknoz",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h38/h22/26736946937886/509155_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23255,8 +23203,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "مكنوز مصري",
-        "attributesEn": "Egyptian Maknoz",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23271,8 +23217,8 @@
       {
         "variantId": "Raspberry-Premium-wafra-401661---125-gram",
         "packageSize": 125,
-        "unit": "جرام",
-        "unitEn": "G",
+        "unit": "جم",
+        "unitEn": "Gm",
         "attributesAr": "فاخر",
         "attributesEn": "Premium",
         "categoryId": "cat_freshfruits"
@@ -23283,6 +23229,8 @@
     "productId": "Barshoumy-Fig-wafra-308079",
     "productNameAr": "تين",
     "productNameEn": "Fig",
+    "brandAr": "برشومي",
+    "brandEn": "Barshoumy",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hbe/hf3/10066485346334/308079_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23291,8 +23239,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "برشومي",
-        "attributesEn": "Barshoumy",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23301,6 +23247,8 @@
     "productId": "White-Grapefruit-wafra-32493",
     "productNameAr": "جريب فروت",
     "productNameEn": "Grapefruit",
+    "brandAr": "أبيض",
+    "brandEn": "White",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hdc/h70/35139575349278/32493_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23309,8 +23257,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أبيض",
-        "attributesEn": "White",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23319,6 +23265,8 @@
     "productId": "Pink-Grapefruit-wafra-32494",
     "productNameAr": "جريب فروت",
     "productNameEn": "Grapefruit",
+    "brandAr": "بينك",
+    "brandEn": "Pink",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/haf/h74/35139575480350/32494_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23327,8 +23275,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "بينك",
-        "attributesEn": "Pink",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23369,16 +23315,16 @@
     "productId": "Fresh-Coconut-wafra-673691---1-Pieces",
     "productNameAr": "جوز هند",
     "productNameEn": "Coconut",
+    "brandAr": "طازج",
+    "brandEn": "Fresh",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/673691/1778667000/673691_main.jpg?im=Resize=(300,300)",
     "variants": [
       {
         "variantId": "Fresh-Coconut-wafra-673691---1-Pieces",
         "packageSize": 1,
-        "unit": "فطعة",
+        "unit": "قطعة",
         "unitEn": "Piece",
-        "attributesAr": "طازج",
-        "attributesEn": "Fresh",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23515,6 +23461,8 @@
     "productId": "South-African-Pear-wafra-292807",
     "productNameAr": "كمثري",
     "productNameEn": "Pear",
+    "brandAr": "جنوب إفريقي",
+    "brandEn": "South African",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h87/h6d/35139575250974/292807_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23523,8 +23471,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "جنوب إفريقي",
-        "attributesEn": "South African",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23533,6 +23479,8 @@
     "productId": "Chinese-Pears-wafra-43857",
     "productNameAr": "كمثري",
     "productNameEn": "Pears",
+    "brandAr": "صيني",
+    "brandEn": "Chinese",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h3b/h0b/11007949439006/43857_main.jpg?im=Resize=(300,300)",
     "homeSuggested": true,
@@ -23542,8 +23490,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "صيني",
-        "attributesEn": "Chinese",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23569,6 +23515,8 @@
     "productId": "Mango-Keitt-wafra-32523",
     "productNameAr": "مانجو",
     "productNameEn": "Mango",
+    "brandAr": "كيت",
+    "brandEn": "Keitt",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4c/h1b/35139574923294/32523_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -23577,8 +23525,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "كيت",
-        "attributesEn": "Keitt",
         "categoryId": "cat_freshfruits"
       }
     ]
@@ -23638,11 +23584,604 @@
     ]
   },
   {
+    "productId": "imported - necktarin - premium",
+    "productNameAr": "نكتارين",
+    "productNameEn": "Necktarin",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hbc/h1a/9452360695838/78081_main.jpg",
+    "variants": [
+      {
+        "variantId": "imported - necktarin - premium",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد فاخر",
+        "attributesEn": "Premium Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported - peach - premium",
+    "productNameAr": "خوخ",
+    "productNameEn": "Peach",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjFtW09gZJjyPnWEm7SAl5T4LaBpua2zA4oFSrwTv02g&s=10",
+    "variants": [
+      {
+        "variantId": "imported - peach - premium",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد فاخر",
+        "attributesEn": "Premium Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported - meshmesh - premium",
+    "productNameAr": "مشمش",
+    "productNameEn": "apricot",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://png.pngtree.com/png-vector/20231102/ourmid/pngtree-apricot-on-white-background-healthy-organic-png-image_10395951.png",
+    "variants": [
+      {
+        "variantId": "imported - meshmesh - premium",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد فاخر",
+        "attributesEn": "Premium Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-Cherry-wafra-32533",
+    "productNameAr": "كريز",
+    "productNameEn": "Cherry",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hcf/hbb/10065711988766/32533_main.jpg?im=Resize=(300,300)",
+    "variants": [
+      {
+        "variantId": "imported-Cherry-wafra-32533",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-kastinaa- abu farw",
+    "productNameAr": "كستناء - أبو فرو",
+    "productNameEn": "chestnut",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://elafiya.com/cdn/shop/files/afiya-organic-turkish-chestnuts-raw-in-shell.jpg?v=1790885538&width=800",
+    "variants": [
+      {
+        "variantId": "imported-kastinaa- abu farw",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-blueberries-plat 190 gm",
+    "productNameAr": "بلو بيري",
+    "productNameEn": "BlueBerries",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://media.mapp.sa/414439/1617025303_F8FA2000-9BA6-4579-888F-8A4DE32299EB.png",
+    "variants": [
+      {
+        "variantId": "imported-blueberries-plat 190 gm",
+        "packageSize": 190,
+        "unit": "جم",
+        "unitEn": "Gm",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-Raspberry-Premium-wafra-401661---160-gram",
+    "productNameAr": "راسبيري",
+    "productNameEn": "Raspberry",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h2b/h5d/27582115610654/401661_main.jpg?im=Resize=(300,300)",
+    "variants": [
+      {
+        "variantId": "imported-Raspberry-Premium-wafra-401661---160-gram",
+        "packageSize": 160,
+        "unit": "جم",
+        "unitEn": "Gm",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-yellow-Dragon-Fruit",
+    "productNameAr": "فاكهة التنين",
+    "productNameEn": "Dragon Fruit",
+    "brandAr": "صفراء",
+    "brandEn": "Yellow",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/SAU/media/product/739124/1742809204/739124_main.jpg",
+    "variants": [
+      {
+        "variantId": "imported-yellow-Dragon-Fruit",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-Red-dragon-fruit",
+    "productNameAr": "فاكهة التنين",
+    "productNameEn": "dragon fruit",
+    "brandAr": "حمراء",
+    "brandEn": "Red ",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU92URLtrIM1uRQ3aHLENAEcEptSfchnPhYEJ4EtuWLubEnoVzZA94V-wR&s=10",
+    "variants": [
+      {
+        "variantId": "imported-Red-dragon-fruit",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-safargal-fruit",
+    "productNameAr": "سفرجل",
+    "productNameEn": "Quince",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.salla.sa/oBEzY/0350d940-92ee-46d4-9444-d8dc5f4dd7bb-1000x1000-lTngUK8Eja9kHGqsMn6dpDgY9mAnL4HLwQg3b7S9.jpg",
+    "variants": [
+      {
+        "variantId": "imported-safargal-fruit",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-grandilla-glass fruit-per piece",
+    "productNameAr": "جرانديلا - الفاكهة الزجاجية",
+    "productNameEn": "Grandilla - Glass Fruit",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hb8/h49/45476241080350/459600_main.jpg",
+    "variants": [
+      {
+        "variantId": "imported-grandilla-glass fruit-per piece",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "unitEn": "Piece",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-strawberry-apple-plate -125 gm",
+    "productNameAr": "تفاح فراولة",
+    "productNameEn": "Strawberry Apple",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://bf1af2.akinoncloudcdn.com/products/2024/09/09/71351/f4e69c68-1657-44c3-8f62-b049c8dc75c8.jpg",
+    "variants": [
+      {
+        "variantId": "imported-strawberry-apple-plate -125 gm",
+        "packageSize": 125,
+        "unit": "جم",
+        "unitEn": "Gm",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-red-imported-kiwi",
+    "productNameAr": "كيوي",
+    "productNameEn": "Kiwi",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPRkavowdciLHhX20lVtvw_qWo7fw3Vdq3OLbh8gPv-6Iv1RC6UOBTfQU&s=10",
+    "variants": [
+      {
+        "variantId": "imported-red-imported-kiwi",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-gold-imported-kiwi",
+    "productNameAr": "كيوي",
+    "productNameEn": "Kiwi",
+    "brandAr": "ذهبي",
+    "brandEn": "Golden",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/SAU/media/product/562449/1765705345/562449_main.jpg",
+    "variants": [
+      {
+        "variantId": "imported-gold-imported-kiwi",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-green-Pineapples-wafra-",
+    "productNameAr": "أناناس",
+    "productNameEn": "Pineapples",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.salla.sa/onoVdB/90fd3417-f184-4d89-ad06-b9e1ebab84d8-500x500-OBWK5wNorG8RTHQuRcQvcJGflmguMD7GPs09zkDV.png",
+    "variants": [
+      {
+        "variantId": "imported-green-Pineapples-wafra-",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-litchi-estewaei",
+    "productNameAr": "ليتشي استوائي",
+    "productNameEn": "Tropical Lychee",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZeTV9RoYCPjEpDKZlc4s171aVGWZIaD6asvFfksrrrA&s=10",
+    "variants": [
+      {
+        "variantId": "imported-litchi-estewaei",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "premium-harankash",
+    "productNameAr": "حرنكش",
+    "productNameEn": "Groundcherry",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.salla.sa/YgABqj/IkEj8JLmuQ5HpCxPFbWOtOvSwczoXaeWOtoA9FWY.jpg",
+    "variants": [
+      {
+        "variantId": "premium-harankash",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "فاخر",
+        "attributesEn": "Premium",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "pealed-mekashar-harankash-plate",
+    "productNameAr": "حرنكش",
+    "productNameEn": "Groundcherry",
+    "brandAr": "مقشر",
+    "brandEn": "Pealed",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.salla.sa/YgABqj/IkEj8JLmuQ5HpCxPFbWOtOvSwczoXaeWOtoA9FWY.jpg",
+    "variants": [
+      {
+        "variantId": "pealed-mekashar-harankash-plate",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "bar7i-bala7",
+    "productNameAr": "بلح",
+    "productNameEn": "Dates",
+    "brandAr": "برحي",
+    "brandEn": "Barhi",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h38/h00/35139574104094/134087_main.jpg",
+    "variants": [
+      {
+        "variantId": "bar7i-bala7",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported- black-grapes",
+    "productNameAr": "عنب",
+    "productNameEn": "Grapes",
+    "brandAr": "أسود",
+    "brandEn": "Black",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hdb/h2e/14379754979358/77808_main.jpg",
+    "variants": [
+      {
+        "variantId": "imported- black-grapes",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "imported-scarlett-grapes",
+    "productNameAr": "عنب",
+    "productNameEn": "Grapes",
+    "brandAr": "سكارليت",
+    "brandEn": "Scarlett",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://alriyfs.com/cdn/shop/files/1000258196.jpg?v=1794935331&width=1024",
+    "variants": [
+      {
+        "variantId": "imported-scarlett-grapes",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "مستورد",
+        "attributesEn": "Imported",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "sugary-apples",
+    "productNameAr": "تفاح",
+    "productNameEn": "Apples",
+    "brandAr": "سكري",
+    "brandEn": "Sugary",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://benselemanmarket.com/wp-content/uploads/2025/02/11228-1.webp",
+    "variants": [
+      {
+        "variantId": "sugary-apples",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "youssafy-local",
+    "productNameAr": "يوسفي",
+    "productNameEn": "Tangerine",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hff/he4/51687481901086/77993_main.jpg",
+    "variants": [
+      {
+        "variantId": "youssafy-local",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "sugary-watermelon-per-kg",
+    "productNameAr": "بطيخ",
+    "productNameEn": "Watermelon",
+    "brandAr": "سكري",
+    "brandEn": "Sugary",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://images.todoorstep.com/product/453580/Ar.jpg?t=1744675200",
+    "variants": [
+      {
+        "variantId": "sugary-watermelon-per-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "red-stripped-watermelon-per-kg",
+    "productNameAr": "بطيخ",
+    "productNameEn": "Watermelon",
+    "brandAr": "أحمر مخطط",
+    "brandEn": "Stripped Red",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.salla.sa/DGvwXd/28b575f9-378e-4d67-b64b-8ab44ac51574-1000x838.29787234043-geKF9G0CiwebTlAHRqdbimwLZ2KibFb2jKa3aJyp.png",
+    "variants": [
+      {
+        "variantId": "red-stripped-watermelon-per-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "premium-tin-fig",
+    "productNameAr": "تين",
+    "productNameEn": "Fig",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBnIGP9qCwfUcWRf54ggCiTkL-i4ZPDeqFCMgIjav0wiGaFoIxmL8OrT9v&s=10",
+    "variants": [
+      {
+        "variantId": "premium-tin-fig",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "فاخر",
+        "attributesEn": "Premium",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "super-syrian-apples",
+    "productNameAr": "تفاح",
+    "productNameEn": "Apples",
+    "brandAr": "سوري",
+    "brandEn": "Syrian",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://alhabeebmarket.com/syrian-yellow-apples-by-weight",
+    "variants": [
+      {
+        "variantId": "super-syrian-apples",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "سوبر",
+        "attributesEn": "Super",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "extra-syrian-apples",
+    "productNameAr": "تفاح",
+    "productNameEn": "Apples",
+    "brandAr": "سوري",
+    "brandEn": "Syrian",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://alhabeebmarket.com/syrian-yellow-apples-by-weight",
+    "variants": [
+      {
+        "variantId": "extra-syrian-apples",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "إكسترا",
+        "attributesEn": "Extra",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "iranian-premium-apples",
+    "productNameAr": "تفاح",
+    "productNameEn": "Apples",
+    "brandAr": "إيراني",
+    "brandEn": "Iranian",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfzEDzYEic9xwyVOdD9bT_vlteKmpkDz89SMkc6lRibxJG_xJwzEhuDIFw&s=10",
+    "variants": [
+      {
+        "variantId": "iranian-premium-apples",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "فاخر",
+        "attributesEn": "Premium",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "syrian-sugary-Plum-barqoq-wafra-32501",
+    "productNameAr": "برقوق",
+    "productNameEn": "Plums",
+    "brandAr": "سوري سكري",
+    "brandEn": "Sugary Syrian",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://bf1af2.akinoncloudcdn.com/products/2024/09/27/160607/64bed166-f40d-4c63-96f3-2fe63eeba5e7.jpg",
+    "variants": [
+      {
+        "variantId": "syrian-sugary-Plum-barqoq-wafra-32501",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "premium-cremmison-grapes",
+    "productNameAr": "عنب",
+    "productNameEn": "Grapes",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://bf1af2.akinoncloudcdn.com/products/2026/10/17/71593/62a7b965-f9dc-43e1-915c-0d185881f472_size1920x1920.jpg",
+    "variants": [
+      {
+        "variantId": "premium-cremmison-grapes",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "فاخر",
+        "attributesEn": "Premium",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
+    "productId": "sugary-oranges",
+    "productNameAr": "برتقال",
+    "productNameEn": "Oranges",
+    "brandAr": "سكري",
+    "brandEn": "Sugary",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyEfEss2sVMv6pppm8dl36R82TQlZvqirlP5qxuJS2O4LNR68xcpeWJig&s=10",
+    "variants": [
+      {
+        "variantId": "sugary-oranges",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshfruits"
+      }
+    ]
+  },
+  {
     "productId": "Balady Beef Cubes",
     "productNameAr": "لحم بقري",
     "productNameEn": "Beef",
     "categoryId": "cat_freshmeat",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf7/h69/62786093219870/426174_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Balady Beef Cubes",
@@ -23895,6 +24434,7 @@
     "productNameEn": "Beef Liver",
     "categoryId": "cat_freshmeat",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h75/hb4/62041792512030/625174_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Beef Liver",
@@ -24147,6 +24687,7 @@
     "productNameEn": "White Chicken",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "white-fresh-chicken",
@@ -24179,6 +24720,7 @@
     "productNameEn": "Chicken Breast Fillet",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h42/h3e/30490076577822/31776_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Breast Fillet",
@@ -24289,6 +24831,8 @@
     "productId": "Olivetta-Lemon-Safflower-wafra-376758",
     "productNameAr": "ليمون معصفر",
     "productNameEn": "Lemon Safflower",
+    "brandAr": "أوليفيتا",
+    "brandEn": "Olivetta",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h85/hb1/50311266369566/376758_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24297,8 +24841,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أوليفيتا",
-        "attributesEn": "Olivetta",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24307,6 +24849,8 @@
     "productId": "White-Eggplants-wafra-32607",
     "productNameAr": "باذنجان",
     "productNameEn": "Eggplants",
+    "brandAr": "أبيض",
+    "brandEn": "White",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h86/h58/10197370109982/32607_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24315,8 +24859,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أبيض",
-        "attributesEn": "White",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24325,6 +24867,8 @@
     "productId": "Black-Eggplants-wafra-32608",
     "productNameAr": "باذنجان",
     "productNameEn": "Eggplants",
+    "brandAr": "أسود",
+    "brandEn": "Black",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h57/hf2/9291269472286/32608_main.jpeg?im=Resize=(300,300)",
     "variants": [
@@ -24333,8 +24877,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أسود",
-        "attributesEn": "Black",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24343,6 +24885,8 @@
     "productId": "Belco-Black-Eggplant-wafra-641464",
     "productNameAr": "باذنجان",
     "productNameEn": "Eggplants",
+    "brandAr": "أسود بيلكو",
+    "brandEn": "Belco Black",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/641464/1730106603/641464_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24351,8 +24895,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أسود بيلكو",
-        "attributesEn": "Belco Black",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24361,6 +24903,8 @@
     "productId": "Eggplant-wafra-33091",
     "productNameAr": "باذنجان",
     "productNameEn": "Eggplants",
+    "brandAr": "رومي",
+    "brandEn": "Roumi",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h21/h13/51925520318494/33091_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24369,8 +24913,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "رومي",
-        "attributesEn": "Roumi",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24379,6 +24921,8 @@
     "productId": "Big-Eggplants-wafra-32606",
     "productNameAr": "باذنجان",
     "productNameEn": "Eggplants",
+    "brandAr": "كبير",
+    "brandEn": "Big",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h1c/h83/62465476722718/32606_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24387,8 +24931,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "كبير",
-        "attributesEn": "Big",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24413,6 +24955,8 @@
     "productId": "Spring-Onion---Jumbo-wafra-500831",
     "productNameAr": "بصل اخضر ",
     "productNameEn": "Spring Onion",
+    "brandAr": "جامبو",
+    "brandEn": "Jumbo",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h03/h26/35139579772958/500831_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24421,8 +24965,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "جامبو",
-        "attributesEn": "Jumbo",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24431,6 +24973,8 @@
     "productId": "White-Onion-wafra-32763",
     "productNameAr": "بصل",
     "productNameEn": "Onion",
+    "brandAr": "أبيض",
+    "brandEn": "White",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h08/h5d/14257452646430/32763_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24439,8 +24983,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أبيض",
-        "attributesEn": "White",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24449,6 +24991,8 @@
     "productId": "Red-Onions-wafra-32762",
     "productNameAr": "بصل",
     "productNameEn": "Onion",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h7c/heb/35139576823838/32762_main.jpg?im=Resize=(300,300)",
     "homeSuggested": true,
@@ -24458,8 +25002,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر",
-        "attributesEn": "Red",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24484,6 +25026,8 @@
     "productId": "Baby-Potato-wafra-662685",
     "productNameAr": "بطاطس",
     "productNameEn": "Potato",
+    "brandAr": "صغيرة",
+    "brandEn": "Baby",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/662685/1763473630/662685_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24492,8 +25036,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "صغيرة",
-        "attributesEn": "Baby",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24502,6 +25044,8 @@
     "productId": "Potato-for-Cooking-wafra-32750",
     "productNameAr": "بطاطس",
     "productNameEn": "Potato",
+    "brandAr": "للطبخ",
+    "brandEn": "for Cooking",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h07/hc6/35139577020446/32750_main.jpg?im=Resize=(300,300)",
     "homeSuggested": true,
@@ -24511,8 +25055,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "للطبخ",
-        "attributesEn": "for Cooking",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24521,6 +25063,8 @@
     "productId": "Potato-for-Frying-wafra-157967",
     "productNameAr": "بطاطس",
     "productNameEn": "Potato",
+    "brandAr": "للقلي",
+    "brandEn": "for Frying",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hb2/h51/35139573841950/157967_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24529,8 +25073,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "للقلي",
-        "attributesEn": "for Frying",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24555,6 +25097,8 @@
     "productId": "Red-Beets-wafra-32591",
     "productNameAr": "بنجر",
     "productNameEn": "Beet",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf7/hcf/35139576004638/32591_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24563,8 +25107,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر",
-        "attributesEn": "Red",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24573,6 +25115,8 @@
     "productId": "local-Garlic-wafra-32760",
     "productNameAr": "ثوم",
     "productNameEn": "Garlic",
+    "brandAr": "بلدي",
+    "brandEn": "Local",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/he4/hee/35139576922142/32760_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24581,8 +25125,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "بلدي",
-        "attributesEn": "Local",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24591,16 +25133,16 @@
     "productId": "Chinese-Garlic-wafra-32760",
     "productNameAr": "ثوم",
     "productNameEn": "Garlic",
+    "brandAr": "صيني",
+    "brandEn": "Garlic",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/he4/hee/35139576922142/32760_main.jpg?im=Resize=(300,300)",
     "variants": [
       {
         "variantId": "Chinese-Garlic-wafra-32760",
         "packageSize": 1,
-        "unit": "كيلو",
-        "unitEn": "Kg",
-        "attributesAr": "صيني",
-        "attributesEn": "Garlic",
+        "unit": "ربطة",
+        "unitEn": "pack",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24641,16 +25183,16 @@
     "productId": "Top-Crops-Red-Leaf-Lettuce-wafra-655185---200-gm",
     "productNameAr": "خس",
     "productNameEn": "Lettuce",
+    "brandAr": "أحمر توب كروبس",
+    "brandEn": "Top Crops Red Leaf",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/655185/1749729603/655185_main.jpg?im=Resize=(300,300)",
     "variants": [
       {
         "variantId": "Top-Crops-Red-Leaf-Lettuce-wafra-655185---200-gm",
         "packageSize": 200,
-        "unit": "جرام",
-        "unitEn": "G",
-        "attributesAr": "أحمر توب كروبس",
-        "attributesEn": "Top Crops Red Leaf",
+        "unit": "جم",
+        "unitEn": "Gm",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24659,6 +25201,8 @@
     "productId": "Top-Crops-Red-Oakleaf-Lettuce-wafra-655188",
     "productNameAr": "خس",
     "productNameEn": "Lettuce",
+    "brandAr": "أوكليف أحمر توب كروبس",
+    "brandEn": "Top-Crops Red Oakleaf",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/655188/1748860204/655188_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24667,8 +25211,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أوكليف أحمر توب كروبس",
-        "attributesEn": "Top-Crops Red Oakleaf",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24677,6 +25219,8 @@
     "productId": "Top-Crops-Batavia-Lettuce-wafra-655182",
     "productNameAr": "خس",
     "productNameEn": "Lettuce",
+    "brandAr": "باتافيا توب كروبس",
+    "brandEn": "Top-Crops Batavia",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/655182/1748860204/655182_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24685,8 +25229,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "باتافيا توب كروبس",
-        "attributesEn": "Top-Crops Batavia",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24695,6 +25237,8 @@
     "productId": "Green-Latoga-wafra-443767",
     "productNameAr": "خس",
     "productNameEn": "Lettuce",
+    "brandAr": "لاتوجا أخضر",
+    "brandEn": "Green",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h29/h40/9342416650270/443767_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24703,8 +25247,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "لاتوجا أخضر",
-        "attributesEn": "Green",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24713,6 +25255,8 @@
     "productId": "Lollo-Rosso-Green-Lettuce-wafra-289478",
     "productNameAr": "خس",
     "productNameEn": "Lettuce",
+    "brandAr": "لولو روسو أخضر",
+    "brandEn": "Lollo Rosso Green",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hff/h18/10066483118110/289478_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24721,8 +25265,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "لولو روسو أخضر",
-        "attributesEn": "Lollo Rosso Green",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24731,16 +25273,16 @@
     "productId": "Top-Crops-Mixed-Lettuce-wafra-655183---200-gm",
     "productNameAr": "خس",
     "productNameEn": "Lettuce",
+    "brandAr": "مشكل توب كروبس",
+    "brandEn": "Top Crops Mixed ",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/655183/1749729603/655183_main.jpg?im=Resize=(300,300)",
     "variants": [
       {
         "variantId": "Top-Crops-Mixed-Lettuce-wafra-655183---200-gm",
         "packageSize": 200,
-        "unit": "جرام",
-        "unitEn": "G",
-        "attributesAr": "مشكل توب كروبس",
-        "attributesEn": "Top Crops Mixed ",
+        "unit": "جم",
+        "unitEn": "Gm",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24749,6 +25291,8 @@
     "productId": "Cucumber-wafra-32594",
     "productNameAr": "خيار",
     "productNameEn": "Cucumber",
+    "brandAr": "بلدي",
+    "brandEn": "Local",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/he3/h84/35139575906334/32594_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24757,8 +25301,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "بلدي",
-        "attributesEn": "Local",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24767,6 +25309,8 @@
     "productId": "English-Cucumber-wafra-447582",
     "productNameAr": "خيار",
     "productNameEn": "Cucumber",
+    "brandAr": "انجليزي",
+    "brandEn": "Cucumber",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/447582/1736782203/447582_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24775,8 +25319,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "انجليزي",
-        "attributesEn": "Cucumber",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24801,16 +25343,16 @@
     "productId": "Rosemary-Balady-wafra-365349---100-g",
     "productNameAr": "روز ماري",
     "productNameEn": "Rosemary",
+    "brandAr": "بلدي",
+    "brandEn": "Local",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h2f/h55/10066811977758/365349_main.jpg?im=Resize=(300,300)",
     "variants": [
       {
         "variantId": "Rosemary-Balady-wafra-365349---100-g",
         "packageSize": 100,
-        "unit": "جرام",
-        "unitEn": "G",
-        "attributesAr": "بلدي",
-        "attributesEn": "Local",
+        "unit": "جم",
+        "unitEn": "Gm",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24819,16 +25361,16 @@
     "productId": "Italian-Basil-wafra-272347---100gm",
     "productNameAr": "ريحان",
     "productNameEn": "Basil",
+    "brandAr": "إيطالي",
+    "brandEn": "Italian",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h46/h07/35139574366238/272347_main.jpg?im=Resize=(300,300)",
     "variants": [
       {
         "variantId": "Italian-Basil-wafra-272347---100gm",
         "packageSize": 100,
-        "unit": "جرام",
-        "unitEn": "G",
-        "attributesAr": "إيطالي",
-        "attributesEn": "Italian",
+        "unit": "جم",
+        "unitEn": "Gm",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24853,16 +25395,16 @@
     "productId": "Baby-Spinach-wafra-33201---100-gram",
     "productNameAr": "سبانخ",
     "productNameEn": "Spinach",
+    "brandAr": "صغيرة",
+    "brandEn": "Baby",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h18/hc6/9342284529694/33201_main.jpg?im=Resize=(300,300)",
     "variants": [
       {
         "variantId": "Baby-Spinach-wafra-33201---100-gram",
         "packageSize": 100,
-        "unit": "جرام",
-        "unitEn": "G",
-        "attributesAr": "صغيرة",
-        "attributesEn": "Baby",
+        "unit": "جم",
+        "unitEn": "Gm",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24871,6 +25413,8 @@
     "productId": "Premium-Spinach-wafra-287354---500-gram",
     "productNameAr": "سبانخ",
     "productNameEn": "Spinach",
+    "brandAr": "ممتازة",
+    "brandEn": "Premium",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf9/h09/12838274498590/287354_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24879,8 +25423,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "ممتازة",
-        "attributesEn": "Premium",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24889,6 +25431,8 @@
     "productId": "Shamya-Egyptian-Grape-Leaf-wafra-590278---900gm",
     "productNameAr": "ورق عنب",
     "productNameEn": "Grape Leaf",
+    "brandAr": "شامية مصرية",
+    "brandEn": "Shamya Egyptian",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h9f/h41/49736804892702/590278_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24897,8 +25441,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "شامية مصرية",
-        "attributesEn": "Shamya Egyptian",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24907,6 +25449,8 @@
     "productId": "Balady-Tomatoes-wafra-32631",
     "productNameAr": "طماطم",
     "productNameEn": "Tomatoes",
+    "brandAr": "بلدي",
+    "brandEn": "Balady",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/32631/1765112454/32631_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24915,8 +25459,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "بلدي",
-        "attributesEn": "Balady",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24925,6 +25467,8 @@
     "productId": "Grade-A-Tomato-wafra-479987",
     "productNameAr": "طماطم",
     "productNameEn": "Tomatoes",
+    "brandAr": "درجة أولي",
+    "brandEn": "Grade A",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h78/h9c/9342679187486/479987_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24933,8 +25477,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "درجة أولي",
-        "attributesEn": "Grade A",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24943,6 +25485,8 @@
     "productId": "Cherry-Tomatoes-wafra-287361---250-gram",
     "productNameAr": "طماطم",
     "productNameEn": "Tomatoes",
+    "brandAr": "شيري",
+    "brandEn": "Cherry ",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h56/h0a/35139574431774/287361_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24951,8 +25495,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "شيري",
-        "attributesEn": "Cherry ",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24967,8 +25509,8 @@
       {
         "variantId": "Lemon-Grass-wafra-401239---100-gram",
         "packageSize": 100,
-        "unit": "جرام",
-        "unitEn": "G",
+        "unit": "جم",
+        "unitEn": "Gm",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24977,6 +25519,8 @@
     "productId": "White-Radish-wafra-32597",
     "productNameAr": "فجل",
     "productNameEn": "Radish",
+    "brandAr": "أبيض",
+    "brandEn": "White",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h56/h77/35139575513118/32597_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -24985,8 +25529,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أبيض",
-        "attributesEn": "White",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -24995,6 +25537,8 @@
     "productId": "Red-Radish-wafra-32598",
     "productNameAr": "فجل",
     "productNameEn": "Radish",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hc6/h44/10065717854238/32598_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25003,8 +25547,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر",
-        "attributesEn": "Red",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25013,6 +25555,8 @@
     "productId": "Grade-A-Mixed-Capsicum-wafra-287358",
     "productNameAr": "فلفل",
     "productNameEn": "Capsicum",
+    "brandAr": "الوان",
+    "brandEn": "Mixed",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXbVcbNAW8DR0dt-6x6plVGkb9dWC3ZwL2p5JWJxoJ6-cI0Qe94EEYaasX&s=10",
     "homeSuggested": true,
@@ -25022,8 +25566,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "الوان",
-        "attributesEn": "Mixed",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25032,6 +25574,8 @@
     "productId": "Red-Capsicum-wafra-109429",
     "productNameAr": "فلفل",
     "productNameEn": "Capsicum",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h97/h06/35139574300702/109429_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25040,8 +25584,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر",
-        "attributesEn": "Red",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25050,6 +25592,8 @@
     "productId": "Hungarian-Red-Sweet-Capsicum-wafra-609479",
     "productNameAr": "فلفل",
     "productNameEn": "Capsicum",
+    "brandAr": "أحمر حلو مجري",
+    "brandEn": "Hungarian Red Sweet",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h68/hb2/63492357390366/609479_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25058,8 +25602,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر حلو مجري",
-        "attributesEn": "Hungarian Red Sweet",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25068,6 +25610,8 @@
     "productId": "Green-Capsicum-wafra-444979",
     "productNameAr": "فلفل",
     "productNameEn": "Capsicum",
+    "brandAr": "أخضر",
+    "brandEn": "Green",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf9/hd9/12832637550622/444979_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25076,8 +25620,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أخضر",
-        "attributesEn": "Green",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25086,6 +25628,8 @@
     "productId": "Chili-Green-Tall-wafra-396924",
     "productNameAr": "فلفل",
     "productNameEn": "Capsicum",
+    "brandAr": "أخضر طويل",
+    "brandEn": "Chili Green",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hd2/ha8/9342687608862/396924_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25094,8 +25638,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أخضر طويل",
-        "attributesEn": "Chili Green",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25104,6 +25646,8 @@
     "productId": "Yellow-Capsicum-wafra-109427",
     "productNameAr": "فلفل",
     "productNameEn": "Capsicum",
+    "brandAr": "أصفر",
+    "brandEn": "Yellow ",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/ha7/h62/35139573350430/109427_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25112,8 +25656,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أصفر",
-        "attributesEn": "Yellow ",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25122,6 +25664,8 @@
     "productId": "Balady-Bell-Peppers-wafra-32652",
     "productNameAr": "فلفل",
     "productNameEn": "Capsicum",
+    "brandAr": "رومي بلدي",
+    "brandEn": "Balady Bell",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h6d/he5/35139576692766/32652_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25130,8 +25674,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "رومي بلدي",
-        "attributesEn": "Balady Bell",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25220,6 +25762,8 @@
     "productId": "White-Cabbage-wafra-32601",
     "productNameAr": "كرنب",
     "productNameEn": "Cabbage",
+    "brandAr": "أبيض",
+    "brandEn": "White",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h25/h8c/14623068979230/32601_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25228,8 +25772,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أبيض",
-        "attributesEn": "White",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25238,6 +25780,8 @@
     "productId": "Red-Cabbage-wafra-32602",
     "productNameAr": "كرنب",
     "productNameEn": "Cabbage",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h31/hd7/10065707270174/32602_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25246,8 +25790,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر",
-        "attributesEn": "Red",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25272,6 +25814,8 @@
     "productId": "Adalia-Lemon-wafra-32485",
     "productNameAr": "ليمون",
     "productNameEn": "Lemon",
+    "brandAr": "أضاليا",
+    "brandEn": "Adalia",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hae/h0a/35139574464542/32485_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25280,8 +25824,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أضاليا",
-        "attributesEn": "Adalia",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25290,6 +25832,8 @@
     "productId": "Balady-Lemon-wafra-32483",
     "productNameAr": "ليمون",
     "productNameEn": "Lemon",
+    "brandAr": "بلدي",
+    "brandEn": "Balady",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hfa/h1b/35139574988830/32483_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25298,8 +25842,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "بلدي",
-        "attributesEn": "Balady",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25308,6 +25850,8 @@
     "productId": "Olivetta-Lemon-Mix-wafra-376757",
     "productNameAr": "ليمون",
     "productNameEn": "Lemon",
+    "brandAr": "ميكس أوليفتا",
+    "brandEn": "Olivetta Mix",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h1f/hef/17045051539486/376757_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25316,8 +25860,6 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "ميكس أوليفتا",
-        "attributesEn": "Olivetta Mix",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25331,9 +25873,9 @@
     "variants": [
       {
         "variantId": "Mushroom-wafra-447669---200-gm",
-        "packageSize": 250,
-        "unit": "جرام",
-        "unitEn": "G",
+        "packageSize": 1,
+        "unit": "طبق",
+        "unitEn": "Plate",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25342,16 +25884,16 @@
     "productId": "Brown-Mushroom-wafra-289419----250-gm",
     "productNameAr": "مشروم",
     "productNameEn": "Mushroom",
+    "brandAr": "بني",
+    "brandEn": "Brown ",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hac/h77/35139575545886/289419_main.jpg?im=Resize=(300,300)",
     "variants": [
       {
         "variantId": "Brown-Mushroom-wafra-289419----250-gm",
-        "packageSize": 250,
-        "unit": "جرام",
-        "unitEn": "G",
-        "attributesAr": "بني",
-        "attributesEn": "Brown ",
+        "packageSize": 1,
+        "unit": "طبق",
+        "unitEn": "Plate",
         "categoryId": "cat_freshvegetables"
       }
     ]
@@ -25360,6 +25902,8 @@
     "productId": "Red-Oak-Leaf-wafra-324019",
     "productNameAr": "ورق بلوط",
     "productNameEn": "Oak Leaf",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/had/hf7/49083048787998/324019_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -25368,8 +25912,140 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
-        "attributesAr": "أحمر",
-        "attributesEn": "Red",
+        "categoryId": "cat_freshvegetables"
+      }
+    ]
+  },
+  {
+    "productId": "Grade-A-Tomato-wafra-Full Box Qafas",
+    "productNameAr": "طماطم",
+    "productNameEn": "Tomatoes",
+    "brandAr": "درجة أولي",
+    "brandEn": "Grade A",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h78/h9c/9342679187486/479987_main.jpg?im=Resize=(300,300)"
+  },
+  {
+    "productId": "sowab-Cucumber-wafra-32594",
+    "productNameAr": "خيار",
+    "productNameEn": "Cucumber",
+    "brandAr": "صوب فريش",
+    "brandEn": "Fresh",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/he3/h84/35139575906334/32594_main.jpg?im=Resize=(300,300)"
+  },
+  {
+    "productId": "small-Onions-wafra-32762",
+    "productNameAr": "بصل",
+    "productNameEn": "Onion",
+    "brandAr": "صغير",
+    "brandEn": "Small",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h7c/heb/35139576823838/32762_main.jpg?im=Resize=(300,300)",
+    "homeSuggested": true
+  },
+  {
+    "productId": "fasoolia-green",
+    "productNameAr": "فاصوليا",
+    "productNameEn": "Beans",
+    "brandAr": "خضراء",
+    "brandEn": "Green",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://hungerstation.dhmedia.io/image/product-information-management/6923040b5146afb8014e05af.jpeg?width=1440&quality=75&webp=true",
+    "variants": [
+      {
+        "variantId": "fasoolia-green",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-peans-basla",
+    "productNameAr": "بسلة",
+    "productNameEn": "Peas",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://static.webteb.net/images/content/tbl_articles_article_18967_273e6d991ab-6fca-4572-983f-d42147d74db5.jpg",
+    "variants": [
+      {
+        "variantId": "fresh-peans-basla",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
+      }
+    ]
+  },
+  {
+    "productId": "fool-greeen",
+    "productNameAr": "فول",
+    "productNameEn": "Beans",
+    "brandAr": "أخضر",
+    "brandEn": "Fava ",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://cdn.salla.sa/alpwW/PoUnPCsgaUTwe77FhU7OsXBIysbDH45rHszCXVHM.png",
+    "variants": [
+      {
+        "variantId": "fool-greeen",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshvegetables"
+      }
+    ]
+  },
+  {
+    "productId": "small-mahshi-Cabbage-wafra-32603-per piece",
+    "productNameAr": "كرنب",
+    "productNameEn": "Cabbage",
+    "brandAr": "صغير",
+    "brandEn": "Small",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hd7/h23/9342436540446/32603_main.jpg?im=Resize=(300,300)",
+    "variants": [
+      {
+        "variantId": "small-mahshi-Cabbage-wafra-32603-per piece",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "unitEn": "Piece",
+        "categoryId": "cat_freshvegetables"
+      }
+    ]
+  },
+  {
+    "productId": "medium-mahshi-Cabbage-wafra-32603-per piece",
+    "productNameAr": "كرنب",
+    "productNameEn": "Cabbage",
+    "brandAr": "وسط",
+    "brandEn": "Medium",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hd7/h23/9342436540446/32603_main.jpg?im=Resize=(300,300)",
+    "variants": [
+      {
+        "variantId": "medium-mahshi-Cabbage-wafra-32603-per piece",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "unitEn": "Piece",
+        "categoryId": "cat_freshvegetables"
+      }
+    ]
+  },
+  {
+    "productId": "large-mahshi-Cabbage-wafra-32603-per piece",
+    "productNameAr": "كرنب",
+    "productNameEn": "Cabbage",
+    "brandAr": "كبير",
+    "brandEn": "Large",
+    "categoryId": "cat_freshvegetables",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hd7/h23/9342436540446/32603_main.jpg?im=Resize=(300,300)",
+    "variants": [
+      {
+        "variantId": "large-mahshi-Cabbage-wafra-32603-per piece",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "unitEn": "Piece",
         "categoryId": "cat_freshvegetables"
       }
     ]
