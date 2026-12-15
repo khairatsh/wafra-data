@@ -1,5 +1,1047 @@
 [
   {
+    "priceId": "albdellatifaltarshoubi Vaseline Original Moisturizing Jelly - 100ml",
+    "variantId": "Vaseline Original Moisturizing Jelly - 100ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 12000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Vaseline Original Moisturizing Jelly - 250ml",
+    "variantId": "Vaseline Original Moisturizing Jelly - 250ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 22800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Vaseline Original Moisturizing Jelly - 50ml",
+    "variantId": "Vaseline Original Moisturizing Jelly - 50ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 7380,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Beesline Future Barrier Cream",
+    "variantId": "Beesline Future Barrier Cream",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 120000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Beesline Everyone Barrier Cream",
+    "variantId": "Beesline Everyone Barrier Cream",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 120000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Beesline Instant Bright Day Cream",
+    "variantId": "Beesline Instant Bright Day Cream",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 99900,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Beesline Unifying Brightening Serum",
+    "variantId": "Beesline Unifying Brightening Serum",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 99900,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Beesline Super Hydrating Serum",
+    "variantId": "Beesline Super Hydrating Serum",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 99900,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Always 2 in 1 Feather Soft Long Sanitary Pads - Maxi Thick - 44 Pads",
+    "variantId": "Always 2 in 1 Feather Soft Long Sanitary Pads - Maxi Thick - 44 Pads",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 16300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Always Daily Liners Comfort Protect Individually Wrapped - 20 Pads",
+    "variantId": "Always Daily Liners Comfort Protect Individually Wrapped - 20 Pads",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 9000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molped Antibacterial Long Pads - Maxi Thick - 18 Pads",
+    "variantId": "Molped Antibacterial Long Pads - Maxi Thick - 18 Pads",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 6900,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Sofy Lump Free - Maxi Thick Long - 16 Pads",
+    "variantId": "Sofy Lump Free - Maxi Thick Long - 16 Pads",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 5500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Sofy Lump Free - Maxi Thick Long - Bundle Offer - 28 Pads",
+    "variantId": "Sofy Lump Free - Maxi Thick Long - Bundle Offer - 28 Pads",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 10500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Sofy Lump Free - Maxi Thick Long - Bundle Offer - 32 Pads",
+    "variantId": "Sofy Lump Free - Maxi Thick Long - Bundle Offer - 32 Pads",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 10500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Sofy Lump Free Long Pads - 16 Pads - 2 Pack",
+    "variantId": "Sofy Lump Free Long Pads - 16 Pads - 2 Pack",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 10500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Baby Joy Culotte Diaper - Large Size 4 - 58 Diaper",
+    "variantId": "Baby Joy Culotte Diaper - Large Size 4 - 58 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 38500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Baby Joy Culotte Diaper - Medium Size 3 - 58 Diaper",
+    "variantId": "Baby Joy Culotte Diaper - Medium Size 3 - 58 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 38500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Baby Joy Diapers - Junior Size 5 - 58 Diaper",
+    "variantId": "Baby Joy Diapers - Junior Size 5 - 58 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 44000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Baby Joy Diapers - Medium Size 3 - 58 Diaper",
+    "variantId": "Baby Joy Diapers - Medium Size 3 - 58 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 38500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Baby Joy Diapers Culotte Junior Size 5 - 52 Pieces",
+    "variantId": "Baby Joy Diapers Culotte Junior Size 5 - 52 Pieces",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 39000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Babyjoy Stretch Diapers - Size 1 Newborn 0-4 Kg - 60 Diapers",
+    "variantId": "Babyjoy Stretch Diapers - Size 1 Newborn 0-4 Kg - 60 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 32500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Babyjoy Stretch Diapers - Size 3 Medium 6-12 Kg - 80 Diapers",
+    "variantId": "Babyjoy Stretch Diapers - Size 3 Medium 6-12 Kg - 80 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 52000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Babyjoy Stretch Diapers - Size 4 Large 10-18 Kg - 80 Diapers",
+    "variantId": "Babyjoy Stretch Diapers - Size 4 Large 10-18 Kg - 80 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 52000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Babyjoy Swimming Diapers - Size 3-4 - 11 Pieces",
+    "variantId": "Babyjoy Swimming Diapers - Size 3-4 - 11 Pieces",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 18000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Babyjoy Swimming Diapers - Size 5-6 - 11 Pieces",
+    "variantId": "Babyjoy Swimming Diapers - Size 5-6 - 11 Pieces",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 18000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Baby Diapers - Size 1 Newborn 2-5 kg - 60 Diapers",
+    "variantId": "Molfix Baby Diapers - Size 1 Newborn 2-5 kg - 60 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 37000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Baby Diapers - Size 4 Maxi 7-18 kg - 58 Diapers",
+    "variantId": "Molfix Baby Diapers - Size 4 Maxi 7-18 kg - 58 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 44600,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Baby Diapers - Size 5 Junior 12-17 kg - 58 Diapers",
+    "variantId": "Molfix Baby Diapers - Size 5 Junior 12-17 kg - 58 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 51500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Baby Diapers - Size 6 X-Large 15+ kg - 48 Diapers",
+    "variantId": "Molfix Baby Diapers - Size 6 X-Large 15+ kg - 48 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 44400,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Baby Diapers - Size 6 X-Large 15+ kg - 64 Diapers",
+    "variantId": "Molfix Baby Diapers - Size 6 X-Large 15+ kg - 64 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 54200,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Baby Diapers Size 3 Midi 4-9 Kg - 58 Diapers",
+    "variantId": "Molfix Baby Diapers Size 3 Midi 4-9 Kg - 58 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 44600,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Pants Diaper Jumbo Pack Junior - Size 5 - 56 Pieces",
+    "variantId": "Molfix Pants Diaper Jumbo Pack Junior - Size 5 - 56 Pieces",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 51500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Pants Diaper Junior - Size 5 - 66 Pieces",
+    "variantId": "Molfix Pants Diaper Junior - Size 5 - 66 Pieces",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 57300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Premium Diapers - Extra Large Size 6 - 46 Diaper",
+    "variantId": "Molfix Premium Diapers - Extra Large Size 6 - 46 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 46000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Premium Diapers - Junior Size 5 - 56 Diaper",
+    "variantId": "Molfix Premium Diapers - Junior Size 5 - 56 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 53600,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Premium Diapers - Maxi Size 4 - 56 Diaper",
+    "variantId": "Molfix Premium Diapers - Maxi Size 4 - 56 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 46200,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Molfix Premium Diapers - Midi Size 3 - 56 Diaper",
+    "variantId": "Molfix Premium Diapers - Midi Size 3 - 56 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 46200,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Baby-Dry Diapers - Size 1 Newborn 2-5 Kg - 60 Diapers",
+    "variantId": "Pampers Baby-Dry Diapers - Size 1 Newborn 2-5 Kg - 60 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 38300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Baby-Dry Diapers - Size 2 Mini 3-8 Kg - 60 Diapers",
+    "variantId": "Pampers Baby-Dry Diapers - Size 2 Mini 3-8 Kg - 60 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 38300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Baby-Dry Diapers - Size 3 Medium 6-10 Kg - 58 Diapers",
+    "variantId": "Pampers Baby-Dry Diapers - Size 3 Medium 6-10 Kg - 58 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 44300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Baby-Dry Diapers - Size 4 Maxi 9-18 Kg - 58 Diapers",
+    "variantId": "Pampers Baby-Dry Diapers - Size 4 Maxi 9-18 Kg - 58 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 44300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Baby-Dry Diapers - Size 5 Junior 11-25 Kg - 58 Diapers",
+    "variantId": "Pampers Baby-Dry Diapers - Size 5 Junior 11-25 Kg - 58 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 49700,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Baby-Dry Diapers - Size 6 Extra Large +15 Kg - 48 Diapers",
+    "variantId": "Pampers Baby-Dry Diapers - Size 6 Extra Large +15 Kg - 48 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 43800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Diaper Pants - Size 3 - 58 Diaper",
+    "variantId": "Pampers Diaper Pants - Size 3 - 58 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 46200,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Diaper Pants - Size 5 - 58 Diaper",
+    "variantId": "Pampers Diaper Pants - Size 5 - 58 Diaper",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 49700,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Pants Diapers - Size 4 - 58 Diapers",
+    "variantId": "Pampers Pants Diapers - Size 4 - 58 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 44300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Care Baby Pants 3 Midi, 6-11 kg - 56 Diapers",
+    "variantId": "Pampers Premium Care Baby Pants 3 Midi, 6-11 kg - 56 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 47800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Care Baby Pants 4 Maxi, 9-14 kg - 44 Diapers",
+    "variantId": "Pampers Premium Care Baby Pants 4 Maxi, 9-14 kg - 44 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 47800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Care Baby Pants 5 Junior, 12-18 kg - 40 Diapers",
+    "variantId": "Pampers Premium Care Baby Pants 5 Junior, 12-18 kg - 40 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 47800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Care Diapers - Size 1 Newborn 2-5 Kg - 22 Diapers",
+    "variantId": "Pampers Premium Care Diapers - Size 1 Newborn 2-5 Kg - 22 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 18800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Care Diapers - Size 1 Newborn 2-5 Kg - 60 Diapers",
+    "variantId": "Pampers Premium Care Diapers - Size 1 Newborn 2-5 Kg - 60 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 41581,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Extra Care Diapers - Size 2 - 3-6 Kg - 96 Diapers",
+    "variantId": "Pampers Premium Extra Care Diapers - Size 2 - 3-6 Kg - 96 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 66500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Extra Care Diapers - Size 2 - 3-8 kg - 70 Diapers",
+    "variantId": "Pampers Premium Extra Care Diapers - Size 2 - 3-8 kg - 70 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 50327,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Extra Care Diapers - Size 3 - 6-10 kg - 62 Diapers",
+    "variantId": "Pampers Premium Extra Care Diapers - Size 3 - 6-10 kg - 62 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 51964,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Extra Care Diapers - Size 3 - 6-10 Kg - 84 Diapers",
+    "variantId": "Pampers Premium Extra Care Diapers - Size 3 - 6-10 Kg - 84 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 68427,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Pampers Premium Extra Care Diapers - Size 6 - 38 Diapers",
+    "variantId": "Pampers Premium Extra Care Diapers - Size 6 - 38 Diapers",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 50327,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Extraordinary Oil Midnight Serum for Dry Hair - 100ml",
+    "variantId": "Elvive Extraordinary Oil Midnight Serum for Dry Hair - 100ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 55000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Keratin Deep Treatment Mask - 470 ml",
+    "variantId": "Zero Frizz Keratin Deep Treatment Mask - 470 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 27500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L'Oreal Paris Elvive Serum Hydration for Hair - 150ml",
+    "variantId": "L'Oreal Paris Elvive Serum Hydration for Hair - 150ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 50000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Glyco Gloss Cream - 200ml",
+    "variantId": "Elvive Glyco Gloss Cream - 200ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 27300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L'Oréal Elvive Extraordinary Oil Replacement - 300 ml",
+    "variantId": "L'Oréal Elvive Extraordinary Oil Replacement - 300 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 19300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Hyaluronic Pure Serum for Oily Scalp - 102 ml",
+    "variantId": "Elvive Hyaluronic Pure Serum for Oily Scalp - 102 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 50000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Keratin Hair Treatment Leave In - 150 ml",
+    "variantId": "Zero Frizz Keratin Hair Treatment Leave In - 150 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 35000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Moisturizing Hair Mask for Curly Hair - 470ml",
+    "variantId": "Zero Frizz Moisturizing Hair Mask for Curly Hair - 470ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 27500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Triple Butter Corrective Hair Serum - 148ml",
+    "variantId": "Zero Frizz Triple Butter Corrective Hair Serum - 148ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 36000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Hair Serum with Keratin - 148 ml",
+    "variantId": "Zero Frizz Hair Serum with Keratin - 148 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 36000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Argan Oil Serum - 148ml",
+    "variantId": "Zero Frizz Argan Oil Serum - 148ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 36000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Butter Hair Mask - 470ml",
+    "variantId": "Zero Frizz Butter Hair Mask - 470ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 27500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Curly Oil Serum - 148ml",
+    "variantId": "Zero Frizz Curly Oil Serum - 148ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 36000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Loreal Paris Elvive Serum - 100ml",
+    "variantId": "Loreal Paris Elvive Serum - 100ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 67500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Zero Frizz Argan Oil Hair Mask - 470ml",
+    "variantId": "Zero Frizz Argan Oil Hair Mask - 470ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 27500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Glycolic Gloss Conditioner for Dull Hair - 200 ml",
+    "variantId": "Elvive Glycolic Gloss Conditioner for Dull Hair - 200 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 13800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Glycolic Gloss Conditioner for Dull Hair - 360 ml",
+    "variantId": "Elvive Glycolic Gloss Conditioner for Dull Hair - 360 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 22300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Glycolic Gloss Shampoo for Dull Hair - 400 ml",
+    "variantId": "Elvive Glycolic Gloss Shampoo for Dull Hair - 400 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 21300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Glycolic Gloss Shampoo for Dull Hair - 600 ml",
+    "variantId": "Elvive Glycolic Gloss Shampoo for Dull Hair - 600 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 27500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Hyaluron Pure Conditioner - 360ml",
+    "variantId": "Elvive Hyaluron Pure Conditioner - 360ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 22300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Elvive Hyaluronic Pure Shampoo - 600ml",
+    "variantId": "Elvive Hyaluronic Pure Shampoo - 600ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 27500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Advanced Care Clinic Forever Long Lengthening Conditioner - 230 ml",
+    "variantId": "Eva Advanced Care Clinic Forever Long Lengthening Conditioner - 230 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Advanced Care Clinic Forever Long Lengthening Shampoo - 230 ml",
+    "variantId": "Eva Advanced Care Clinic Forever Long Lengthening Shampoo - 230 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 15000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Advanced Care Clinic Growth Perfector Root Recharging Conditioner - 230 ml",
+    "variantId": "Eva Advanced Care Clinic Growth Perfector Root Recharging Conditioner - 230 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Advanced Care Clinic Growth Perfector Root Recharging Shampoo - 230 ml",
+    "variantId": "Eva Advanced Care Clinic Growth Perfector Root Recharging Shampoo - 230 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 15000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Conditioner Berries - 350ml",
+    "variantId": "Eva Conditioner Berries - 350ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 10625,
+    "regularPricePiastres": 12500,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Conditioner Coconut - 350ml",
+    "variantId": "Eva Conditioner Coconut - 350ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 12500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Conditioner Marshmallow - 350ml",
+    "variantId": "Eva Conditioner Marshmallow - 350ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 10625,
+    "regularPricePiastres": 12500,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Hair Strength Booster Blend Conditioner with Mocha Scent - 350 ml",
+    "variantId": "Eva Hair Strength Booster Blend Conditioner with Mocha Scent - 350 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 12500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Hair Strength Booster Blend Shampoo with Mocha Scent - 350 ml",
+    "variantId": "Eva Hair Strength Booster Blend Shampoo with Mocha Scent - 350 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 12000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Shampoo Berries - 350ml",
+    "variantId": "Eva Shampoo Berries - 350ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 12000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Eva Shampoo Marshmallow - 350ml",
+    "variantId": "Eva Shampoo Marshmallow - 350ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 12000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Herbal Essences Bio Renew Golden Moringa Oil Shampoo - 400 ml",
+    "variantId": "Herbal Essences Bio Renew Golden Moringa Oil Shampoo - 400 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 29311,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Herbal Essences Bio Renew Hydrate Coconut Milk Conditioner - 400 ml",
+    "variantId": "Herbal Essences Bio Renew Hydrate Coconut Milk Conditioner - 400 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 28457,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Herbal Essences Bio Renew Hydrate Coconut Milk Shampoo - 400 ml",
+    "variantId": "Herbal Essences Bio Renew Hydrate Coconut Milk Shampoo - 400 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 29311,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Herbal Essences Bio Renew Smooth Golden Moringa Oil Conditioner - 400 ml",
+    "variantId": "Herbal Essences Bio Renew Smooth Golden Moringa Oil Conditioner - 400 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 28457,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Herbal Essences Bio:Renew Repair Argan Oil of Morocco Shampoo - 400 ml",
+    "variantId": "Herbal Essences Bio:Renew Repair Argan Oil of Morocco Shampoo - 400 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 29311,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Herbal Sensation Shampoo with Argan Oil - 600 ml",
+    "variantId": "Herbal Sensation Shampoo with Argan Oil - 600 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 8090,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi Herbal Sensation Shampoo with Shea Butter - 600 ml",
+    "variantId": "Herbal Sensation Shampoo with Shea Butter - 600 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 8090,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L’oréal Paris Elvive Collagen + Lifter Volumizing Conditioner - 200ml",
+    "variantId": "L’oréal Paris Elvive Collagen + Lifter Volumizing Conditioner - 200ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 13800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L’oréal Paris Elvive Collagen + Lifter Volumizing Conditioner - 360ml",
+    "variantId": "L’oréal Paris Elvive Collagen + Lifter Volumizing Conditioner - 360ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 22300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L’oréal Paris Elvive Collagen + Lifter Volumizing Shampoo - 400ml",
+    "variantId": "L’oréal Paris Elvive Collagen + Lifter Volumizing Shampoo - 400ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 21300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L’oréal Paris Elvive Collagen + Lifter Volumizing Shampoo - 600ml",
+    "variantId": "L’oréal Paris Elvive Collagen + Lifter Volumizing Shampoo - 600ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 27500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L'Oreal Elvive Hyaluron Purifying Shampoo - 400ml",
+    "variantId": "L'Oreal Elvive Hyaluron Purifying Shampoo - 400ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 21300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L'Oréal Paris Elvive Conditioner - Dream Long Straight - 200ml",
+    "variantId": "L'Oréal Paris Elvive Conditioner - Dream Long Straight - 200ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 12800,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L'Oreal Paris Elvive Dream Long Straight Conditioner - 360ml",
+    "variantId": "L'Oreal Paris Elvive Dream Long Straight Conditioner - 360ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 20300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L'Oreal Paris Elvive Extraordinary Oil Conditioner - 360ml",
+    "variantId": "L'Oreal Paris Elvive Extraordinary Oil Conditioner - 360ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 20300,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
+    "priceId": "albdellatifaltarshoubi L'Oréal Paris Elvive Extraordinary Oil Conditioner for Normal to Dry Hair - 200 ml",
+    "variantId": "L'Oréal Paris Elvive Extraordinary Oil Conditioner for Normal to Dry Hair - 200 ml",
+    "storeId": "albdellatifaltarshoubi",
+    "pricePiastres": 12000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "الموقع الإلكتروني الرسمي",
+    "sourceEn": "Official Website"
+  },
+  {
     "priceId": "Carrier X Cool Split Air Conditioner ,1.5 horsepower Only Cooling ,White - KHEFT12N Price-B.TECH",
     "variantId": "Carrier X Cool Split Air Conditioner ,1.5 horsepower Only Cooling ,White - KHEFT12N",
     "storeId": "betech",
@@ -2891,16 +3933,6 @@
     "sourceEn": "B.Tech Official Website"
   },
   {
-    "priceId": "Hp 15-fd0557nia Laptop ,Intel Core i7-1355U 15.6 Inch ,512 GB SSD ,8 GB ,Intel Iris XE Graphics ,FreeDos - Natural Silver Price-B.TECH",
-    "variantId": "Hp 15-fd0557nia Laptop ,Intel Core i7-1355U 15.6 Inch ,512 GB SSD ,8 GB ,Intel Iris XE Graphics ,FreeDos - Natural Silver",
-    "storeId": "betech",
-    "pricePiastres": 4710000,
-    "priceType": "regular",
-    "observationDate": "2026-12-13",
-    "sourceAr": "موقع بي تك الرسمي",
-    "sourceEn": "B.Tech Official Website"
-  },
-  {
     "priceId": "Hp OmniBook 7 Aero Next Gen AI 13-bg1003ne C65YHEA Laptop ,AMD Ryzen AI 5 340 13.3 Inch ,512 GB SSD ,16 GB ,AMD Radeon 840M Graphics ,Windows 11 - Glacier Silver Price-B.TECH",
     "variantId": "Hp OmniBook 7 Aero Next Gen AI 13-bg1003ne C65YHEA Laptop ,AMD Ryzen AI 5 340 13.3 Inch ,512 GB SSD ,16 GB ,AMD Radeon 840M Graphics ,Windows 11 - Glacier Silver",
     "storeId": "betech",
@@ -4356,16 +5388,6 @@
     "variantId": "Lenovo LOQ 15IRX9 Gaming Laptop ,Intel Core i7-13650HX 15.6 Inch ,512 GB SSD ,16 GB ,NVIDIA GeForce RTX 4050 ,FreeDos - Grey",
     "storeId": "betech",
     "pricePiastres": 7727000,
-    "priceType": "regular",
-    "observationDate": "2026-12-13",
-    "sourceAr": "موقع بي تك الرسمي",
-    "sourceEn": "B.Tech Official Website"
-  },
-  {
-    "priceId": "Lenovo LOQ ESSENTIAL 15IRX11-83SC001NED Laptop ,Intel Core i7-13650HX 15.6 Inch ,512 GB SSD ,16 GB ,NVIDIA GeForce RTX 5050 ,Windows 11 - Luna Grey Price-B.TECH",
-    "variantId": "Lenovo LOQ ESSENTIAL 15IRX11-83SC001NED Laptop ,Intel Core i7-13650HX 15.6 Inch ,512 GB SSD ,16 GB ,NVIDIA GeForce RTX 5050 ,Windows 11 - Luna Grey",
-    "storeId": "betech",
-    "pricePiastres": 7608000,
     "priceType": "regular",
     "observationDate": "2026-12-13",
     "sourceAr": "موقع بي تك الرسمي",
@@ -29999,82 +31021,312 @@
     "sourceEn": "Store Whatsapp Channel"
   },
   {
-    "priceId": "eletewi - PRICE - white-fresh-chicken",
+    "priceId": "abufadiwhite-fresh-chicken",
+    "variantId": "white-fresh-chicken",
+    "storeId": "abufadi",
+    "pricePiastres": 7700,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadired-fresh-chicken",
+    "variantId": "red-fresh-chicken",
+    "storeId": "abufadi",
+    "pricePiastres": 11000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadiChicken Breast Fillet",
+    "variantId": "Chicken Breast Fillet",
+    "storeId": "abufadi",
+    "pricePiastres": 22000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadiChicken Legs",
+    "variantId": "Chicken Legs",
+    "storeId": "abufadi",
+    "pricePiastres": 10000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadiBoneless Chicken Legs",
+    "variantId": "Boneless Chicken Legs",
+    "storeId": "abufadi",
+    "pricePiastres": 17500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadiChicken Wings",
+    "variantId": "Chicken Wings",
+    "storeId": "abufadi",
+    "pricePiastres": 6500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadiGrined Boneless Chicken Legs",
+    "variantId": "Grined Boneless Chicken Legs",
+    "storeId": "abufadi",
+    "pricePiastres": 2000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadiGrined Boneless Chicken Breast",
+    "variantId": "Grined Boneless Chicken Breast",
+    "storeId": "abufadi",
+    "pricePiastres": 25000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadihome-raised chicken",
+    "variantId": "home-raised chicken",
+    "storeId": "abufadi",
+    "pricePiastres": 15500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadifaiuomy chicken",
+    "variantId": "faiuomy chicken",
+    "storeId": "abufadi",
+    "pricePiastres": 13000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadidokki chicken",
+    "variantId": "dokki chicken",
+    "storeId": "abufadi",
+    "pricePiastres": 12500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadilarge rozzy chicken",
+    "variantId": "large rozzy chicken",
+    "storeId": "abufadi",
+    "pricePiastres": 13500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadibalady white duck",
+    "variantId": "balady white duck",
+    "storeId": "abufadi",
+    "pricePiastres": 100,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadijumbo semman",
+    "variantId": "jumbo semman",
+    "storeId": "abufadi",
+    "pricePiastres": 12000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "abufadisemman omahat mothers couple",
+    "variantId": "semman omahat mothers couple",
+    "storeId": "abufadi",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على فيس بوك",
+    "sourceEn": "Store Facebook Page"
+  },
+  {
+    "priceId": "eletewi -PRICE- white-fresh-chicken",
     "variantId": "white-fresh-chicken",
     "storeId": "eletewi",
     "pricePiastres": 8000,
     "priceType": "regular",
-    "observationDate": "2026-12-12",
+    "observationDate": "2026-12-15",
     "sourceAr": "صفحة المحل على الواتس اب",
     "sourceEn": "Store Whatsapp Channel"
   },
   {
-    "priceId": "eletewi - PRICE - red-fresh-chicken",
+    "priceId": "eletewi -PRICE- red-fresh-chicken",
     "variantId": "red-fresh-chicken",
     "storeId": "eletewi",
     "pricePiastres": 11000,
     "priceType": "regular",
-    "observationDate": "2026-12-12",
+    "observationDate": "2026-12-15",
     "sourceAr": "صفحة المحل على الواتس اب",
     "sourceEn": "Store Whatsapp Channel"
   },
   {
-    "priceId": "eletewi - PRICE - Chicken Breast Fillet",
+    "priceId": "eletewi -PRICE- Chicken Breast Fillet",
     "variantId": "Chicken Breast Fillet",
     "storeId": "eletewi",
     "pricePiastres": 24000,
     "priceType": "regular",
-    "observationDate": "2026-12-12",
+    "observationDate": "2026-12-15",
     "sourceAr": "صفحة المحل على الواتس اب",
     "sourceEn": "Store Whatsapp Channel"
   },
   {
-    "priceId": "eletewi - PRICE - Chicken Legs",
+    "priceId": "eletewi -PRICE- Chicken Legs",
     "variantId": "Chicken Legs",
     "storeId": "eletewi",
-    "pricePiastres": 12500,
+    "pricePiastres": 11500,
     "priceType": "regular",
-    "observationDate": "2026-12-12",
+    "observationDate": "2026-12-15",
     "sourceAr": "صفحة المحل على الواتس اب",
     "sourceEn": "Store Whatsapp Channel"
   },
   {
-    "priceId": "eletewi - PRICE - Chicken Breast Bone In",
+    "priceId": "eletewi -PRICE- Chicken Breast Bone In",
     "variantId": "Chicken Breast Bone In",
     "storeId": "eletewi",
     "pricePiastres": 17000,
     "priceType": "regular",
-    "observationDate": "2026-12-12",
+    "observationDate": "2026-12-15",
     "sourceAr": "صفحة المحل على الواتس اب",
     "sourceEn": "Store Whatsapp Channel"
   },
   {
-    "priceId": "eletewi - PRICE - Chicken Drumstick",
+    "priceId": "eletewi -PRICE- Chicken Drumstick",
     "variantId": "Chicken Drumstick",
     "storeId": "eletewi",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-12",
+    "observationDate": "2026-12-15",
     "sourceAr": "صفحة المحل على الواتس اب",
     "sourceEn": "Store Whatsapp Channel"
   },
   {
-    "priceId": "eletewi - PRICE - Chicken Liver",
+    "priceId": "eletewi -PRICE- Chicken Liver",
     "variantId": "Chicken Liver",
     "storeId": "eletewi",
     "pricePiastres": 14000,
     "priceType": "regular",
-    "observationDate": "2026-12-12",
+    "observationDate": "2026-12-15",
     "sourceAr": "صفحة المحل على الواتس اب",
     "sourceEn": "Store Whatsapp Channel"
   },
   {
-    "priceId": "eletewi - PRICE - Chicken Wings",
+    "priceId": "eletewi -PRICE- Chicken Wings",
     "variantId": "Chicken Wings",
     "storeId": "eletewi",
     "pricePiastres": 7000,
     "priceType": "regular",
-    "observationDate": "2026-12-12",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "eletewi -PRICE- Grined Boneless Chicken Breast",
+    "variantId": "Grined Boneless Chicken Breast",
+    "storeId": "eletewi",
+    "pricePiastres": 25000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "eletewi -PRICE- home-raised chicken",
+    "variantId": "home-raised chicken",
+    "storeId": "eletewi",
+    "pricePiastres": 15000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "eletewi -PRICE- Chicken Kidnies",
+    "variantId": "Chicken Kidnies",
+    "storeId": "eletewi",
+    "pricePiastres": 14000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "eletewi -PRICE- balady shamourt rabbits",
+    "variantId": "balady shamourt rabbits",
+    "storeId": "eletewi",
+    "pricePiastres": 14000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "eletewi -PRICE- morgan ducks",
+    "variantId": "morgan ducks",
+    "storeId": "eletewi",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "eletewi -PRICE- balady roumy roaster",
+    "variantId": "balady roumy roaster",
+    "storeId": "eletewi",
+    "pricePiastres": 17500,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "eletewi -PRICE- bashayer semman",
+    "variantId": "bashayer semman",
+    "storeId": "eletewi",
+    "pricePiastres": 20000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
+    "sourceAr": "صفحة المحل على الواتس اب",
+    "sourceEn": "Store Whatsapp Channel"
+  },
+  {
+    "priceId": "eletewi -PRICE- moled duck",
+    "variantId": "moled duck",
+    "storeId": "eletewi",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-15",
     "sourceAr": "صفحة المحل على الواتس اب",
     "sourceEn": "Store Whatsapp Channel"
   },

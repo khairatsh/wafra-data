@@ -366,5 +366,22 @@
       "dept_pastry"
     ],
     "featuredInCat": true
+  },
+  {
+    "storeId": "supecoegypt",
+    "storeNameAr": "سوبيكو",
+    "storeNameEn": "Supeco",
+    "imageUrl": "https://www.majidalfuttaim.com/images/default-source/brand-images/supeco-logo.png?sfvrsn=8b76fca9_3",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_supermarket",
+    "departmentIds": [
+      "dept_grocery",
+      "dept_fresh",
+      "dept_frozen",
+      "dept_electronics",
+      "dept_home_appliances",
+      "dept_personalcare"
+    ],
+    "featuredInCat": true
   }
 ]

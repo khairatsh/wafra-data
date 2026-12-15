@@ -2944,809 +2944,6 @@
     ]
   },
   {
-    "productId": "Almarai Milk 1.5L FF 4 Bundle Save 25",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71hbTy3DoWL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Almarai Milk 1.5L FF 4 Bundle Save 25",
-        "packageSize": 1.5,
-        "unit": "لتر * 4",
-        "unitEn": "L * 4",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai Milk Full-fat and long-term - Set of 12 pcs, 1 Liter",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/51n62mKYa-L._AC_SL1000_.jpg",
-    "variants": [
-      {
-        "variantId": "Almarai Milk Full-fat and long-term - Set of 12 pcs, 1 Liter",
-        "packageSize": 1,
-        "unit": "لتر * 12",
-        "unitEn": "L * 12",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai Milk Full-Fat Milk 6 x 1 Liter Save 18 EGP",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Z9D+YJi8L._AC_SL1242_.jpg",
-    "variants": [
-      {
-        "variantId": "Almarai Milk Full-Fat Milk 6 x 1 Liter Save 18 EGP",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai Plain Full Fat Milk Economy Pack , 1Liter - Set of 6 Save 6 EGP",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Z9D+YJi8L._AC_SL1242_.jpg",
-    "variants": [
-      {
-        "variantId": "Almarai Plain Full Fat Milk Economy Pack , 1Liter - Set of 6 Save 6 EGP",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai plain milk 1L Full Cream (Pack of 6)",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61lyjSf1O4L._AC_SL1024_.jpg",
-    "homeSuggested": true,
-    "variants": [
-      {
-        "variantId": "Almarai plain milk 1L Full Cream (Pack of 6)",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai plain milk 1L Skimmed (Pack of 6)",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61xMxY3ZgiL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Almarai plain milk 1L Skimmed (Pack of 6)",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "خالي الدسم",
-        "attributesEn": "Skimmed Milk",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai Plain Skimmed Milk 1L, Set of 6",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61FRRLqnYKL._AC_SL1242_.jpg",
-    "variants": [
-      {
-        "variantId": "Almarai Plain Skimmed Milk 1L, Set of 6",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "خالي الدسم",
-        "attributesEn": "Skimmed Milk",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Anchor Milk Powder, Full Cream, Fortified with Vitamins & Minerals, No Preservatives, Ideal for Coffee & Tea Beverages, Tin, 900g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "أنكور",
-    "brandEn": "Anchor",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71W8uTTUnpL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Anchor Milk Powder, Full Cream, Fortified with Vitamins & Minerals, No Preservatives, Ideal for Coffee & Tea Beverages, Tin, 900g",
-        "packageSize": 900,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "مدعم بالفيتامينات والمعادن بدون مواد حافظة",
-        "attributesEn": "Fortified with Vitamins & Minerals, No Preservatives",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Avanti Milk Powder Full cream , bag 1500 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "أفانتي",
-    "brandEn": "Avanti",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61nQcH3tIuL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Avanti Milk Powder Full cream , bag 1500 gm",
-        "packageSize": 1500,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Avanti Milk Powder Full cream , bag 300 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "أفانتي",
-    "brandEn": "Avanti",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/811rJKzhzCL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Avanti Milk Powder Full cream , bag 300 gm",
-        "packageSize": 300,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Avanti Milk Powder Full cream , bag 800 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "أفانتي",
-    "brandEn": "Avanti",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61fbeEmMvmL._AC_SL1200_.jpg",
-    "variants": [
-      {
-        "variantId": "Avanti Milk Powder Full cream , bag 800 gm",
-        "packageSize": 800,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "JH Milk Full Cream (12 Pieces)",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "جهينة",
-    "brandEn": "Juhayna",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/51E0ljnGHcL._AC_SL1000_.jpg",
-    "variants": [
-      {
-        "variantId": "JH Milk Full Cream (12 Pieces)",
-        "packageSize": 1,
-        "unit": "لتر * 12",
-        "unitEn": "L * 12",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "JUHAYNA Carton Half Cream Milk Multipack 1 L Ultra Edge - 6 Pack",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "جهينة",
-    "brandEn": "Juhayna",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71rQA4smW1L._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "JUHAYNA Carton Half Cream Milk Multipack 1 L Ultra Edge - 6 Pack",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "نصف دسم",
-        "attributesEn": "Half Cream",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Juhayna Liquid full cream milk 1 liter, set of 6",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "جهينة",
-    "brandEn": "Juhayna",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71ZGr4zWP1L._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Juhayna Liquid full cream milk 1 liter, set of 6",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Juhayna Liquid skimmed milk 1 liter, set of 6",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "جهينة",
-    "brandEn": "Juhayna",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hb6/h8e/9959168770078/498750_main.jpg?im=Resize=376",
-    "variants": [
-      {
-        "variantId": "Juhayna Liquid skimmed milk 1 liter, set of 6",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "خالي الدسم",
-        "attributesEn": "Skimmed Milk",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Lamar full fat milk - 1 liter (Pack of 6)",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "لامار",
-    "brandEn": "Lamar",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61cocMBuHzL._AC_SL1024_.jpg",
-    "variants": [
-      {
-        "variantId": "Lamar full fat milk - 1 liter (Pack of 6)",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Lamar half fat milk - 1 liter (Pack of 6)",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "لامار",
-    "brandEn": "Lamar",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61bmaAHv7JL._AC_SL1024_.jpg",
-    "variants": [
-      {
-        "variantId": "Lamar half fat milk - 1 liter (Pack of 6)",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "نصف دسم",
-        "attributesEn": "Half Cream",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Lamar Skimmed milk 1 Liter (Pack of 6)",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "لامار",
-    "brandEn": "Lamar",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/51MRYXUXWVL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Lamar Skimmed milk 1 Liter (Pack of 6)",
-        "packageSize": 1,
-        "unit": "لتر * 6",
-        "unitEn": "L * 6",
-        "attributesAr": "خالي الدسم",
-        "attributesEn": "Skimmed Milk",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Miro Milk Powder Full Cream Aluminum bags, 1500 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "ميرو",
-    "brandEn": "Miro",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/6126u6wT1aL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Miro Milk Powder Full Cream Aluminum bags, 1500 gm",
-        "packageSize": 1500,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Miro Milk Powder Full Cream Bag, 250 gm, (Pack of 1)",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "ميرو",
-    "brandEn": "Miro",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61z021OVZ7L._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Miro Milk Powder Full Cream Bag, 250 gm, (Pack of 1)",
-        "packageSize": 250,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Miro milk powder full cream bag, 700 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "ميرو",
-    "brandEn": "Miro",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61lT9Te+0WL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Miro milk powder full cream bag, 700 gm",
-        "packageSize": 700,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Miro milk powder full cream box, 400 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "ميرو",
-    "brandEn": "Miro",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/51jMTRZcd+L._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Miro milk powder full cream box, 400 gm",
-        "packageSize": 400,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Miro Milk Powder Full Cream Tin, 1500 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "ميرو",
-    "brandEn": "Miro",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61zvTJ1wQcL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Miro Milk Powder Full Cream Tin, 1500 gm",
-        "packageSize": 1500,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Miro Milk Powder Skimmed Bags, 700 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "ميرو",
-    "brandEn": "Miro",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/611ntcyv2BL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Miro Milk Powder Skimmed Bags, 700 gm",
-        "packageSize": 700,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "خالي الدسم",
-        "attributesEn": "Skimmed Milk",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Miro Milk Powder Skimmed Box,250 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "ميرو",
-    "brandEn": "Miro",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/51ihiF1iGkL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Miro Milk Powder Skimmed Box,250 gm",
-        "packageSize": 250,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "خالي الدسم",
-        "attributesEn": "Skimmed Milk",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido 1+ Milk with honey Powder 288g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71hKs-T1uGL._AC_SL1500_.jpg",
-    "homeSuggested": true,
-    "variants": [
-      {
-        "variantId": "Nido 1+ Milk with honey Powder 288g",
-        "packageSize": 288,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "1+ بالعسل",
-        "attributesEn": "1+ With Honey",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido 1+ Milk with honey Powder 576g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71u5AMIQZpL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Nido 1+ Milk with honey Powder 576g",
-        "packageSize": 576,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "1+ بالعسل",
-        "attributesEn": "1+ With Honey",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido Fiber Milk Powder fortified rich in fiber 900g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71fPrmDWirL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 900g",
-        "packageSize": 900,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "مدعم غني بالألياف",
-        "attributesEn": "Fortified, Rich in Fiber",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido Fiber Milk Powder fortified rich in fiber 500g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71oC1rPMH7L._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 500g",
-        "packageSize": 500,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "مدعم غني بالألياف",
-        "attributesEn": "Fortified, Rich in Fiber",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido AlAssassy Milk Powder 500g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/81LMdi4evEL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Nido AlAssassy Milk Powder 500g",
-        "packageSize": 500,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "الأساسي",
-        "attributesEn": "Al Assassy",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido Fiber Milk Powder 600g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71kvHCQvc5L._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Nido Fiber Milk Powder 600g",
-        "packageSize": 600,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "مدعم غني بالألياف",
-        "attributesEn": "Fortified, Rich in Fiber",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido Fiber Milk Powder fortified rich in fiber 1200g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71mb-vgzCXL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 1200g",
-        "packageSize": 1200,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "مدعم غني بالألياف",
-        "attributesEn": "Fortified, Rich in Fiber",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido Fiber Milk Powder fortified rich in fiber 255g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71T2SOA1s1L._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 255g",
-        "packageSize": 255,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "مدعم غني بالألياف",
-        "attributesEn": "Fortified, Rich in Fiber",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Nido Fiber Milk Powder fortified rich in fiber 900g+100g",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "نيدو",
-    "brandEn": "Nido",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/81NxtCyZbvL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 900g+100g",
-        "packageSize": 1000,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "مدعم غني بالألياف",
-        "attributesEn": "Fortified, Rich in Fiber",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Tambo Full Cream Milk Powder - 700 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "تامبو",
-    "brandEn": "Tambo",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/51b9QPaqIJL._AC_SL1231_.jpg",
-    "variants": [
-      {
-        "variantId": "Tambo Full Cream Milk Powder - 700 gm",
-        "packageSize": 700,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Tambo instant fat filled milk powder 1500 gm",
-    "productNameAr": "لبن بودرة",
-    "productNameEn": "Powder Milk",
-    "brandAr": "تامبو",
-    "brandEn": "Tambo",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/813kHWm4g3L._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Tambo instant fat filled milk powder 1500 gm",
-        "packageSize": 1500,
-        "unit": "جرام",
-        "unitEn": "Gm",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "The Milkman Full Cream Long Life Milk, 1 Litre, Pack of 12",
-    "productNameAr": "لبن طويل الأجل",
-    "productNameEn": "Long Life Milk",
-    "brandAr": "ذا ميلك مان",
-    "brandEn": "The Milkman",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/61DOrmHnFwL._AC_SL1296_.jpg",
-    "variants": [
-      {
-        "variantId": "The Milkman Full Cream Long Life Milk, 1 Litre, Pack of 12",
-        "packageSize": 1,
-        "unit": "لتر * 12",
-        "unitEn": "L * 12",
-        "attributesAr": "كامل الدسم",
-        "attributesEn": "Full Fat",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai Treats milk 200ml Strawberry 6",
-    "productNameAr": "لبن نكهات",
-    "productNameEn": "Flavored Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71on0MzVgQL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Almarai Treats milk 200ml Strawberry 6",
-        "packageSize": 200,
-        "unit": "مل * 6",
-        "unitEn": "ml * 6",
-        "attributesAr": "فراولة",
-        "attributesEn": "Strawberry",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai Treats milk 200ml Banana 6",
-    "productNameAr": "لبن نكهات",
-    "productNameEn": "Flavored Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71hdIPuQwGL._AC_SL1500_.jpg",
-    "variants": [
-      {
-        "variantId": "Almarai Treats milk 200ml Banana 6",
-        "packageSize": 200,
-        "unit": "مل * 6",
-        "unitEn": "ml * 6",
-        "attributesAr": "موز",
-        "attributesEn": "Banana",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
-    "productId": "Almarai Treats milk Chocolate 200ml 6",
-    "productNameAr": "لبن نكهات",
-    "productNameEn": "Flavored Milk",
-    "brandAr": "المراعي",
-    "brandEn": "Almarai",
-    "categoryId": "cat_beverages",
-    "imageUrl": "https://m.media-amazon.com/images/I/71zs0AxAqBL._AC_SL1500_.jpg",
-    "homeSuggested": true,
-    "variants": [
-      {
-        "variantId": "Almarai Treats milk Chocolate 200ml 6",
-        "packageSize": 200,
-        "unit": "مل * 6",
-        "unitEn": "ml * 6",
-        "attributesAr": "شوكولاتة",
-        "attributesEn": "Chocolate",
-        "categoryId": "cat_beverages"
-      }
-    ]
-  },
-  {
     "productId": "Dove Body Wash Deep Moisture 680 ml",
     "productNameAr": "غسول الجسم",
     "productNameEn": "Body Wash",
@@ -6542,6 +5739,8 @@
         "packageSize": 8,
         "unit": "كيلو",
         "unitEn": "Kg",
+        "attributesAr": "تنظيف عميق",
+        "attributesEn": "Deep Clean",
         "categoryId": "cat_cleaning"
       }
     ]
@@ -6598,6 +5797,26 @@
         "packageSize": 8,
         "unit": "كيلو",
         "unitEn": "Kg",
+        "categoryId": "cat_cleaning"
+      }
+    ]
+  },
+  {
+    "productId": "Persil Deep Clean Automatic Powder Detergent - 9 kg",
+    "productNameAr": "مسحوق غسيل الملابس",
+    "productNameEn": "Laundry Powder",
+    "brandAr": "بيرسيل",
+    "brandEn": "Persil",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/650315/1789981800/650315_main.jpg?im=Resize=376",
+    "variants": [
+      {
+        "variantId": "Persil Deep Clean Automatic Powder Detergent - 9 kg",
+        "packageSize": 9,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "attributesAr": "تنظيف عميق",
+        "attributesEn": "Deep Clean",
         "categoryId": "cat_cleaning"
       }
     ]
@@ -18757,6 +17976,809 @@
     ]
   },
   {
+    "productId": "Almarai Milk 1.5L FF 4 Bundle Save 25",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71hbTy3DoWL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Almarai Milk 1.5L FF 4 Bundle Save 25",
+        "packageSize": 1.5,
+        "unit": "لتر * 4",
+        "unitEn": "L * 4",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai Milk Full-fat and long-term - Set of 12 pcs, 1 Liter",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/51n62mKYa-L._AC_SL1000_.jpg",
+    "variants": [
+      {
+        "variantId": "Almarai Milk Full-fat and long-term - Set of 12 pcs, 1 Liter",
+        "packageSize": 1,
+        "unit": "لتر * 12",
+        "unitEn": "L * 12",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai Milk Full-Fat Milk 6 x 1 Liter Save 18 EGP",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Z9D+YJi8L._AC_SL1242_.jpg",
+    "variants": [
+      {
+        "variantId": "Almarai Milk Full-Fat Milk 6 x 1 Liter Save 18 EGP",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai Plain Full Fat Milk Economy Pack , 1Liter - Set of 6 Save 6 EGP",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Z9D+YJi8L._AC_SL1242_.jpg",
+    "variants": [
+      {
+        "variantId": "Almarai Plain Full Fat Milk Economy Pack , 1Liter - Set of 6 Save 6 EGP",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai plain milk 1L Full Cream (Pack of 6)",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61lyjSf1O4L._AC_SL1024_.jpg",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "Almarai plain milk 1L Full Cream (Pack of 6)",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai plain milk 1L Skimmed (Pack of 6)",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61xMxY3ZgiL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Almarai plain milk 1L Skimmed (Pack of 6)",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "خالي الدسم",
+        "attributesEn": "Skimmed Milk",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai Plain Skimmed Milk 1L, Set of 6",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61FRRLqnYKL._AC_SL1242_.jpg",
+    "variants": [
+      {
+        "variantId": "Almarai Plain Skimmed Milk 1L, Set of 6",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "خالي الدسم",
+        "attributesEn": "Skimmed Milk",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Anchor Milk Powder, Full Cream, Fortified with Vitamins & Minerals, No Preservatives, Ideal for Coffee & Tea Beverages, Tin, 900g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "أنكور",
+    "brandEn": "Anchor",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71W8uTTUnpL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Anchor Milk Powder, Full Cream, Fortified with Vitamins & Minerals, No Preservatives, Ideal for Coffee & Tea Beverages, Tin, 900g",
+        "packageSize": 900,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "مدعم بالفيتامينات والمعادن بدون مواد حافظة",
+        "attributesEn": "Fortified with Vitamins & Minerals, No Preservatives",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Avanti Milk Powder Full cream , bag 1500 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "أفانتي",
+    "brandEn": "Avanti",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61nQcH3tIuL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Avanti Milk Powder Full cream , bag 1500 gm",
+        "packageSize": 1500,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Avanti Milk Powder Full cream , bag 300 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "أفانتي",
+    "brandEn": "Avanti",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/811rJKzhzCL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Avanti Milk Powder Full cream , bag 300 gm",
+        "packageSize": 300,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Avanti Milk Powder Full cream , bag 800 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "أفانتي",
+    "brandEn": "Avanti",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61fbeEmMvmL._AC_SL1200_.jpg",
+    "variants": [
+      {
+        "variantId": "Avanti Milk Powder Full cream , bag 800 gm",
+        "packageSize": 800,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "JH Milk Full Cream (12 Pieces)",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "جهينة",
+    "brandEn": "Juhayna",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/51E0ljnGHcL._AC_SL1000_.jpg",
+    "variants": [
+      {
+        "variantId": "JH Milk Full Cream (12 Pieces)",
+        "packageSize": 1,
+        "unit": "لتر * 12",
+        "unitEn": "L * 12",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "JUHAYNA Carton Half Cream Milk Multipack 1 L Ultra Edge - 6 Pack",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "جهينة",
+    "brandEn": "Juhayna",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rQA4smW1L._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "JUHAYNA Carton Half Cream Milk Multipack 1 L Ultra Edge - 6 Pack",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "نصف دسم",
+        "attributesEn": "Half Cream",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Juhayna Liquid full cream milk 1 liter, set of 6",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "جهينة",
+    "brandEn": "Juhayna",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ZGr4zWP1L._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Juhayna Liquid full cream milk 1 liter, set of 6",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Juhayna Liquid skimmed milk 1 liter, set of 6",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "جهينة",
+    "brandEn": "Juhayna",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hb6/h8e/9959168770078/498750_main.jpg?im=Resize=376",
+    "variants": [
+      {
+        "variantId": "Juhayna Liquid skimmed milk 1 liter, set of 6",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "خالي الدسم",
+        "attributesEn": "Skimmed Milk",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Lamar full fat milk - 1 liter (Pack of 6)",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "لامار",
+    "brandEn": "Lamar",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61cocMBuHzL._AC_SL1024_.jpg",
+    "variants": [
+      {
+        "variantId": "Lamar full fat milk - 1 liter (Pack of 6)",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Lamar half fat milk - 1 liter (Pack of 6)",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "لامار",
+    "brandEn": "Lamar",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61bmaAHv7JL._AC_SL1024_.jpg",
+    "variants": [
+      {
+        "variantId": "Lamar half fat milk - 1 liter (Pack of 6)",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "نصف دسم",
+        "attributesEn": "Half Cream",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Lamar Skimmed milk 1 Liter (Pack of 6)",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "لامار",
+    "brandEn": "Lamar",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/51MRYXUXWVL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Lamar Skimmed milk 1 Liter (Pack of 6)",
+        "packageSize": 1,
+        "unit": "لتر * 6",
+        "unitEn": "L * 6",
+        "attributesAr": "خالي الدسم",
+        "attributesEn": "Skimmed Milk",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Miro Milk Powder Full Cream Aluminum bags, 1500 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "ميرو",
+    "brandEn": "Miro",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/6126u6wT1aL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Miro Milk Powder Full Cream Aluminum bags, 1500 gm",
+        "packageSize": 1500,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Miro Milk Powder Full Cream Bag, 250 gm, (Pack of 1)",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "ميرو",
+    "brandEn": "Miro",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61z021OVZ7L._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Miro Milk Powder Full Cream Bag, 250 gm, (Pack of 1)",
+        "packageSize": 250,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Miro milk powder full cream bag, 700 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "ميرو",
+    "brandEn": "Miro",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61lT9Te+0WL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Miro milk powder full cream bag, 700 gm",
+        "packageSize": 700,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Miro milk powder full cream box, 400 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "ميرو",
+    "brandEn": "Miro",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/51jMTRZcd+L._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Miro milk powder full cream box, 400 gm",
+        "packageSize": 400,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Miro Milk Powder Full Cream Tin, 1500 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "ميرو",
+    "brandEn": "Miro",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61zvTJ1wQcL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Miro Milk Powder Full Cream Tin, 1500 gm",
+        "packageSize": 1500,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Miro Milk Powder Skimmed Bags, 700 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "ميرو",
+    "brandEn": "Miro",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/611ntcyv2BL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Miro Milk Powder Skimmed Bags, 700 gm",
+        "packageSize": 700,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "خالي الدسم",
+        "attributesEn": "Skimmed Milk",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Miro Milk Powder Skimmed Box,250 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "ميرو",
+    "brandEn": "Miro",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/51ihiF1iGkL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Miro Milk Powder Skimmed Box,250 gm",
+        "packageSize": 250,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "خالي الدسم",
+        "attributesEn": "Skimmed Milk",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido 1+ Milk with honey Powder 288g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71hKs-T1uGL._AC_SL1500_.jpg",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "Nido 1+ Milk with honey Powder 288g",
+        "packageSize": 288,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "1+ بالعسل",
+        "attributesEn": "1+ With Honey",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido 1+ Milk with honey Powder 576g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71u5AMIQZpL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Nido 1+ Milk with honey Powder 576g",
+        "packageSize": 576,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "1+ بالعسل",
+        "attributesEn": "1+ With Honey",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido Fiber Milk Powder fortified rich in fiber 900g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71fPrmDWirL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 900g",
+        "packageSize": 900,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "مدعم غني بالألياف",
+        "attributesEn": "Fortified, Rich in Fiber",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido Fiber Milk Powder fortified rich in fiber 500g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71oC1rPMH7L._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 500g",
+        "packageSize": 500,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "مدعم غني بالألياف",
+        "attributesEn": "Fortified, Rich in Fiber",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido AlAssassy Milk Powder 500g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/81LMdi4evEL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Nido AlAssassy Milk Powder 500g",
+        "packageSize": 500,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "الأساسي",
+        "attributesEn": "Al Assassy",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido Fiber Milk Powder 600g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71kvHCQvc5L._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Nido Fiber Milk Powder 600g",
+        "packageSize": 600,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "مدعم غني بالألياف",
+        "attributesEn": "Fortified, Rich in Fiber",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido Fiber Milk Powder fortified rich in fiber 1200g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71mb-vgzCXL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 1200g",
+        "packageSize": 1200,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "مدعم غني بالألياف",
+        "attributesEn": "Fortified, Rich in Fiber",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido Fiber Milk Powder fortified rich in fiber 255g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71T2SOA1s1L._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 255g",
+        "packageSize": 255,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "مدعم غني بالألياف",
+        "attributesEn": "Fortified, Rich in Fiber",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Nido Fiber Milk Powder fortified rich in fiber 900g+100g",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "نيدو",
+    "brandEn": "Nido",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/81NxtCyZbvL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Nido Fiber Milk Powder fortified rich in fiber 900g+100g",
+        "packageSize": 1000,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "مدعم غني بالألياف",
+        "attributesEn": "Fortified, Rich in Fiber",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Tambo Full Cream Milk Powder - 700 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "تامبو",
+    "brandEn": "Tambo",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/51b9QPaqIJL._AC_SL1231_.jpg",
+    "variants": [
+      {
+        "variantId": "Tambo Full Cream Milk Powder - 700 gm",
+        "packageSize": 700,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Tambo instant fat filled milk powder 1500 gm",
+    "productNameAr": "لبن بودرة",
+    "productNameEn": "Powder Milk",
+    "brandAr": "تامبو",
+    "brandEn": "Tambo",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/813kHWm4g3L._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Tambo instant fat filled milk powder 1500 gm",
+        "packageSize": 1500,
+        "unit": "جرام",
+        "unitEn": "Gm",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "The Milkman Full Cream Long Life Milk, 1 Litre, Pack of 12",
+    "productNameAr": "لبن طويل الأجل",
+    "productNameEn": "Long Life Milk",
+    "brandAr": "ذا ميلك مان",
+    "brandEn": "The Milkman",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DOrmHnFwL._AC_SL1296_.jpg",
+    "variants": [
+      {
+        "variantId": "The Milkman Full Cream Long Life Milk, 1 Litre, Pack of 12",
+        "packageSize": 1,
+        "unit": "لتر * 12",
+        "unitEn": "L * 12",
+        "attributesAr": "كامل الدسم",
+        "attributesEn": "Full Fat",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai Treats milk 200ml Strawberry 6",
+    "productNameAr": "لبن نكهات",
+    "productNameEn": "Flavored Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71on0MzVgQL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Almarai Treats milk 200ml Strawberry 6",
+        "packageSize": 200,
+        "unit": "مل * 6",
+        "unitEn": "ml * 6",
+        "attributesAr": "فراولة",
+        "attributesEn": "Strawberry",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai Treats milk 200ml Banana 6",
+    "productNameAr": "لبن نكهات",
+    "productNameEn": "Flavored Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71hdIPuQwGL._AC_SL1500_.jpg",
+    "variants": [
+      {
+        "variantId": "Almarai Treats milk 200ml Banana 6",
+        "packageSize": 200,
+        "unit": "مل * 6",
+        "unitEn": "ml * 6",
+        "attributesAr": "موز",
+        "attributesEn": "Banana",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
+    "productId": "Almarai Treats milk Chocolate 200ml 6",
+    "productNameAr": "لبن نكهات",
+    "productNameEn": "Flavored Milk",
+    "brandAr": "المراعي",
+    "brandEn": "Almarai",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71zs0AxAqBL._AC_SL1500_.jpg",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "Almarai Treats milk Chocolate 200ml 6",
+        "packageSize": 200,
+        "unit": "مل * 6",
+        "unitEn": "ml * 6",
+        "attributesAr": "شوكولاتة",
+        "attributesEn": "Chocolate",
+        "categoryId": "cat_beverages"
+      }
+    ]
+  },
+  {
     "productId": "Fresh Eggs RED - 30 pcs, No Brand Name carton pack",
     "productNameAr": "بيض أحمر",
     "productNameEn": "Red Eggs",
@@ -24694,8 +24716,10 @@
   },
   {
     "productId": "white-fresh-chicken",
-    "productNameAr": "فراخ بيضاء",
-    "productNameEn": "White Chicken",
+    "productNameAr": "فراخ",
+    "productNameEn": "Chicken",
+    "brandAr": "أبيض",
+    "brandEn": "White",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
     "homeSuggested": true,
@@ -24711,10 +24735,13 @@
   },
   {
     "productId": "red-fresh-chicken",
-    "productNameAr": "فراخ حمراء",
-    "productNameEn": "Red Chicken",
+    "productNameAr": "فراخ",
+    "productNameEn": "Chicken",
+    "brandAr": "أحمر",
+    "brandEn": "Red",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "red-fresh-chicken",
@@ -24727,7 +24754,7 @@
   },
   {
     "productId": "Chicken Breast Fillet",
-    "productNameAr": "صدور دجاج بانيه",
+    "productNameAr": "صدور دجاج مخلية",
     "productNameEn": "Chicken Breast Fillet",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h42/h3e/30490076577822/31776_main.jpg?im=Resize=376",
@@ -24748,6 +24775,7 @@
     "productNameEn": "Chicken Legs",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hee/h24/30490077397022/31779_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Legs",
@@ -24760,10 +24788,11 @@
   },
   {
     "productId": "Chicken Breast Bone In",
-    "productNameAr": "صدور دجاج بالعظم",
+    "productNameAr": "صدور دجاج",
     "productNameEn": "Chicken Breast Bone In",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf6/hed/30490079068190/31827_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Breast Bone In",
@@ -24780,6 +24809,7 @@
     "productNameEn": "Chicken Drumstick",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hb7/h7b/45780733853726/31780_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Drumstick",
@@ -24796,6 +24826,7 @@
     "productNameEn": "Chicken Liver",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h28/h5f/13802373480478/31782_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Liver",
@@ -24812,6 +24843,7 @@
     "productNameEn": "Boneless Chicken Legs",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h1c/h41/45880926339102/31777_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Boneless Chicken Legs",
@@ -24828,9 +24860,308 @@
     "productNameEn": "Chicken Wings",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h51/h63/13802373316638/31784_main.jpg?im=Resize=376",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Wings",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "Grined Boneless Chicken Legs",
+    "productNameAr": "أوراك دجاج مفرومة",
+    "productNameEn": "Grined Boneless Chicken Legs",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.salla.sa/YGvvq/1f042482-a317-4afe-8a87-f530658cc451-1000x1000-ceR8FlcABrKrBNyEqk83QEPH42KJAZd6g6lfoTsR.jpg",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "Grined Boneless Chicken Legs",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "Grined Boneless Chicken Breast",
+    "productNameAr": "صدور دجاج مخلية",
+    "productNameEn": "Grined Boneless Chicken Breast",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.salla.sa/YGvvq/1f042482-a317-4afe-8a87-f530658cc451-1000x1000-ceR8FlcABrKrBNyEqk83QEPH42KJAZd6g6lfoTsR.jpg",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "Grined Boneless Chicken Breast",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "home-raised chicken",
+    "productNameAr": "فراخ",
+    "productNameEn": "Chicken",
+    "brandAr": "تربية بيتي",
+    "brandEn": "Home Raised",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "home-raised chicken",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "faiuomy chicken",
+    "productNameAr": "فراخ",
+    "productNameEn": "Chicken",
+    "brandAr": "فيومي",
+    "brandEn": "Faiuomy Faiuomy",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "faiuomy chicken",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "dokki chicken",
+    "productNameAr": "فراخ",
+    "productNameEn": "Chicken",
+    "brandAr": "دقي",
+    "brandEn": "Dokki",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "dokki chicken",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "large rozzy chicken",
+    "productNameAr": "فراخ",
+    "productNameEn": "Chicken",
+    "brandAr": "رزي",
+    "brandEn": "Rzzy",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "large rozzy chicken",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "balady white duck",
+    "productNameAr": "بط",
+    "productNameEn": "Duck",
+    "brandAr": "بلدي أبيض",
+    "brandEn": "Balady White",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRLCBVDMOOUYhSw7cjXbfwdZYRpCEa4MR_vtMHYGp3SeIBpOsPsamlG6Vd&s=10",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "balady white duck",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "jumbo semman",
+    "productNameAr": "سمان",
+    "productNameEn": "Quail",
+    "brandAr": "جامبو",
+    "brandEn": "Jumbo",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYu5WDsZUE2V0fVLj0FnkDxVim9u-tI2kOHDOFBgbnFW_a4_nIA7E1w&s=10",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "jumbo semman",
+        "packageSize": 1,
+        "unit": "الواحدة",
+        "unitEn": "Piece",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "semman omahat mothers couple",
+    "productNameAr": "سمان",
+    "productNameEn": "Quail",
+    "brandAr": "أمهات",
+    "brandEn": "Mothers",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOu6eL3EmAmNfaXIgfbpdhMlQc_7rPL7-holo8S7Q9XvktzhCvn1DRlUY&s=10",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "semman omahat mothers couple",
+        "packageSize": 1,
+        "unit": "الجوز",
+        "unitEn": "Couple",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "Chicken Kidnies",
+    "productNameAr": "قوانص دجاج",
+    "productNameEn": "Chicken Kidnies",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.salla.sa/EDPnp/fec0843d-15b4-495e-8216-a3e85818e50d-1000x1000-0dSkaRkLPChJcLnl5eQDSzySvVCdLUS6z1BIRR4A.png",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "Chicken Kidnies",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "balady shamourt rabbits",
+    "productNameAr": "أرانب",
+    "productNameEn": "Rabbits",
+    "brandAr": "بلدي شامورد",
+    "brandEn": "Local",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_lpRkXay3tNFtGHcmoZMHFLXGQFu6bQQ96-5EvEzZI4_1MppRQ-_Ek_g&s=10",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "balady shamourt rabbits",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "morgan ducks",
+    "productNameAr": "بط",
+    "productNameEn": "Duck",
+    "brandAr": "مرجان",
+    "brandEn": "Morgan",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRLCBVDMOOUYhSw7cjXbfwdZYRpCEa4MR_vtMHYGp3SeIBpOsPsamlG6Vd&s=10",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "morgan ducks",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "balady roumy roaster",
+    "productNameAr": "رومي",
+    "productNameEn": "Turkey",
+    "brandAr": "بلدي",
+    "brandEn": "Local",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtmF5OF9XFm3r2FcFohBmCQ0pv4BBhl3QPdgFBtwI_Jw&s",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "balady roumy roaster",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "bashayer semman",
+    "productNameAr": "سمان",
+    "productNameEn": "Quail",
+    "brandAr": "بشاير",
+    "brandEn": "Bashayer",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYu5WDsZUE2V0fVLj0FnkDxVim9u-tI2kOHDOFBgbnFW_a4_nIA7E1w&s=10",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "bashayer semman",
+        "packageSize": 4,
+        "unit": "حبات",
+        "unitEn": "Pcs",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "zaghalel pigeon",
+    "productNameAr": "حمام",
+    "productNameEn": "Pigeons",
+    "brandAr": "زغاليل",
+    "brandEn": "Zaghalel",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.salla.sa/NNKNq/7ZmMQzp3mksZETAnlYcFmFDoqe9UvdOVb6dgqbZW.png",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "zaghalel pigeon",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg",
+        "categoryId": "cat_freshpoultary"
+      }
+    ]
+  },
+  {
+    "productId": "moled duck",
+    "productNameAr": "بط",
+    "productNameEn": "Duck",
+    "brandAr": "مولد",
+    "brandEn": "Moled",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRLCBVDMOOUYhSw7cjXbfwdZYRpCEa4MR_vtMHYGp3SeIBpOsPsamlG6Vd&s=10",
+    "homeSuggested": true,
+    "variants": [
+      {
+        "variantId": "moled duck",
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg",
@@ -27268,7 +27599,7 @@
     "brandAr": "Zero Frizz",
     "brandEn": "Zero Frizz",
     "categoryId": "cat_haircare",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h40/he2/10067341967390/437453_main.jpg?im=Resize=376",
+    "imageUrl": "https://bf1af2.akinoncloudcdn.com/products/2026/03/25/659214/00d4abb1-703e-4293-9f93-3cee3364f995_size1920x1920.jpg",
     "variants": [
       {
         "variantId": "Zero Frizz Triple Butter Corrective Hair Serum - 148ml",
@@ -27288,7 +27619,7 @@
     "brandAr": "Zero Frizz",
     "brandEn": "Zero Frizz",
     "categoryId": "cat_haircare",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h69/hbe/10067350781982/432151_main.jpg?im=Resize=376",
+    "imageUrl": "https://bf1af2.akinoncloudcdn.com/products/2025/09/23/355195/1749b991-e221-45a0-ae83-a18a6812d126_size1920x1920.jpg",
     "variants": [
       {
         "variantId": "Zero Frizz Hair Serum with Keratin - 148 ml",
@@ -29177,6 +29508,8 @@
     "productId": "wafra-258082-New Zealand butter",
     "productNameAr": "زبدة نيوزيلندية",
     "productNameEn": "New Zealand butter",
+    "brandAr": "بالكيلو",
+    "brandEn": "Per Kilo",
     "categoryId": "cat_kitchenstaples",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h1a/hbf/28100312924190/258082_main.jpg?im=Resize=(300,300)",
     "variants": [
@@ -31900,6 +32233,15 @@
         "categoryId": "cat_kitchenstaples"
       }
     ]
+  },
+  {
+    "productId": "wafra-622011-Ganna vegetable Ghee - 1.5 Kg",
+    "productNameAr": "سمن نباتي",
+    "productNameEn": "Vegetable Ghee",
+    "brandAr": "جنة",
+    "brandEn": "Ganna",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/18749/1750163403/18749_main.jpg"
   },
   {
     "productId": "Beko NoFrost Top Freezer Refrigerator , 314 Liter , Black - RDNE340K22B",
@@ -56972,6 +57314,33 @@
         "categoryId": "cat_rice"
       }
     ]
+  },
+  {
+    "productId": "Al Atyab Egyptian Premium Rice 1 Kg",
+    "productNameAr": "رز أبيض",
+    "productNameEn": "White Rice",
+    "brandAr": "الأطيب",
+    "brandEn": "Al Atyab",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXizdi4NHrZCp9mfiz8EYyhX8NY9WNRATnfaeOMK0Z9ZUuIj1WZGuI-Jc&s=10",
+    "variants": [
+      {
+        "variantId": "Al Atyab Egyptian Premium Rice 1 Kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "unitEn": "Kg",
+        "categoryId": "cat_rice"
+      }
+    ]
+  },
+  {
+    "productId": "ghalawa Egyptian Rice 1 Kg",
+    "productNameAr": "رز أبيض",
+    "productNameEn": "White Rice",
+    "brandAr": "غلاوة",
+    "brandEn": "Ghalawa",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://img.fattuta.com/p/FC0082422/921456f110_640.webp"
   },
   {
     "productId": "Braun All-in-One Beard Trimmer Grooming Kit Series 5 - AIO5520",

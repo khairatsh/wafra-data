@@ -2429,5 +2429,137 @@
     "addressAr": "غير متاح",
     "addressEn": "Not available",
     "category": "cat_pastrystores"
+  },
+  {
+    "branchId": "supecoegypt - eg_damietta - damietta",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_damietta",
+    "cityId": "damietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_alexandria - alexeast",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_alexandria",
+    "cityId": "alexeast",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_alexandria - alexcenter",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_alexandria",
+    "cityId": "alexcenter",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_alexandria - alexwest",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_alexandria",
+    "cityId": "alexwest",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_cairo - cairoeast",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_cairo",
+    "cityId": "cairoeast",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_cairo - cairocenter",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_cairo",
+    "cityId": "cairocenter",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_cairo - cairosouth",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_cairo",
+    "cityId": "cairosouth",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_cairo - caironorth",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_cairo",
+    "cityId": "caironorth",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_cairo - newcairo",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_cairo",
+    "cityId": "newcairo",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_fayioum - fayioum",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_fayioum",
+    "cityId": "fayioum",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_sharkia - zagazig",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_sharkia",
+    "cityId": "zagazig",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_beheira - damanhour",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_beheira",
+    "cityId": "damanhour",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_supermarket"
   }
 ]
