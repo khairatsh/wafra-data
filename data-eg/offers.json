@@ -9,7 +9,7 @@
     "bundleQuantity": 3,
     "bundlePricePiastres": 22500,
     "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
+    "endDate": "2026-12-16",
     "homeOfferDisplay": true,
     "sponsored": false
   },
@@ -23,7 +23,7 @@
     "bundleQuantity": 5,
     "bundlePricePiastres": 36750,
     "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
+    "endDate": "2026-12-16",
     "homeOfferDisplay": false,
     "sponsored": false
   },
@@ -37,7 +37,7 @@
     "bundleQuantity": 5,
     "bundlePricePiastres": 40000,
     "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
+    "endDate": "2026-12-16",
     "homeOfferDisplay": false,
     "sponsored": false
   },
@@ -65,7 +65,7 @@
     "bundleQuantity": 3,
     "bundlePricePiastres": 60000,
     "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
+    "endDate": "2026-12-16",
     "homeOfferDisplay": false,
     "sponsored": false
   },
@@ -93,7 +93,7 @@
     "bundleQuantity": 10,
     "bundlePricePiastres": 185000,
     "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
+    "endDate": "2026-12-16",
     "homeOfferDisplay": false,
     "sponsored": false
   },
@@ -149,7 +149,7 @@
     "bundleQuantity": 3,
     "bundlePricePiastres": 15000,
     "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
+    "endDate": "2026-12-16",
     "homeOfferDisplay": false,
     "sponsored": false
   },
