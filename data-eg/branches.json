@@ -2299,6 +2299,17 @@
     "category": "cat_butchers"
   },
   {
+    "branchId": "eweidabutchers - eg_damietta - newdamietta",
+    "storeId": "eweidabutchers-newdamietta",
+    "branchNameAr": "جزارة العويضه",
+    "branchNameEn": "Al Ewida Butcher's",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_butchers"
+  },
+  {
     "branchId": "abunageibfish-newdamietta - eg_damietta - newdamietta",
     "storeId": "abunageibfish-newdamietta",
     "branchNameAr": "أسماك أبو نجيب",
@@ -2436,7 +2447,7 @@
     "branchNameAr": "سوبيكو",
     "branchNameEn": "Supeco",
     "governorateId": "eg_damietta",
-    "cityId": "damietta",
+    "cityId": "newdamietta",
     "addressAr": "غير متاح",
     "addressEn": "Not available",
     "category": "cat_supermarket"

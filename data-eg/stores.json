@@ -296,6 +296,18 @@
     "featuredInCat": true
   },
   {
+    "storeId": "eweidabutchers-newdamietta",
+    "storeNameAr": "جزارة العويضه",
+    "storeNameEn": "Al Ewida Butcher's",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS14KR1YL2YHtkwPg9UPSWcKnJ5iURJDeMvkVhNZw8GX8O8qHAlehn3CKrj&s=10",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_butchers",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
+  },
+  {
     "storeId": "abunageibfish-newdamietta",
     "storeNameAr": "أسماك أبو نجيب",
     "storeNameEn": "Abu Nageib Fish",
