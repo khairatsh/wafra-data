@@ -197,8 +197,8 @@
   },
   {
     "categoryId": "cat_rice",
-    "categoryNameAr": "أرز",
-    "categoryNameEn": "Rice",
+    "categoryNameAr": "الحبوب والبقوليات",
+    "categoryNameEn": "Grains",
     "departmentId": "dept_grocery",
     "icon": "🍚"
   },
@@ -243,6 +243,55 @@
     "categoryNameEn": "Vegetable Oils",
     "departmentId": "dept_grocery",
     "icon": "🌻"
+  },
+  {
+    "categoryId": "cat_spices",
+    "categoryNameAr": "منتجات العطارة",
+    "categoryNameEn": "Herb & spice store",
+    "departmentId": "dept_spices",
+    "icon": "🫘"
+  },
+  {
+    "categoryId": "cat_grills",
+    "categoryNameAr": "مشويات",
+    "categoryNameEn": "Grills",
+    "departmentId": "dept_fastfoodshops",
+    "icon": "🍖"
+  },
+  {
+    "categoryId": "cat_shawerma-broasted",
+    "categoryNameAr": "شاورما وبروست",
+    "categoryNameEn": "Shawerma & Broasted",
+    "departmentId": "dept_fastfoodshops",
+    "icon": "🍗"
+  },
+  {
+    "categoryId": "cat_seafood",
+    "categoryNameAr": "سي فود",
+    "categoryNameEn": "Sea Food",
+    "departmentId": "dept_fastfoodshops",
+    "icon": "🍤"
+  },
+  {
+    "categoryId": "cat_pizza-feteer",
+    "categoryNameAr": "بيتزا وفطائر",
+    "categoryNameEn": "Pizza & Fetreer",
+    "departmentId": "dept_fastfoodshops",
+    "icon": "🍕"
+  },
+  {
+    "categoryId": "cat_crepes-sandwishes",
+    "categoryNameAr": "ساندويتشات وكريب",
+    "categoryNameEn": "Crepes & Sandwiches",
+    "departmentId": "dept_fastfoodshops",
+    "icon": "🌭"
+  },
+  {
+    "categoryId": "cat_burger",
+    "categoryNameAr": "برجر",
+    "categoryNameEn": "Burger",
+    "departmentId": "dept_fastfoodshops",
+    "icon": "🍔"
   },
   {
     "categoryId": "cat_supermarket",
@@ -299,5 +348,19 @@
     "categoryNameEn": "Pastry",
     "departmentId": "department_pastrystores",
     "icon": "🍰"
+  },
+  {
+    "categoryId": "cat_spicesstore",
+    "categoryNameAr": "العطارة",
+    "categoryNameEn": "Herb & spice store",
+    "departmentId": "dept_spicesstores",
+    "icon": "🫘"
+  },
+  {
+    "categoryId": "cat_fastfoodshops",
+    "categoryNameAr": "المطاعم والوجبات السريعة",
+    "categoryNameEn": "Restaurants & Fast Food",
+    "departmentId": "dept_fastfoodshops",
+    "icon": "🍔"
   }
 ]

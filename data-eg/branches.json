@@ -2572,5 +2572,16 @@
     "addressAr": "غير متاح",
     "addressEn": "Not available",
     "category": "cat_supermarket"
+  },
+  {
+    "branchId": "abusaleh-Herbspice-eg_damietta-newdamietta",
+    "storeId": "abusaleh-Herbspice-newdamietta",
+    "branchNameAr": "عطارة أبو صالح",
+    "branchNameEn": "Abu Saleh Herbs & Spices Store",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_spicesstore"
   }
 ]

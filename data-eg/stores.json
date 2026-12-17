@@ -12,7 +12,8 @@
       "dept_frozen",
       "dept_electronics",
       "dept_home_appliances",
-      "dept_personalcare"
+      "dept_personalcare",
+      "dept_spices"
     ],
     "featuredInCat": true
   },
@@ -29,7 +30,8 @@
       "dept_frozen",
       "dept_electronics",
       "dept_home_appliances",
-      "dept_personalcare"
+      "dept_personalcare",
+      "dept_spices"
     ],
     "featuredInCat": true
   },
@@ -46,7 +48,8 @@
       "dept_frozen",
       "dept_electronics",
       "dept_home_appliances",
-      "dept_personalcare"
+      "dept_personalcare",
+      "dept_spices"
     ],
     "featuredInCat": true
   },
@@ -63,7 +66,8 @@
       "dept_frozen",
       "dept_electronics",
       "dept_home_appliances",
-      "dept_personalcare"
+      "dept_personalcare",
+      "dept_spices"
     ],
     "featuredInCat": true
   },
@@ -104,7 +108,8 @@
       "dept_grocery",
       "dept_fresh",
       "dept_frozen",
-      "dept_personalcare"
+      "dept_personalcare",
+      "dept_spices"
     ],
     "featuredInCat": true
   },
@@ -119,7 +124,8 @@
       "dept_grocery",
       "dept_fresh",
       "dept_frozen",
-      "dept_personalcare"
+      "dept_personalcare",
+      "dept_spices"
     ],
     "featuredInCat": true
   },
@@ -134,7 +140,8 @@
       "dept_grocery",
       "dept_fresh",
       "dept_frozen",
-      "dept_personalcare"
+      "dept_personalcare",
+      "dept_spices"
     ],
     "featuredInCat": true
   },
@@ -393,6 +400,19 @@
       "dept_electronics",
       "dept_home_appliances",
       "dept_personalcare"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "abusaleh-Herbspice-newdamietta",
+    "storeNameAr": "عطارة أبو صالح",
+    "storeNameEn": "Abu Saleh Herbs & Spices Store",
+    "imageUrl": "https://scontent.fruh4-1.fna.fbcdn.net/v/t39.30808-6/802459185_122178613640631181_7746998420083307472_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x1024&ctp=s1024x1024&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=00c3P80MazEQ7kNvwEWv1rB&_nc_oc=AdpGuj5syl7UwiRVRubyqkY1hRVGA3TBmNuwXHYJL_S9Phws9N8h87aWP6r_8go3GW0&_nc_zt=23&_nc_ht=scontent.fruh4-1.fna&_nc_gid=WECBVQyOYkT-X03yFynbQQ&_nc_ss=7a3a8&oh=00_AQVQ0eloMniYAZlSur1MRpWz-ol4NjRbYIuxWUP4-SrnyQ&oe=6B2954B9",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_spicesstore",
+    "departmentIds": [
+      "dept_grocery",
+      "dept_spices"
     ],
     "featuredInCat": true
   }

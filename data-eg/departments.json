@@ -64,11 +64,19 @@
     "active": true
   },
   {
-    "departmentId": "dept_fastfood",
-    "departmentNameAr": "الوجبات السريعة",
-    "departmentNameEn": "Fast Food",
-    "icon": "🍔",
+    "departmentId": "dept_spices",
+    "departmentNameAr": "العطارة",
+    "departmentNameEn": "Herb & spice store",
+    "icon": "🫘",
     "sortOrder": 9,
+    "active": true
+  },
+  {
+    "departmentId": "dept_fastfood",
+    "departmentNameAr": "المطاعم والوجبات السريعة",
+    "departmentNameEn": "Restaurants & Fast Food",
+    "icon": "🍔",
+    "sortOrder": 10,
     "active": true
   },
   {
@@ -118,5 +126,17 @@
     "departmentNameAr": "حلويات",
     "departmentNameEn": "Pastry",
     "icon": "🍰"
+  },
+  {
+    "departmentId": "dept_spicesstores",
+    "departmentNameAr": "العطارة",
+    "departmentNameEn": "Herb & spice store",
+    "icon": "🫘"
+  },
+  {
+    "departmentId": "dept_fastfoodshops",
+    "departmentNameAr": "المطاعم والوجبات السريعة",
+    "departmentNameEn": "Restaurants & Fast Food",
+    "icon": "🍔"
   }
 ]
