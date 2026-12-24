@@ -146,126 +146,6 @@
     ]
   },
   {
-    "productId": "lanshoon baqari halawani 250.",
-    "productNameAr": "لانشون بقري",
-    "brandAr": "حلواني",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hda/h74/17285713690654/372200_main.jpg",
-    "variants": [
-      {
-        "variantId": "lanshoon baqari halawani 250.",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "لانشون بقري"
-      }
-    ]
-  },
-  {
-    "productId": "sodoor roumy modakhan halawani 250",
-    "productNameAr": "صدور رومي مدخن",
-    "brandAr": "حلواني",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4a/hd8/51509627060254/90510_main.jpg",
-    "variants": [
-      {
-        "variantId": "sodoor roumy modakhan halawani 250",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "صدور رومي مدخن"
-      }
-    ]
-  },
-  {
-    "productId": "Fosoos roumy modakhan halawani 250",
-    "productNameAr": "فصوص رومي مدخن",
-    "brandAr": "حلواني",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h05/h41/51071949733918/532988_main.jpg",
-    "variants": [
-      {
-        "variantId": "Fosoos roumy modakhan halawani 250",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "فصوص رومي مدخن"
-      }
-    ]
-  },
-  {
-    "productId": "lanshoon baqari fresh farm 250.",
-    "productNameAr": "لانشون بقري",
-    "brandAr": "فريش فارم",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hda/h74/17285713690654/372200_main.jpg",
-    "variants": [
-      {
-        "variantId": "lanshoon baqari fresh farm 250.",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "لانشون بقري"
-      }
-    ]
-  },
-  {
-    "productId": "lanshoon baqari rich food 250.",
-    "productNameAr": "لانشون بقري",
-    "brandAr": "ريتش فود",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hda/h74/17285713690654/372200_main.jpg",
-    "variants": [
-      {
-        "variantId": "lanshoon baqari rich food 250.",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "لانشون بقري"
-      }
-    ]
-  },
-  {
-    "productId": "sodoor roumy modakhan rich food 250",
-    "productNameAr": "صدور رومي مدخن",
-    "brandAr": "ريتش فود",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4a/hd8/51509627060254/90510_main.jpg",
-    "variants": [
-      {
-        "variantId": "sodoor roumy modakhan rich food 250",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "صدور رومي مدخن"
-      }
-    ]
-  },
-  {
-    "productId": "agaibi halawa tehinina 250",
-    "productNameAr": "حلاوة طحينية سادة",
-    "brandAr": "العجايبي",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hdb/h20/9168807526430/77540_main.jpg",
-    "variants": [
-      {
-        "variantId": "agaibi halawa tehinina 250",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "حلاوة طحينية سادة"
-      }
-    ]
-  },
-  {
-    "productId": "agaibi halawa tehinina sudani chocolate 250",
-    "productNameAr": "حلاوة طحينية سوداني - شوكولاتة",
-    "brandAr": "العجايبي",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h24/hd6/13721151012894/1644487_main.jpg",
-    "variants": [
-      {
-        "variantId": "agaibi halawa tehinina sudani chocolate 250",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "حلاوة طحينية سوداني - شوكولاتة"
-      }
-    ]
-  },
-  {
     "productId": "Natural Butter Neozeland 250",
     "productNameAr": "زبدة طبيعي نيوزلاندي",
     "categoryId": "cat_dairies",
@@ -276,48 +156,6 @@
         "packageSize": 250,
         "unit": "جم",
         "attributesAr": "زبدة طبيعي نيوزلاندي"
-      }
-    ]
-  },
-  {
-    "productId": "Kalamata zaytoon greece gayen 250",
-    "productNameAr": "زيتون كلاماتا يوناني جاين",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7TALSvI9wNXdu3X0iWM1JdEM0-QGG8L99WVdTFaoxbr0KF2zvnJe2Lj2O&s=10",
-    "variants": [
-      {
-        "variantId": "Kalamata zaytoon greece gayen 250",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "زيتون كلاماتا يوناني جاين"
-      }
-    ]
-  },
-  {
-    "productId": "Spain natural jumbo zaytoon 250",
-    "productNameAr": "زيتون أسباني طبيعي جامبو",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.salla.sa/jROPm/4OIQpeH5IzUlukGAVZCJfRinnebvUj58UUy3nxy7.jpg",
-    "variants": [
-      {
-        "variantId": "Spain natural jumbo zaytoon 250",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "زيتون أسباني طبيعي جامبو"
-      }
-    ]
-  },
-  {
-    "productId": "Bolivi Oil Mix Mekhalel",
-    "productNameAr": "مخلل مشكل بوليفي زيت",
-    "categoryId": "cat_dairies",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4b/h53/9168806215710/272256_main.jpg",
-    "variants": [
-      {
-        "variantId": "Bolivi Oil Mix Mekhalel",
-        "packageSize": 250,
-        "unit": "جم",
-        "attributesAr": "مخلل مشكل بوليفي زيت"
       }
     ]
   },
@@ -353,7 +191,7 @@
   },
   {
     "productId": "Katilo Barameli Cheese 250",
-    "productNameAr": "جبن براميلي",
+    "productNameAr": "جبنة براميلي",
     "brandAr": "قتيلو",
     "categoryId": "cat_dairies",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMGpNG9KEdTKrKQFj-Hryk8m0K08tAfvH17aDg0LXyuIwZSKZl-UORgxu&s=10",
@@ -518,6 +356,264 @@
     ]
   },
   {
+    "productId": "al maraei white cheese 450 gm",
+    "productNameAr": "جبنة بيضا",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://panda.sa/_next/image?url=https%3A%2F%2Fimages.todoorstep.com%2Fproduct%2F2638705%2FAr.jpg%3Ft%3D1744675200&w=3840&q=75",
+    "variants": [
+      {
+        "variantId": "al maraei white cheese 450 gm",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "al maraei istanboli cheese 450 gm",
+    "productNameAr": "جبنة اسطنبولي",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdOQELJS8YZ9IxPVJcm589qNBkHkNwrc-IzX1xdm1OJw&s=10",
+    "variants": [
+      {
+        "variantId": "al maraei istanboli cheese 450 gm",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "al maraei barameli cheese 450",
+    "productNameAr": "جبنة براميلي",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMGpNG9KEdTKrKQFj-Hryk8m0K08tAfvH17aDg0LXyuIwZSKZl-UORgxu&s=10",
+    "variants": [
+      {
+        "variantId": "al maraei barameli cheese 450",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "avante white cheese 450 gm",
+    "productNameAr": "جبنة بيضا",
+    "brandAr": "أفانتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://panda.sa/_next/image?url=https%3A%2F%2Fimages.todoorstep.com%2Fproduct%2F2638705%2FAr.jpg%3Ft%3D1744675200&w=3840&q=75",
+    "variants": [
+      {
+        "variantId": "avante white cheese 450 gm",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "avante white bel fil fil cheese 450 gm",
+    "productNameAr": "جبنة بيضا بالفلفل",
+    "brandAr": "أفانتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://panda.sa/_next/image?url=https%3A%2F%2Fimages.todoorstep.com%2Fproduct%2F2638705%2FAr.jpg%3Ft%3D1744675200&w=3840&q=75",
+    "variants": [
+      {
+        "variantId": "avante white bel fil fil cheese 450 gm",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "avante  Low Salt cheese 450 gm",
+    "productNameAr": "جبن ملح خفيف",
+    "brandAr": "أفانتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdOQELJS8YZ9IxPVJcm589qNBkHkNwrc-IzX1xdm1OJw&s=10",
+    "variants": [
+      {
+        "variantId": "avante  Low Salt cheese 450 gm",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "avante istanboli cheese 450",
+    "productNameAr": "جبنة اسطنبولي",
+    "brandAr": "أفانتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMGpNG9KEdTKrKQFj-Hryk8m0K08tAfvH17aDg0LXyuIwZSKZl-UORgxu&s=10",
+    "variants": [
+      {
+        "variantId": "avante istanboli cheese 450",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "avante Vita cheese 800",
+    "productNameAr": "جبنة فيتا",
+    "brandAr": "أفانتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWIEVbsTkE85iEHsPGQBfdMtL4QWVSWMGNce6BSI4l8OtBjpV1xmf7OjM&s=10",
+    "variants": [
+      {
+        "variantId": "avante Vita cheese 800",
+        "packageSize": 800,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "avante barameli cheese 800",
+    "productNameAr": "جبنة براميلي",
+    "brandAr": "أفانتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMGpNG9KEdTKrKQFj-Hryk8m0K08tAfvH17aDg0LXyuIwZSKZl-UORgxu&s=10",
+    "variants": [
+      {
+        "variantId": "avante barameli cheese 800",
+        "packageSize": 800,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "Guhaina Cooking Cream 1 L",
+    "productNameAr": "كريمة طهي",
+    "brandAr": "جهينة",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR97aW-eE184lVFZ97B3w0XrcjKmuejPHgS_BlhFGVAiYS1Zn0cFwqz78s&s=10",
+    "variants": [
+      {
+        "variantId": "Guhaina Cooking Cream 1 L",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "Al Maraei Mashroob Zabady Yo Go 440 ml",
+    "productNameAr": "مشروب زبادي",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPaf-G3LjVvdeHENI-MO6u58vlGl1tVQj4uurgnn5zfIud4hlYpo1TjI4&s=10",
+    "variants": [
+      {
+        "variantId": "Al Maraei Mashroob Zabady Yo Go 440 ml",
+        "packageSize": 440,
+        "unit": "مل",
+        "attributesAr": "يو جو"
+      }
+    ]
+  },
+  {
+    "productId": "Guhaina Whipping Cream 1 L",
+    "productNameAr": "كريمة خفق",
+    "brandAr": "جهينة",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h55/hae/26626175369246/12726_main.jpg",
+    "variants": [
+      {
+        "variantId": "Guhaina Whipping Cream 1 L",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "Al Maraei zabadi Sada 105 gm 9 + 3",
+    "productNameAr": "زبادي",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4N8n9jFMMDWplZFyrmKuc7d0OGMmEBCI2N-rVZ5uMug&s=10",
+    "variants": [
+      {
+        "variantId": "Al Maraei zabadi Sada 105 gm 9 + 3",
+        "packageSize": 105,
+        "unit": "جم",
+        "attributesAr": "9 + 3"
+      }
+    ]
+  },
+  {
+    "productId": "Al Maraei zabadi lite 105 gm 9 + 3",
+    "productNameAr": "زبادي لايت",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://images.kheirzaman.com/products/AC07877.jpg",
+    "variants": [
+      {
+        "variantId": "Al Maraei zabadi lite 105 gm 9 + 3",
+        "packageSize": 106,
+        "unit": "جم",
+        "attributesAr": "لايت 9 + 3"
+      }
+    ]
+  },
+  {
+    "productId": "LurpakUnsaltedButter400g",
+    "productNameAr": "زبدة غير مملحة",
+    "brandAr": "لورباك",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSybFt4RX1HbDJ3ZZ-i0dq_3eq4aKQZBsHKiRD5cBEgTGqKXbSqILc1YI&s=10",
+    "variants": [
+      {
+        "variantId": "LurpakUnsaltedButter400g",
+        "packageSize": 200,
+        "unit": "جم",
+        "unitEn": "Gm"
+      }
+    ]
+  },
+  {
+    "productId": "LurpakUnsaltedButter200g",
+    "productNameAr": "زبدة غير مملحة",
+    "brandAr": "لورباك",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://bf1af2.akinoncloudcdn.com/products/2025/05/09/60846/51946aef-abec-49cb-978a-8d5c87c134f8_size1920x1920.jpg",
+    "variants": [
+      {
+        "variantId": "LurpakUnsaltedButter200g",
+        "packageSize": 400,
+        "unit": "جم",
+        "unitEn": "Gm"
+      }
+    ]
+  },
+  {
+    "productId": "LurpakUnsaltedButter100g",
+    "productNameAr": "زبدة غير مملحة",
+    "brandAr": "لورباك",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://images.todoorstep.com/product/3817285/Ar_large.jpg",
+    "variants": [
+      {
+        "variantId": "LurpakUnsaltedButter100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "unitEn": "Gm"
+      }
+    ]
+  },
+  {
+    "productId": "Domti Mozarilla cheese 1 kg",
+    "productNameAr": "جبنة موزاريلا",
+    "brandAr": "دومتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN2SKpA59isBHaC4mtsRppmiIidCjWv2XvX5dzp7Ls-Q&s=10",
+    "variants": [
+      {
+        "variantId": "Domti Mozarilla cheese 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
     "productId": "Fresh Eggs RED - 30 pcs, No Brand Name carton pack",
     "productNameAr": "بيض أحمر",
     "productNameEn": "Red Eggs",
@@ -571,6 +667,36 @@
         "attributesAr": "طازج ",
         "attributesEn": "Fresh",
         "categoryId": "cat_eggs"
+      }
+    ]
+  },
+  {
+    "productId": "Farm Frites thin fries 1 kg",
+    "productNameAr": "بطاطس مجمدة",
+    "brandAr": "فارم فريتس",
+    "categoryId": "cat_frenshfries",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSazwJezeiRXJEuuIa5IQmkUxykyjbRkbP8QQ7m-GCltLGYnzMJjw5DPwc&s=10",
+    "variants": [
+      {
+        "variantId": "Farm Frites thin fries 1 kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بطاطس رفيعة"
+      }
+    ]
+  },
+  {
+    "productId": "Farm Frites Pomme frites 1 kg",
+    "productNameAr": "بطاطس مجمدة",
+    "brandAr": "فارم فريتس",
+    "categoryId": "cat_frenshfries",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOt6PB2xVrXldvCVW8CbOOBbWQMOWPpBfu3ZZoqVkiLRaP_tW4eJRpcNCn&s=10",
+    "variants": [
+      {
+        "variantId": "Farm Frites Pomme frites 1 kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بطاطس سميكة"
       }
     ]
   },
@@ -4024,6 +4150,520 @@
         "unit": "قطعة",
         "unitEn": "Piece",
         "categoryId": "cat_freshvegetables"
+      }
+    ]
+  },
+  {
+    "productId": "Shahd Frozen chicken 1000 - 1100 gm",
+    "productNameAr": "فراخ مجمدة",
+    "brandAr": "شهد",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0DbL-rNRwhkTh5dFauvKDRXDrSUn4DIQKsveueqnrRHedvUZBLh9VGMTH&s=10",
+    "variants": [
+      {
+        "variantId": "Shahd Frozen chicken 1000 - 1100 gm",
+        "packageSize": 1000,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "Nori Chicken Strips",
+    "productNameAr": "ستريبس دجاج",
+    "brandAr": "نوري",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPYQB8z9XXePvdQYHDEvTREl6Bg_vcD679t9TK64-0jxNFK5TRjFw5viY&s=10",
+    "variants": [
+      {
+        "variantId": "Nori Chicken Strips",
+        "attributesAr": "عادي / حار"
+      }
+    ]
+  },
+  {
+    "productId": "Ellehimi Chicken Strips 1 kg",
+    "productNameAr": "ستريبس دجاج",
+    "brandAr": "اللحيمي",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://m.media-amazon.com/images/I/61EJAzCUx+L.jpg",
+    "variants": [
+      {
+        "variantId": "Ellehimi Chicken Strips 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "koki Chicken Strips 1 kg",
+    "productNameAr": "ستريبس دجاج",
+    "brandAr": "كوكي",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA7NsJ2UafGudYelFq9l7JEdmGAg6WJhMjQC7f4ayIkw&s=10",
+    "variants": [
+      {
+        "variantId": "koki Chicken Strips 1 kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "عادي / حار"
+      }
+    ]
+  },
+  {
+    "productId": "Nori Chicken Filleh",
+    "productNameAr": "فيليه دجاج",
+    "brandAr": "نوري",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIQroJ-a9mL7wcK8tv5vX0rHTTt8rdE7YLeHeyHQXH9dD62Limv-lp95In&s=10",
+    "variants": [
+      {
+        "variantId": "Nori Chicken Filleh"
+      }
+    ]
+  },
+  {
+    "productId": "Ellehimi Chicken Panee 1 kg",
+    "productNameAr": "دجاج بانيه",
+    "brandAr": "اللحيمي",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy4ebQIMPNXA1hNzpCbCxlSjcXCbnvisGRTCTwV0r33A&s",
+    "variants": [
+      {
+        "variantId": "Ellehimi Chicken Panee 1 kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بانيه - ناجتس"
+      }
+    ]
+  },
+  {
+    "productId": "koki Chicken Panee 1 kg",
+    "productNameAr": "دجاج بانيه",
+    "brandAr": "كوكي",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXiVkcyKf5Mz5BwtUgPVozv1AQ1ieVwsNDFZ49YU7htWell_cvD_s8_PSo&s=10",
+    "variants": [
+      {
+        "variantId": "koki Chicken Panee 1 kg",
+        "packageSize": 20,
+        "unit": "قطعة",
+        "attributesAr": "عادي / حار"
+      }
+    ]
+  },
+  {
+    "productId": "kofta rich 850 gm",
+    "productNameAr": "كفتة",
+    "brandAr": "ريتش",
+    "categoryId": "cat_frozenmeat",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjk3uy3tAryqemVngrEl6bTUrBOpR7r9fQo45fPLphu6CBPG6zYr4QxX41&s=10",
+    "variants": [
+      {
+        "variantId": "kofta rich 850 gm",
+        "packageSize": 850,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "steak burger rich 600 gm",
+    "productNameAr": "ستيك برجر",
+    "brandAr": "ريتش",
+    "categoryId": "cat_frozenmeat",
+    "imageUrl": "https://img.fattuta.com/p/FC0073884/89e6167997_640.webp",
+    "variants": [
+      {
+        "variantId": "steak burger rich 600 gm",
+        "packageSize": 600,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "hot dog rich 900 gm",
+    "productNameAr": "هوت دوج",
+    "brandAr": "ريتش",
+    "categoryId": "cat_frozenmeat",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTax9WmycVee2fw4osDh-TTgXwd3Y2JjyN6o-PbB_ca5UMcV-x5Kls0gFG&s=10",
+    "variants": [
+      {
+        "variantId": "hot dog rich 900 gm",
+        "packageSize": 900,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "beef burger koki 1 kg",
+    "productNameAr": "بيف برجر",
+    "brandAr": "كوكي",
+    "categoryId": "cat_frozenmeat",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFyZmWxV4o72YRh8rLSLOKLqJBZJ-1GCqKefXd1ok9ZcP4nTcZnzZ36Bc&s=10",
+    "variants": [
+      {
+        "variantId": "beef burger koki 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "beef burger rich 1 kg",
+    "productNameAr": "بيف برجر",
+    "brandAr": "ريتش",
+    "categoryId": "cat_frozenmeat",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwwNj1tihUGoMuI_n8hys6ru7nj7unrxGowd4ZWaNKypY7HneE5lVTooc&s=10",
+    "variants": [
+      {
+        "variantId": "beef burger rich 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "jefrix molokhia makhroota 400 gm",
+    "productNameAr": "ملوخية",
+    "brandAr": "جيفركس",
+    "categoryId": "cat_frozenvegetables",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQemHsUzFG7QHFDlx-JG5DcilDdSF3B54RMMZYV8f0aQCjEi9-OAwYHVa8&s=10",
+    "variants": [
+      {
+        "variantId": "jefrix molokhia makhroota 400 gm",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "مخروطة"
+      }
+    ]
+  },
+  {
+    "productId": "lanshoon baqari halawani 250.",
+    "productNameAr": "لانشون بقري",
+    "brandAr": "حلواني",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hda/h74/17285713690654/372200_main.jpg",
+    "variants": [
+      {
+        "variantId": "lanshoon baqari halawani 250.",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "لانشون بقري"
+      }
+    ]
+  },
+  {
+    "productId": "sodoor roumy modakhan halawani 250",
+    "productNameAr": "صدور رومي مدخن",
+    "brandAr": "حلواني",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4a/hd8/51509627060254/90510_main.jpg",
+    "variants": [
+      {
+        "variantId": "sodoor roumy modakhan halawani 250",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "صدور رومي مدخن"
+      }
+    ]
+  },
+  {
+    "productId": "Fosoos roumy modakhan halawani 250",
+    "productNameAr": "فصوص رومي مدخن",
+    "brandAr": "حلواني",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h05/h41/51071949733918/532988_main.jpg",
+    "variants": [
+      {
+        "variantId": "Fosoos roumy modakhan halawani 250",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "فصوص رومي مدخن"
+      }
+    ]
+  },
+  {
+    "productId": "lanshoon baqari fresh farm 250.",
+    "productNameAr": "لانشون بقري",
+    "brandAr": "فريش فارم",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hda/h74/17285713690654/372200_main.jpg",
+    "variants": [
+      {
+        "variantId": "lanshoon baqari fresh farm 250.",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "لانشون بقري"
+      }
+    ]
+  },
+  {
+    "productId": "lanshoon baqari rich food 250.",
+    "productNameAr": "لانشون بقري",
+    "brandAr": "ريتش فود",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hda/h74/17285713690654/372200_main.jpg",
+    "variants": [
+      {
+        "variantId": "lanshoon baqari rich food 250.",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "لانشون بقري"
+      }
+    ]
+  },
+  {
+    "productId": "sodoor roumy modakhan rich food 250",
+    "productNameAr": "صدور رومي مدخن",
+    "brandAr": "ريتش فود",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4a/hd8/51509627060254/90510_main.jpg",
+    "variants": [
+      {
+        "variantId": "sodoor roumy modakhan rich food 250",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "صدور رومي مدخن"
+      }
+    ]
+  },
+  {
+    "productId": "agaibi halawa tehinina 250",
+    "productNameAr": "حلاوة طحينية سادة",
+    "brandAr": "العجايبي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hdb/h20/9168807526430/77540_main.jpg",
+    "variants": [
+      {
+        "variantId": "agaibi halawa tehinina 250",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "حلاوة طحينية سادة"
+      }
+    ]
+  },
+  {
+    "productId": "agaibi halawa tehinina sudani chocolate 250",
+    "productNameAr": "حلاوة طحينية سوداني - شوكولاتة",
+    "brandAr": "العجايبي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h24/hd6/13721151012894/1644487_main.jpg",
+    "variants": [
+      {
+        "variantId": "agaibi halawa tehinina sudani chocolate 250",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "حلاوة طحينية سوداني - شوكولاتة"
+      }
+    ]
+  },
+  {
+    "productId": "Kalamata zaytoon greece gayen 250",
+    "productNameAr": "زيتون كلاماتا يوناني جاين",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7TALSvI9wNXdu3X0iWM1JdEM0-QGG8L99WVdTFaoxbr0KF2zvnJe2Lj2O&s=10",
+    "variants": [
+      {
+        "variantId": "Kalamata zaytoon greece gayen 250",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "زيتون كلاماتا يوناني جاين"
+      }
+    ]
+  },
+  {
+    "productId": "Spain natural jumbo zaytoon 250",
+    "productNameAr": "زيتون أسباني طبيعي جامبو",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.salla.sa/jROPm/4OIQpeH5IzUlukGAVZCJfRinnebvUj58UUy3nxy7.jpg",
+    "variants": [
+      {
+        "variantId": "Spain natural jumbo zaytoon 250",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "زيتون أسباني طبيعي جامبو"
+      }
+    ]
+  },
+  {
+    "productId": "Bolivi Oil Mix Mekhalel",
+    "productNameAr": "مخلل مشكل بوليفي زيت",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4b/h53/9168806215710/272256_main.jpg",
+    "variants": [
+      {
+        "variantId": "Bolivi Oil Mix Mekhalel",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "مخلل مشكل بوليفي زيت"
+      }
+    ]
+  },
+  {
+    "productId": "Don Lopez Whole Wheat grain flour 1 kg",
+    "productNameAr": "دقيق الحبة الكاملة",
+    "brandAr": "دون بوبيز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Ci4_ESGhtKnYCp9CoJMBD3_Y0pmqEA4VqUuJGy_e4sdZ3UZhn5m3-L-m&s=10",
+    "variants": [
+      {
+        "variantId": "Don Lopez Whole Wheat grain flour 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "Tikkia white Flour 1kg",
+    "productNameAr": "دقيق",
+    "brandAr": "التكية",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0wWh2RHMRL1gJbd2c8SvZ4iwc71UG7dJoVI0sCRH1H9iUsdRfakmCjRaR&s=10",
+    "variants": [
+      {
+        "variantId": "Tikkia white Flour 1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "Al doha white flour 1 kg",
+    "productNameAr": "دقيق",
+    "brandAr": "الضحى",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h9e/h43/15127732158494/17966_main.jpg",
+    "variants": [
+      {
+        "variantId": "Al doha white flour 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "Al morad white sugar 1 kg",
+    "productNameAr": "سكر",
+    "brandAr": "المراد",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://img.fattuta.com/p/FC0119808/73cde3c259_640.webp",
+    "variants": [
+      {
+        "variantId": "Al morad white sugar 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "Al balady white sugar 1 kg",
+    "productNameAr": "سكر",
+    "brandAr": "البلدي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRBSlPKWF7Xcjo3BS6WXHXqJGB1eY9tI2tz9EePVasJObBbFM-yBtNcbI&s=10",
+    "variants": [
+      {
+        "variantId": "Al balady white sugar 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "Al doha white sugar 1 kg",
+    "productNameAr": "سكر",
+    "brandAr": "الضحى",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkEoU48obNoUAPFBzKydfP_79UuDyDZgORTVEnWQlghc9UnqquVSPrI-uz&s=10",
+    "variants": [
+      {
+        "variantId": "Al doha white sugar 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "Al doha basmati rice golden tailand 1 kg",
+    "productNameAr": "أرز بسمتي",
+    "brandAr": "الضحى",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjY_xKrVQ85cH1opuCbszOoM-p8P_13DMgrBYL6a1ha64DY-WyvKL6YAo&s=10",
+    "variants": [
+      {
+        "variantId": "Al doha basmati rice golden tailand 1 kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "ذهبي تايلاندي"
+      }
+    ]
+  },
+  {
+    "productId": "lamatna rice 1 kg",
+    "productNameAr": "أرز",
+    "brandAr": "لمتنا",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThNuOpeZu-kGn3vwhe__tG_0wf1xDoCeLPxsKllBnltKNG3_fvwmEs3mc&s=10",
+    "variants": [
+      {
+        "variantId": "lamatna rice 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "al matbakh rice 5 kg",
+    "productNameAr": "أرز",
+    "brandAr": "المطبخ",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-gj89RXGUGHgfljZn_ahWMPSZZNCvn-ohAOhdFMPumt5CYiESE34Ua7qZ&s=10",
+    "variants": [
+      {
+        "variantId": "al matbakh rice 5 kg",
+        "packageSize": 5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "al doha rice 5 kg",
+    "productNameAr": "أرز",
+    "brandAr": "الضحى",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRav2Rfnzto7Va9mGIBBvxwAfPbagrBU835Sd0wxDqEJyKdyGh1u4St1u4&s=10",
+    "variants": [
+      {
+        "variantId": "al doha rice 5 kg",
+        "packageSize": 5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "al baladi rice 1 kg",
+    "productNameAr": "أرز",
+    "brandAr": "البلدي",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://img.fattuta.com/p/FC0121463/ad6b764741_1200.webp",
+    "variants": [
+      {
+        "variantId": "al baladi rice 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "ala 2ad el 2ed rice 1 kg",
+    "productNameAr": "أرز",
+    "brandAr": "على قد الايد",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://m.media-amazon.com/images/I/81CXVgC8snL._AC_UF894,1000_QL80_.jpg",
+    "variants": [
+      {
+        "variantId": "ala 2ad el 2ed rice 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
       }
     ]
   },
