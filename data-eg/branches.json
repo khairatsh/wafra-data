@@ -2583,5 +2583,137 @@
     "addressAr": "غير متاح",
     "addressEn": "Not available",
     "category": "cat_spicesstore"
+  },
+  {
+    "branchId": "Ali Crepe-eg_damietta-Ali crepe - new damietta",
+    "storeId": "Ali crepe - new damietta",
+    "branchNameAr": "علي كريب",
+    "branchNameEn": "Ali Crepe",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Gemy Crepe-eg_damietta-Gemy Crepe - new damietta",
+    "storeId": "Gemy Crepe - new damietta",
+    "branchNameAr": "جيمي كريب",
+    "branchNameEn": "Gemy Crepe",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Taj Mahal-eg_damietta-Taj Mahal - new damietta",
+    "storeId": "Taj Mahal - new damietta",
+    "branchNameAr": "مطاعم تاج محل",
+    "branchNameEn": "Taj Mahal",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Bab El Hara-eg_damietta-Bab El Hara - new damietta",
+    "storeId": "Bab El Hara - new damietta",
+    "branchNameAr": "باب الحارة",
+    "branchNameEn": "Bab El Hara",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Elbeek Eldemashqy-eg_damietta-Elbeek Eldemashqy - new damietta",
+    "storeId": "Elbeek Eldemashqy - new damietta",
+    "branchNameAr": "البيك الدمشقي",
+    "branchNameEn": "Elbeek Eldemashqy",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Abu Saleh Restaurants-eg_damietta-Abu Saleh Restaurants - new damietta",
+    "storeId": "Abu Saleh Restaurants - new damietta",
+    "branchNameAr": "مطاعم أبو صالح",
+    "branchNameEn": "Abu Saleh Restaurants",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "3alfa7m-eg_damietta-3alfa7m - new damietta",
+    "storeId": "3alfa7m - new damietta",
+    "branchNameAr": "عالفحم",
+    "branchNameEn": "3alfa7m",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Feteer Al Dawwar-eg_damietta-Feteer Al Dawwar - new damietta",
+    "storeId": "Feteer Al Dawwar - new damietta",
+    "branchNameAr": "فطير الدوار",
+    "branchNameEn": "Feteer Al Dawwar",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Set Al Sham-eg_damietta-Set Al Sham - new damietta",
+    "storeId": "Set Al Sham - new damietta",
+    "branchNameAr": "ست الشام",
+    "branchNameEn": "Set Al Sham",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Shawerma-24-eg_damietta-Shawerma-24 - new damietta",
+    "storeId": "Shawerma-24 - new damietta",
+    "branchNameAr": "24-شاورما",
+    "branchNameEn": "Shawerma-24",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Ranch Branch-eg_damietta-Ranch Branch - new damietta",
+    "storeId": "Ranch Branch - new damietta",
+    "branchNameAr": "رانش برانش",
+    "branchNameEn": "Ranch Branch",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
+  },
+  {
+    "branchId": "Mela Rossa-eg_damietta-Mela Rossa - new damietta",
+    "storeId": "Mela Rossa - new damietta",
+    "branchNameAr": "ميلا روسا",
+    "branchNameEn": "Mela Rossa",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "غير متاح",
+    "addressEn": "Not available",
+    "category": "cat_fastfoodshops"
   }
 ]

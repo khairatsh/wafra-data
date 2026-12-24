@@ -415,5 +415,149 @@
       "dept_spices"
     ],
     "featuredInCat": true
+  },
+  {
+    "storeId": "Ali crepe - new damietta",
+    "storeNameAr": "علي كريب",
+    "storeNameEn": "Ali Crepe",
+    "imageUrl": "https://scontent.fruh4-2.fna.fbcdn.net/v/t39.30808-6/547221593_1303904704859735_5292212500096820388_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=gTfRF0jYdHwQ7kNvwH_cTmj&_nc_oc=AdrvbMzrXpj6yzHbJAfp1jHnatZYXCvK-aP_OzlnPmBrQ-0kDAd8rbHHT8RRQb1N6H8&_nc_zt=23&_nc_ht=scontent.fruh4-2.fna&_nc_gid=CDA-a-yqZMTGdK7ZBG-wLA&_nc_ss=7b3a8&oh=00_AQXlc2tt2dj-BpSVsO8JbA2VR0cKjimdhSkSsL7AeKo65Q&oe=6B2EA40E",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Gemy Crepe - new damietta",
+    "storeNameAr": "جيمي كريب",
+    "storeNameEn": "Gemy Crepe",
+    "imageUrl": "https://scontent.fruh4-4.fna.fbcdn.net/v/t39.30808-6/645473447_1507709078029572_4353052186314508502_n.jpg?stp=dst-jpg_tt6&cstp=mx916x916&ctp=s916x916&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=3_-FefK-4eQQ7kNvwErHMjP&_nc_oc=Adro3oudCEuIMOdtee7ES-LYubhO_29gzqnJc7YKV7ceOc6V2cAPWWraFSq2Kvmvs68&_nc_zt=23&_nc_ht=scontent.fruh4-4.fna&_nc_gid=bCaX9sxj-KsE-MQIYCa_Yg&_nc_ss=7b3a8&oh=00_AQVvq4bZb2WsEbq7qwh1byrei2dC2kN5ZhfB4Y38q_g8Qg&oe=6B2E8CC0",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Taj Mahal - new damietta",
+    "storeNameAr": "مطاعم تاج محل",
+    "storeNameEn": "Taj Mahal",
+    "imageUrl": "https://scontent.fruh4-6.fna.fbcdn.net/v/t39.99422-6/935412812_2324399898412211_632371359571969553_n.png?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=6Z0dVVfNcSUQ7kNvwHMeZEk&_nc_oc=AdqLz9nQmcK-CCaBlNVb8i2ENDDPX54qSB5lG81fhJLXHnQC0Fxs0JxvGVDYQ3HGMsY&_nc_zt=14&_nc_ht=scontent.fruh4-6.fna&_nc_gid=d-SF-CANDvqghHrt-OrU2g&_nc_ss=7b3a8&oh=00_AQVpdeSeoZujNYjd7QhirWQ_K_Ysl_WBRVhaiaikl3RKug&oe=6B2E94EB",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Bab El Hara - new damietta",
+    "storeNameAr": "باب الحارة",
+    "storeNameEn": "Bab El Hara",
+    "imageUrl": "https://scontent.fruh4-4.fna.fbcdn.net/v/t39.30808-6/657652351_1349092020576757_2564488019067917235_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=ZfNAX6ZWwugQ7kNvwEu35Tt&_nc_oc=AdorP5lj-QJvCyy-DKodqJ9AttQYqQDDX1OPhsegO7nECBNolSMLB2Y-YhcKoShClRM&_nc_zt=23&_nc_ht=scontent.fruh4-4.fna&_nc_gid=qGh9PjFp2a0vQJ1t1c_lLg&_nc_ss=7b3a8&oh=00_AQXfNqQ9S1LdbQg7fJ4Kn3hjMQePKcn-hDluff9SmCK3bA&oe=6B2E95EC",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Elbeek Eldemashqy - new damietta",
+    "storeNameAr": "البيك الدمشقي",
+    "storeNameEn": "Elbeek Eldemashqy",
+    "imageUrl": "https://scontent.fruh4-5.fna.fbcdn.net/v/t39.30808-6/448226508_122108136170351900_444681387046155230_n.jpg?stp=dst-jpg_tt6&cstp=mx1417x1417&ctp=s1417x1417&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=Izz3MshC3FUQ7kNvwFfF6iq&_nc_oc=Adon2FJsQKDpATjqC3rjFNO1EAAwSPE5Fw-EuL3W9jS00sij5IMqgYIRL4a17jfRyTo&_nc_zt=23&_nc_ht=scontent.fruh4-5.fna&_nc_gid=a_7VuQIR16PRz3VLYuuHDg&_nc_ss=7b3a8&oh=00_AQVayf0R4B6vpWztka4VpRlR8RNOsQEvjhJwTnuOnXfGyg&oe=6B2EBBA3",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Abu Saleh Restaurants - new damietta",
+    "storeNameAr": "مطاعم أبو صالح",
+    "storeNameEn": "Abu Saleh Restaurants",
+    "imageUrl": "https://scontent.fruh4-1.fna.fbcdn.net/v/t39.30808-6/480748293_623477423624561_6661694490212138872_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=UZ6_5TGLyCIQ7kNvwFiEncU&_nc_oc=AdpgoccqL76KzrbMSPfOCJyvJ0c6P6NCufZt-mAAIq_FqQQXxINuLC3J3mItl_toids&_nc_zt=23&_nc_ht=scontent.fruh4-1.fna&_nc_gid=_4fc44tkVVN4NPgO1E_oxw&_nc_ss=7b3a8&oh=00_AQUWs2E0plMbjU5sCMuHJL3sgBBqwb_Yg_B7MxU2BAUAgQ&oe=6B2EB3BE",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "3alfa7m - new damietta",
+    "storeNameAr": "عالفحم",
+    "storeNameEn": "3alfa7m",
+    "imageUrl": "https://scontent.fruh4-1.fna.fbcdn.net/v/t39.30808-6/391731737_690161649929752_5987052204195163841_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s1280x1280&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=zMlWH3h9T3IQ7kNvwFQZYd5&_nc_oc=AdqF7RzbDlpU09HDGwJAGEr0ZYv-Q0fr3tx5ymY5NqSnOg_MuWcxL3fqJxmgcI5Xj90&_nc_zt=23&_nc_ht=scontent.fruh4-1.fna&_nc_gid=-G0Q5Qkk8lcJgtYmmZTHlg&_nc_ss=7b3a8&oh=00_AQVMnGEN1wPrr4ChDicQz6E4kalSQEDn4nwY8-R1W5U3dQ&oe=6B2E9433",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Feteer Al Dawwar - new damietta",
+    "storeNameAr": "فطير الدوار",
+    "storeNameEn": "Feteer Al Dawwar",
+    "imageUrl": "https://scontent.fruh4-1.fna.fbcdn.net/v/t39.30808-6/312173873_1082303719103667_5164876848546669787_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s2000x2000&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=k83viLxRHIwQ7kNvwHSbNnL&_nc_oc=Adow4NYchC7e-ieh2mOdoGNiR1wRcUoqJu3hkbk2mOoXnDT4OO4tD4cJGgwZ24tMGYU&_nc_zt=23&_nc_ht=scontent.fruh4-1.fna&_nc_gid=R6eGp-ErBk7uG3LlbXkiFg&_nc_ss=7b3a8&oh=00_AQWGZbBbrXSq8hBoqVce7BaHxMp1LvEe6dTmePSwGICmpg&oe=6B2EB06E",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Set Al Sham - new damietta",
+    "storeNameAr": "ست الشام",
+    "storeNameEn": "Set Al Sham",
+    "imageUrl": "https://scontent.fruh4-2.fna.fbcdn.net/v/t39.30808-6/744916543_122094521679401002_2462253442708097039_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s2048x2048&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=x-WZAqjsnnUQ7kNvwG99yva&_nc_oc=AdpKuJQ0ST5eT3ZxyW29LoxMZ0bztf45mJCXhnuRt-ogKVIp6rK8xS0DZ0z8Ec5NwzM&_nc_zt=23&_nc_ht=scontent.fruh4-2.fna&_nc_gid=xjC3rjvUBTfiXLBCG3KQ2A&_nc_ss=7b3a8&oh=00_AQXk_xwYeT1iSuMRyVaxmYabSayqvDP4nLrivZNaWxAcAg&oe=6B2E9309",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Shawerma-24 - new damietta",
+    "storeNameAr": "24-شاورما",
+    "storeNameEn": "Shawerma-24",
+    "imageUrl": "https://scontent.fruh4-1.fna.fbcdn.net/v/t39.30808-6/429810768_122121193844209656_5683958955054024724_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s1000x1000&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=M7-rRdyebgwQ7kNvwH9-W_9&_nc_oc=Adqa40mDVMKoMQYm16eswr1guYsvcBPQidzvTFWWGpos-Vw1qO4fjMxcycMUnE5X3WE&_nc_zt=23&_nc_ht=scontent.fruh4-1.fna&_nc_gid=NyHGKu2YBVA_fj_wmgXo3w&_nc_ss=7b3a8&oh=00_AQUaizsBSUNUoVJXMqOtDVaPpcDeggfo0ih9u13PoDqyIQ&oe=6B2E9CC8",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Ranch Branch - new damietta",
+    "storeNameAr": "رانش برانش",
+    "storeNameEn": "Ranch Branch",
+    "imageUrl": "https://scontent.fruh4-1.fna.fbcdn.net/v/t39.30808-6/655097807_122159801744639539_1658154542897899483_n.jpg?stp=dst-jpg_tt6&cstp=mx1500x1500&ctp=s1500x1500&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=y8pT8PLXAq4Q7kNvwEGmPPo&_nc_oc=AdpPXOkiYdECqDl4rivmWJ814esM6UeluJZIziYl0HXbjtGZvrM7_ROuArIRZ3anDF0&_nc_zt=23&_nc_ht=scontent.fruh4-1.fna&_nc_gid=rwHqqHXsKmPAWRDObosrew&_nc_ss=7b3a8&oh=00_AQUKnaEsw7xiRWtp0bhY7RTkZqfsStFIdzegY2RcAjeXNA&oe=6B2E8B64",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
+  },
+  {
+    "storeId": "Mela Rossa - new damietta",
+    "storeNameAr": "ميلا روسا",
+    "storeNameEn": "Mela Rossa",
+    "imageUrl": "https://scontent.fruh4-6.fna.fbcdn.net/v/t39.30808-6/495221595_720796290303262_6190477344809567437_n.jpg?stp=dst-jpg_tt6&cstp=mx960x958&ctp=s960x958&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=ohA6TmyKz4wQ7kNvwG3UYC9&_nc_oc=AdoF0DxgexAbMKhXiVSLLjdVxJ0nWtm4CVVYbh-vwbVxSVImX8AHFgPZ3dbD-aQuL4U&_nc_zt=23&_nc_ht=scontent.fruh4-6.fna&_nc_gid=7hXE68XleuE2yKTaUW5EIw&_nc_ss=7b3a8&oh=00_AQVtTVSRlGKixmv_4CHfG06D6q-VsUaNtc3xY_f0j0suUA&oe=6B2EB170",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_fastfoodshops",
+    "departmentIds": [
+      "dept_fastfood"
+    ],
+    "featuredInCat": true
   }
 ]

@@ -255,42 +255,77 @@
     "categoryId": "cat_grills",
     "categoryNameAr": "مشويات",
     "categoryNameEn": "Grills",
-    "departmentId": "dept_fastfoodshops",
+    "departmentId": "dept_fastfood",
     "icon": "🍖"
   },
   {
-    "categoryId": "cat_shawerma-broasted",
-    "categoryNameAr": "شاورما وبروست",
-    "categoryNameEn": "Shawerma & Broasted",
-    "departmentId": "dept_fastfoodshops",
+    "categoryId": "cat_shawerma",
+    "categoryNameAr": "شاورما",
+    "categoryNameEn": "Shawerma",
+    "departmentId": "dept_fastfood",
+    "icon": "🌯"
+  },
+  {
+    "categoryId": "cat_broasted",
+    "categoryNameAr": "بروست",
+    "categoryNameEn": "Broasted",
+    "departmentId": "dept_fastfood",
     "icon": "🍗"
+  },
+  {
+    "categoryId": "cat_crepes",
+    "categoryNameAr": "كريب",
+    "categoryNameEn": "Crepes",
+    "departmentId": "dept_fastfood",
+    "icon": "🥙"
+  },
+  {
+    "categoryId": "cat_feteer",
+    "categoryNameAr": "فطير",
+    "categoryNameEn": "Fetreer",
+    "departmentId": "dept_fastfood",
+    "icon": "🫓"
   },
   {
     "categoryId": "cat_seafood",
     "categoryNameAr": "سي فود",
     "categoryNameEn": "Sea Food",
-    "departmentId": "dept_fastfoodshops",
+    "departmentId": "dept_fastfood",
     "icon": "🍤"
   },
   {
-    "categoryId": "cat_pizza-feteer",
-    "categoryNameAr": "بيتزا وفطائر",
-    "categoryNameEn": "Pizza & Fetreer",
-    "departmentId": "dept_fastfoodshops",
+    "categoryId": "cat_pizza",
+    "categoryNameAr": "بيتزا",
+    "categoryNameEn": "Pizza",
+    "departmentId": "dept_fastfood",
     "icon": "🍕"
   },
   {
-    "categoryId": "cat_crepes-sandwishes",
-    "categoryNameAr": "ساندويتشات وكريب",
-    "categoryNameEn": "Crepes & Sandwiches",
-    "departmentId": "dept_fastfoodshops",
+    "categoryId": "cat_sandwishes",
+    "categoryNameAr": "ساندويتشات",
+    "categoryNameEn": "Sandwiches",
+    "departmentId": "dept_fastfood",
     "icon": "🌭"
+  },
+  {
+    "categoryId": "cat_meals",
+    "categoryNameAr": "وجبات",
+    "categoryNameEn": "Meals",
+    "departmentId": "dept_fastfood",
+    "icon": "🍽️"
+  },
+  {
+    "categoryId": "cat_boxesandtrays",
+    "categoryNameAr": "صواني و بوكسات",
+    "categoryNameEn": "Boxes and Trays",
+    "departmentId": "dept_fastfood",
+    "icon": "🍱"
   },
   {
     "categoryId": "cat_burger",
     "categoryNameAr": "برجر",
     "categoryNameEn": "Burger",
-    "departmentId": "dept_fastfoodshops",
+    "departmentId": "dept_fastfood",
     "icon": "🍔"
   },
   {
@@ -358,7 +393,7 @@
   },
   {
     "categoryId": "cat_fastfoodshops",
-    "categoryNameAr": "المطاعم والوجبات السريعة",
+    "categoryNameAr": "المطاعم والوجبات",
     "categoryNameEn": "Restaurants & Fast Food",
     "departmentId": "dept_fastfoodshops",
     "icon": "🍔"
