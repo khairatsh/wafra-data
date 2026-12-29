@@ -1,5 +1,1393 @@
 [
   {
+    "productId": "shana-karak-tea-125g",
+    "productNameAr": "شاي كرك",
+    "brandAr": "شانه",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shana-karak-tea-125g.webp",
+    "variants": [
+      {
+        "variantId": "shana-karak-tea-125g",
+        "packageSize": 125,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "coca-cola-sprite-fanta-2-45l",
+    "productNameAr": "مشروب غازي",
+    "brandAr": "كوكاكولا",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/coca-cola-sprite-fanta-2-45l.webp",
+    "variants": [
+      {
+        "variantId": "coca-cola-sprite-fanta-2-45l",
+        "packageSize": 2.45,
+        "unit": "لتر",
+        "attributesAr": "كوكاكولا / سبرايت / فانتا برتقال"
+      }
+    ]
+  },
+  {
+    "productId": "coca-cola-1-45l",
+    "productNameAr": "مشروب غازي",
+    "brandAr": "كوكاكولا",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/coca-cola-1-45l.webp",
+    "variants": [
+      {
+        "variantId": "coca-cola-1-45l",
+        "packageSize": 1.45,
+        "unit": "لتر",
+        "attributesAr": "كوكاكولا"
+      }
+    ]
+  },
+  {
+    "productId": "mogu-mogu-juice-320ml",
+    "productNameAr": "عصير",
+    "brandAr": "موجو موجو",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mogu-mogu-juice-320ml.webp",
+    "variants": [
+      {
+        "variantId": "mogu-mogu-juice-320ml",
+        "packageSize": 320,
+        "unit": "مل",
+        "attributesAr": "عدة نكهات"
+      }
+    ]
+  },
+  {
+    "productId": "schweppes-950ml",
+    "productNameAr": "مشروب غازي",
+    "brandAr": "شويبس",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/schweppes-950ml.webp",
+    "variants": [
+      {
+        "variantId": "schweppes-950ml",
+        "packageSize": 950,
+        "unit": "مل",
+        "attributesAr": "عدة نكهات"
+      }
+    ]
+  },
+  {
+    "productId": "coca-cola-can-300ml",
+    "productNameAr": "مشروب غازي كانز",
+    "brandAr": "كوكاكولا",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/coca-cola-can-300ml.webp",
+    "variants": [
+      {
+        "variantId": "coca-cola-can-300ml",
+        "packageSize": 300,
+        "unit": "مل",
+        "attributesAr": "كوكاكولا / زيرو / سبرايت / فانتا"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-gold-3in1-sachet-21g",
+    "productNameAr": "نسكافيه جولد 3 في 1 ظرف",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-gold-3in1-sachet-21g",
+        "packageSize": 21,
+        "unit": "جم",
+        "attributesAr": "ظرف واحد"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-gold-3in1-box-12x21g",
+    "productNameAr": "نسكافيه جولد 3 في 1 علبة",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-gold-3in1-box-12x21g",
+        "packageSize": 252,
+        "unit": "جم",
+        "attributesAr": "علبة 12 ظرف"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-hot-cocoa-sachet-30g",
+    "productNameAr": "مشروب شوكولاتة 3 في 1 ظرف",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "cadbury-hot-cocoa-sachet-30g",
+        "packageSize": 30,
+        "unit": "جم",
+        "attributesAr": "ظرف واحد"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-hot-cocoa-300g",
+    "productNameAr": "مشروب شوكولاتة 3 في 1",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-hot-cocoa-300g.webp",
+    "variants": [
+      {
+        "variantId": "cadbury-hot-cocoa-300g",
+        "packageSize": 300,
+        "unit": "جم",
+        "attributesAr": "برطمان"
+      }
+    ]
+  },
+  {
+    "productId": "lipton-yellow-label-100bags",
+    "productNameAr": "شاي فتلة",
+    "brandAr": "ليبتون",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lipton-yellow-label-100bags.webp",
+    "variants": [
+      {
+        "variantId": "lipton-yellow-label-100bags",
+        "packageSize": 100,
+        "unit": "فتلة",
+        "attributesAr": "توليفة جديدة مميزة"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-3in1-rich-sachet-21g",
+    "productNameAr": "نسكافيه ريتش 3 في 1 ظرف",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-3in1-rich-sachet-21g",
+        "packageSize": 21,
+        "unit": "جم",
+        "attributesAr": "ظرف واحد"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-3in1-rich-box-12x21g",
+    "productNameAr": "نسكافيه ريتش 3 في 1 علبة",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-3in1-rich-box-12x21g",
+        "packageSize": 252,
+        "unit": "جم",
+        "attributesAr": "علبة 12 ظرف"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-coffee-spiced-200g",
+    "productNameAr": "بن محوج",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-coffee-spiced-200g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-coffee-spiced-200g",
+        "packageSize": 200,
+        "unit": "جم",
+        "attributesAr": "فاتح / وسط / غامق"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-coffee-plain-200g",
+    "productNameAr": "بن سادة",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-coffee-plain-200g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-coffee-plain-200g",
+        "packageSize": 200,
+        "unit": "جم",
+        "attributesAr": "فاتح / وسط / غامق"
+      }
+    ]
+  },
+  {
+    "productId": "alarab-coffee-plain-100g",
+    "productNameAr": "بن سادة",
+    "brandAr": "جزيرة العرب",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alarab-coffee-plain-100g.webp",
+    "variants": [
+      {
+        "variantId": "alarab-coffee-plain-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "فاتح / وسط"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-classic-pouch-95g",
+    "productNameAr": "نسكافيه كلاسيك",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nescafe-classic-pouch-95g.webp",
+    "variants": [
+      {
+        "variantId": "nescafe-classic-pouch-95g",
+        "packageSize": 95,
+        "unit": "جم",
+        "attributesAr": "عبوة ريفيل"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-gold-pouch-95g",
+    "productNameAr": "نسكافيه جولد",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-gold-pouch-95g",
+        "packageSize": 95,
+        "unit": "جم",
+        "attributesAr": "عبوة ريفيل"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-gold-pouch-190g",
+    "productNameAr": "نسكافيه جولد",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-gold-pouch-190g",
+        "packageSize": 190,
+        "unit": "جم",
+        "attributesAr": "عبوة ريفيل"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-2in1-sachet-10g",
+    "productNameAr": "نسكافيه 2 في 1 ظرف",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-2in1-sachet-10g",
+        "packageSize": 10,
+        "unit": "جم",
+        "attributesAr": "ظرف واحد"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-cappuccino-sachet-18-5g",
+    "productNameAr": "كابتشينو ظرف",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-cappuccino-sachet-18-5g",
+        "packageSize": 18.5,
+        "unit": "جم",
+        "attributesAr": "جولد / فانيليا / كراميل، ظرف واحد"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-cappuccino-box-12x18-5g",
+    "productNameAr": "كابتشينو علبة",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "variants": [
+      {
+        "variantId": "nescafe-cappuccino-box-12x18-5g",
+        "packageSize": 222,
+        "unit": "جم",
+        "attributesAr": "جولد / فانيليا / كراميل، علبة 12 ظرف"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-iced-coffee-220ml",
+    "productNameAr": "نسكافيه آيس كوفي",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nescafe-iced-coffee-220ml.webp",
+    "variants": [
+      {
+        "variantId": "nescafe-iced-coffee-220ml",
+        "packageSize": 220,
+        "unit": "مل",
+        "attributesAr": "عدة نكهات"
+      }
+    ]
+  },
+  {
+    "productId": "isis-water-carton-20x600ml",
+    "productNameAr": "مياه معدنية كرتونة",
+    "brandAr": "إيزيس",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/isis-water-carton-20x600ml.webp",
+    "variants": [
+      {
+        "variantId": "isis-water-carton-20x600ml",
+        "packageSize": 12,
+        "unit": "لتر",
+        "attributesAr": "20 زجاجة، الواحدة 600 مل"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-chocolate-powder-150g",
+    "productNameAr": "مسحوق شوكولاتة",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-chocolate-powder-150g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-chocolate-powder-150g",
+        "packageSize": 150,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-sahlab-nuts-200g",
+    "productNameAr": "سحلب بالمكسرات",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-sahlab-nuts-200g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-sahlab-nuts-200g",
+        "packageSize": 200,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-raw-cocoa-100g",
+    "productNameAr": "كاكاو خام",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-raw-cocoa-100g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-raw-cocoa-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "مسحوق"
+      }
+    ]
+  },
+  {
+    "productId": "moussy-malt-275ml",
+    "productNameAr": "مشروب شعير",
+    "brandAr": "موسي",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/moussy-malt-275ml.webp",
+    "variants": [
+      {
+        "variantId": "moussy-malt-275ml",
+        "packageSize": 275,
+        "unit": "مل",
+        "attributesAr": "عدة نكهات"
+      }
+    ]
+  },
+  {
+    "productId": "isis-herbs-20bags",
+    "productNameAr": "أعشاب",
+    "brandAr": "إيزيس",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/isis-herbs-20bags.webp",
+    "variants": [
+      {
+        "variantId": "isis-herbs-20bags",
+        "packageSize": 20,
+        "unit": "فتلة",
+        "attributesAr": "كركديه / ينسون"
+      }
+    ]
+  },
+  {
+    "productId": "isis-celery-parsley-20bags",
+    "productNameAr": "كرفس وبقدونس",
+    "brandAr": "إيزيس",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/isis-celery-parsley-20bags.webp",
+    "variants": [
+      {
+        "variantId": "isis-celery-parsley-20bags",
+        "packageSize": 20,
+        "unit": "فتلة",
+        "attributesAr": "أعشاب"
+      }
+    ]
+  },
+  {
+    "productId": "nesquik-chocolate-270g",
+    "productNameAr": "مشروب شوكولاتة نسكويك",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nesquik-chocolate-270g.webp",
+    "variants": [
+      {
+        "variantId": "nesquik-chocolate-270g",
+        "packageSize": 270,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "pepsi-400ml",
+    "productNameAr": "مشروب غازي",
+    "brandAr": "بيبسي",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pepsi-400ml.webp",
+    "variants": [
+      {
+        "variantId": "pepsi-400ml",
+        "packageSize": 400,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "pepsi-1-47l",
+    "productNameAr": "مشروب غازي",
+    "brandAr": "بيبسي",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pepsi-1-47l.webp",
+    "variants": [
+      {
+        "variantId": "pepsi-1-47l",
+        "packageSize": 1.47,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "mirinda-orange-1-47l",
+    "productNameAr": "مشروب غازي",
+    "brandAr": "ميرندا",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mirinda-orange-1-47l.webp",
+    "variants": [
+      {
+        "variantId": "mirinda-orange-1-47l",
+        "packageSize": 1.47,
+        "unit": "لتر",
+        "attributesAr": "برتقال"
+      }
+    ]
+  },
+  {
+    "productId": "lamar-juice-1l",
+    "productNameAr": "عصير",
+    "brandAr": "لمار",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lamar-juice-1l.webp",
+    "variants": [
+      {
+        "variantId": "lamar-juice-1l",
+        "packageSize": 1,
+        "unit": "لتر",
+        "attributesAr": "عدة نكهات"
+      }
+    ]
+  },
+  {
+    "productId": "lamar-juice-200ml",
+    "productNameAr": "عصير",
+    "brandAr": "لمار",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lamar-juice-200ml.webp",
+    "variants": [
+      {
+        "variantId": "lamar-juice-200ml",
+        "packageSize": 200,
+        "unit": "مل",
+        "attributesAr": "عدة نكهات"
+      }
+    ]
+  },
+  {
+    "productId": "dasani-water-carton-20x600ml",
+    "productNameAr": "مياه معدنية كرتونة",
+    "brandAr": "داساني",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/dasani-water-carton-20x600ml.webp",
+    "variants": [
+      {
+        "variantId": "dasani-water-carton-20x600ml",
+        "packageSize": 12,
+        "unit": "لتر",
+        "attributesAr": "20 زجاجة، الواحدة 600 مل"
+      }
+    ]
+  },
+  {
+    "productId": "dasani-water-carton-12x1500ml",
+    "productNameAr": "مياه معدنية كرتونة",
+    "brandAr": "داساني",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/dasani-water-carton-12x1500ml.webp",
+    "variants": [
+      {
+        "variantId": "dasani-water-carton-12x1500ml",
+        "packageSize": 18,
+        "unit": "لتر",
+        "attributesAr": "12 زجاجة، الواحدة 1.5 لتر"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-coffee-plain-light-100g",
+    "productNameAr": "بن سادة",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-coffee-plain-light-100g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-coffee-plain-light-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "فاتح"
+      }
+    ]
+  },
+  {
+    "productId": "lipton-yellow-label-loose-250g",
+    "productNameAr": "شاي ناعم",
+    "brandAr": "ليبتون",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lipton-yellow-label-loose-250g.webp",
+    "variants": [
+      {
+        "variantId": "lipton-yellow-label-loose-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "nescafe-classic-jar-95g",
+    "productNameAr": "نسكافيه كلاسيك",
+    "brandAr": "نستله",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nescafe-classic-jar-95g.webp",
+    "variants": [
+      {
+        "variantId": "nescafe-classic-jar-95g",
+        "packageSize": 95,
+        "unit": "جم",
+        "attributesAr": "برطمان زجاج"
+      }
+    ]
+  },
+  {
+    "productId": "mink-shower-gel-1-4l",
+    "productNameAr": "صابون سائل للاستحمام",
+    "brandAr": "مينك",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mink-shower-gel-1-4l.webp",
+    "variants": [
+      {
+        "variantId": "mink-shower-gel-1-4l",
+        "packageSize": 1.4,
+        "unit": "لتر",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "eva-body-mist-women-240ml",
+    "productNameAr": "سبراي حريمي",
+    "brandAr": "إيفا",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/eva-body-mist-women-240ml.webp",
+    "variants": [
+      {
+        "variantId": "eva-body-mist-women-240ml",
+        "packageSize": 240,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "rivoli-soap-4x110g",
+    "productNameAr": "صابون",
+    "brandAr": "ريفولي",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rivoli-soap-4x110g.webp",
+    "variants": [
+      {
+        "variantId": "rivoli-soap-4x110g",
+        "packageSize": 440,
+        "unit": "جم",
+        "attributesAr": "4 قطع، القطعة 110 جم"
+      }
+    ]
+  },
+  {
+    "productId": "joy-soap-4x110g",
+    "productNameAr": "صابون",
+    "brandAr": "جوي",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/joy-soap-4x110g.webp",
+    "variants": [
+      {
+        "variantId": "joy-soap-4x110g",
+        "packageSize": 440,
+        "unit": "جم",
+        "attributesAr": "4 قطع، القطعة 110 جم"
+      }
+    ]
+  },
+  {
+    "productId": "blade-marine-spray-150ml",
+    "productNameAr": "سبراي مارين",
+    "brandAr": "بليد",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/blade-marine-spray-150ml.webp",
+    "variants": [
+      {
+        "variantId": "blade-marine-spray-150ml",
+        "packageSize": 150,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "vebix-deo-cream-25ml",
+    "productNameAr": "ديو كريم",
+    "brandAr": "فيبيكس",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/vebix-deo-cream-25ml.webp",
+    "variants": [
+      {
+        "variantId": "vebix-deo-cream-25ml",
+        "packageSize": 25,
+        "unit": "مل",
+        "attributesAr": "كلاسيك / ميستيك"
+      }
+    ]
+  },
+  {
+    "productId": "vebix-roll-on-50ml",
+    "productNameAr": "رول أون",
+    "brandAr": "فيبيكس",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/vebix-roll-on-50ml.webp",
+    "variants": [
+      {
+        "variantId": "vebix-roll-on-50ml",
+        "packageSize": 50,
+        "unit": "مل",
+        "attributesAr": "حريمي / رجالي"
+      }
+    ]
+  },
+  {
+    "productId": "care-and-more-hand-cream-75ml",
+    "productNameAr": "كريم يد",
+    "brandAr": "كير أن مور",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/care-and-more-hand-cream-75ml.webp",
+    "variants": [
+      {
+        "variantId": "care-and-more-hand-cream-75ml",
+        "packageSize": 75,
+        "unit": "مل",
+        "attributesAr": "فانيليا / فراولة"
+      }
+    ]
+  },
+  {
+    "productId": "tide-automatic-gel-2-5kg",
+    "productNameAr": "جل غسيل أوتوماتيك",
+    "brandAr": "تايد",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tide-automatic-gel-2-5kg.webp",
+    "variants": [
+      {
+        "variantId": "tide-automatic-gel-2-5kg",
+        "packageSize": 2.5,
+        "unit": "كجم",
+        "attributesAr": "داوني / لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "oxi-powder-5kg",
+    "productNameAr": "مسحوق غسيل",
+    "brandAr": "أوكسي",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oxi-powder-5kg.webp",
+    "variants": [
+      {
+        "variantId": "oxi-powder-5kg",
+        "packageSize": 5,
+        "unit": "كجم",
+        "attributesAr": "نسيم العطور / الربيع / لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "persil-automatic-powder-8kg",
+    "productNameAr": "مسحوق غسيل أوتوماتيك",
+    "brandAr": "برسيل",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/persil-automatic-powder-8kg.webp",
+    "variants": [
+      {
+        "variantId": "persil-automatic-powder-8kg",
+        "packageSize": 8,
+        "unit": "كجم",
+        "attributesAr": "عادي"
+      }
+    ]
+  },
+  {
+    "productId": "tide-automatic-dark-gel-1-85l",
+    "productNameAr": "جل غسيل أوتوماتيك للملابس الداكنة",
+    "brandAr": "تايد",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tide-automatic-dark-gel-1-85l.webp",
+    "variants": [
+      {
+        "variantId": "tide-automatic-dark-gel-1-85l",
+        "packageSize": 1.85,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "ariel-gel-2-5l",
+    "productNameAr": "جل غسيل",
+    "brandAr": "أريال",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ariel-gel-2-5l.webp",
+    "variants": [
+      {
+        "variantId": "ariel-gel-2-5l",
+        "packageSize": 2.5,
+        "unit": "لتر",
+        "attributesAr": "داوني / لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "peros-capsules-colors-26",
+    "productNameAr": "كبسولات غسيل",
+    "brandAr": "بيروس",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/peros-capsules-colors-26.webp",
+    "variants": [
+      {
+        "variantId": "peros-capsules-colors-26",
+        "packageSize": 26,
+        "unit": "كبسولة",
+        "attributesAr": "للملابس الملونة"
+      }
+    ]
+  },
+  {
+    "productId": "oxi-gel-900ml",
+    "productNameAr": "جل غسيل",
+    "brandAr": "أوكسي",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oxi-gel-900ml.webp",
+    "variants": [
+      {
+        "variantId": "oxi-gel-900ml",
+        "packageSize": 900,
+        "unit": "مل",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "oxi-gel-4l",
+    "productNameAr": "جل غسيل",
+    "brandAr": "أوكسي",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oxi-gel-4l.webp",
+    "variants": [
+      {
+        "variantId": "oxi-gel-4l",
+        "packageSize": 4,
+        "unit": "لتر",
+        "attributesAr": "نسيم الشرق / لافندر / العطور"
+      }
+    ]
+  },
+  {
+    "productId": "comfort-softener-1l",
+    "productNameAr": "منعم ملابس",
+    "brandAr": "كمفورت",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/comfort-softener-1l.webp",
+    "variants": [
+      {
+        "variantId": "comfort-softener-1l",
+        "packageSize": 1,
+        "unit": "لتر",
+        "attributesAr": "لافندر / روز / أزرق"
+      }
+    ]
+  },
+  {
+    "productId": "vanish-liquid-pink-2x900ml",
+    "productNameAr": "مزيل بقع سائل عبوتان",
+    "brandAr": "فانيش",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/vanish-liquid-pink-2x900ml.webp",
+    "variants": [
+      {
+        "variantId": "vanish-liquid-pink-2x900ml",
+        "packageSize": 1800,
+        "unit": "مل",
+        "attributesAr": "وردي، العبوة 900 مل"
+      }
+    ]
+  },
+  {
+    "productId": "frida-fabric-softener-2l",
+    "productNameAr": "منعم أقمشة",
+    "brandAr": "فريدا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/frida-fabric-softener-2l.webp",
+    "variants": [
+      {
+        "variantId": "frida-fabric-softener-2l",
+        "packageSize": 2,
+        "unit": "لتر",
+        "attributesAr": "الانتعاش / نسيم الربيع / جاردينيا"
+      }
+    ]
+  },
+  {
+    "productId": "asperox-sparx-diamond-50caps",
+    "productNameAr": "كبسولات غسالة أطباق سباركس",
+    "brandAr": "أسبيروكس",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/asperox-sparx-diamond-50caps.webp",
+    "variants": [
+      {
+        "variantId": "asperox-sparx-diamond-50caps",
+        "packageSize": 50,
+        "unit": "كبسولة",
+        "attributesAr": "دايموند بلس"
+      }
+    ]
+  },
+  {
+    "productId": "fairy-platinum-plus-30caps",
+    "productNameAr": "كبسولات غسالة أطباق",
+    "brandAr": "فيري",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fairy-platinum-plus-30caps.webp",
+    "variants": [
+      {
+        "variantId": "fairy-platinum-plus-30caps",
+        "packageSize": 30,
+        "unit": "كبسولة",
+        "attributesAr": "بلاتينيوم بلس"
+      }
+    ]
+  },
+  {
+    "productId": "frida-degreaser-orange-550ml",
+    "productNameAr": "مزيل دهون ومعقم",
+    "brandAr": "فريدا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/frida-degreaser-orange-550ml.webp",
+    "variants": [
+      {
+        "variantId": "frida-degreaser-orange-550ml",
+        "packageSize": 550,
+        "unit": "مل",
+        "attributesAr": "بالبرتقال"
+      }
+    ]
+  },
+  {
+    "productId": "frida-home-cleaner-480ml",
+    "productNameAr": "منظف ومعطر",
+    "brandAr": "فريدا هوم",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/frida-home-cleaner-480ml.webp",
+    "variants": [
+      {
+        "variantId": "frida-home-cleaner-480ml",
+        "packageSize": 480,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "frida-dishes-liquid-600ml",
+    "productNameAr": "صابون أطباق سائل",
+    "brandAr": "فريدا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/frida-dishes-liquid-600ml.webp",
+    "variants": [
+      {
+        "variantId": "frida-dishes-liquid-600ml",
+        "packageSize": 600,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "dettol-antiseptic-475ml",
+    "productNameAr": "مطهر",
+    "brandAr": "ديتول",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/dettol-antiseptic-475ml.webp",
+    "variants": [
+      {
+        "variantId": "dettol-antiseptic-475ml",
+        "packageSize": 475,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "asperox-magic-blue-bathroom-1l",
+    "productNameAr": "منظف حمامات ماجيك بلو",
+    "brandAr": "أسبيروكس",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/asperox-magic-blue-bathroom-1l.webp",
+    "variants": [
+      {
+        "variantId": "asperox-magic-blue-bathroom-1l",
+        "packageSize": 1,
+        "unit": "لتر",
+        "attributesAr": "متعدد الاستخدامات"
+      }
+    ]
+  },
+  {
+    "productId": "general-floor-cleaner-3x730ml",
+    "productNameAr": "منظف أرضيات 3 عبوات",
+    "brandAr": "جنرال",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/general-floor-cleaner-3x730ml.webp",
+    "variants": [
+      {
+        "variantId": "general-floor-cleaner-3x730ml",
+        "packageSize": 2190,
+        "unit": "مل",
+        "attributesAr": "العبوة 730 مل"
+      }
+    ]
+  },
+  {
+    "productId": "feba-dish-liquid-4kg",
+    "productNameAr": "صابون أطباق سائل",
+    "brandAr": "فيبا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/feba-dish-liquid-4kg.webp",
+    "variants": [
+      {
+        "variantId": "feba-dish-liquid-4kg",
+        "packageSize": 4,
+        "unit": "كجم",
+        "attributesAr": "تفاح / لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "feba-plus-dish-liquid-600ml",
+    "productNameAr": "صابون أطباق سائل مركز",
+    "brandAr": "فيبا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/feba-plus-dish-liquid-600ml.webp",
+    "variants": [
+      {
+        "variantId": "feba-plus-dish-liquid-600ml",
+        "packageSize": 600,
+        "unit": "مل",
+        "attributesAr": "روائح خاصة"
+      }
+    ]
+  },
+  {
+    "productId": "velveta-automatic-gel-3kg",
+    "productNameAr": "جل غسيل أوتوماتيك مركز",
+    "brandAr": "فلفيتا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/velveta-automatic-gel-3kg.webp",
+    "variants": [
+      {
+        "variantId": "velveta-automatic-gel-3kg",
+        "packageSize": 3,
+        "unit": "كجم",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "diva-hand-wash-500ml",
+    "productNameAr": "صابون يدين سائل",
+    "brandAr": "ديفا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/diva-hand-wash-500ml.webp",
+    "variants": [
+      {
+        "variantId": "diva-hand-wash-500ml",
+        "packageSize": 500,
+        "unit": "مل",
+        "attributesAr": "ألتر جارد / ناتشر"
+      }
+    ]
+  },
+  {
+    "productId": "glade-spray-300ml",
+    "productNameAr": "معطر جو سبراي",
+    "brandAr": "جليد",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "glade-spray-300ml",
+        "packageSize": 300,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "glade-concentrate-480ml",
+    "productNameAr": "معطر مركز",
+    "brandAr": "جليد",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "glade-concentrate-480ml",
+        "packageSize": 480,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "glade-multi-spray-410ml",
+    "productNameAr": "معطر مالتي سبراي",
+    "brandAr": "جليد",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "glade-multi-spray-410ml",
+        "packageSize": 410,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "raid-super-flying-290ml",
+    "productNameAr": "مبيد حشرات طائرة سوبر",
+    "brandAr": "ريد",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "raid-super-flying-290ml",
+        "packageSize": 290,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "raid-aqua-flying-300ml",
+    "productNameAr": "مبيد حشرات طائرة أكوا",
+    "brandAr": "ريد",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "raid-aqua-flying-300ml",
+        "packageSize": 300,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "raid-aqua-flying-400ml",
+    "productNameAr": "مبيد حشرات طائرة أكوا",
+    "brandAr": "ريد",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "raid-aqua-flying-400ml",
+        "packageSize": 400,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "raid-liquid-refill-2pcs",
+    "productNameAr": "غيار سائل طارد للناموس",
+    "brandAr": "ريد",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "raid-liquid-refill-2pcs",
+        "packageSize": 2,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "windex-glass-spray-500ml",
+    "productNameAr": "ملمع زجاج رشاش",
+    "brandAr": "ويندكس",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "windex-glass-spray-500ml",
+        "packageSize": 500,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "windex-glass-refill-500ml",
+    "productNameAr": "ملمع زجاج غيار",
+    "brandAr": "ويندكس",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "windex-glass-refill-500ml",
+        "packageSize": 500,
+        "unit": "مل",
+        "attributesAr": "عدة روائح"
+      }
+    ]
+  },
+  {
+    "productId": "pledge-wood-surface-500ml",
+    "productNameAr": "ملمع أسطح خشبية",
+    "brandAr": "بليدج",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "pledge-wood-surface-500ml",
+        "packageSize": 500,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "off-spray-180ml",
+    "productNameAr": "سبراي طارد حشرات",
+    "brandAr": "أوف",
+    "categoryId": "cat_cleaning",
+    "variants": [
+      {
+        "variantId": "off-spray-180ml",
+        "packageSize": 180,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "persil-automatic-powder-9kg",
+    "productNameAr": "مسحوق غسيل أوتوماتيك",
+    "brandAr": "برسيل",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/persil-automatic-powder-9kg.webp",
+    "variants": [
+      {
+        "variantId": "persil-automatic-powder-9kg",
+        "packageSize": 9,
+        "unit": "كجم",
+        "attributesAr": "عادي"
+      }
+    ]
+  },
+  {
+    "productId": "asperox-sparx-diamond-40caps",
+    "productNameAr": "كبسولات غسالة أطباق سباركس",
+    "brandAr": "أسبيروكس",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/asperox-sparx-diamond-40caps.webp",
+    "variants": [
+      {
+        "variantId": "asperox-sparx-diamond-40caps",
+        "packageSize": 40,
+        "unit": "كبسولة",
+        "attributesAr": "دايموند"
+      }
+    ]
+  },
+  {
+    "productId": "feba-dish-liquid-lemon-3kg",
+    "productNameAr": "صابون أطباق سائل",
+    "brandAr": "فيبا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/feba-dish-liquid-lemon-3kg.webp",
+    "variants": [
+      {
+        "variantId": "feba-dish-liquid-lemon-3kg",
+        "packageSize": 3,
+        "unit": "كجم",
+        "attributesAr": "ليمون"
+      }
+    ]
+  },
+  {
+    "productId": "oxi-hand-wash-powder-1-5kg",
+    "productNameAr": "مسحوق غسيل يدوي",
+    "brandAr": "أوكسي",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oxi-hand-wash-powder-1-5kg.webp",
+    "variants": [
+      {
+        "variantId": "oxi-hand-wash-powder-1-5kg",
+        "packageSize": 1.5,
+        "unit": "كجم",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "oxi-automatic-powder-6kg",
+    "productNameAr": "مسحوق غسيل أوتوماتيك",
+    "brandAr": "أوكسي",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oxi-automatic-powder-6kg.webp",
+    "variants": [
+      {
+        "variantId": "oxi-automatic-powder-6kg",
+        "packageSize": 6,
+        "unit": "كجم",
+        "attributesAr": "عدة أنواع، منها 2 كجم زيادة"
+      }
+    ]
+  },
+  {
+    "productId": "oxi-gel-2-5l",
+    "productNameAr": "جل غسيل",
+    "brandAr": "أوكسي",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oxi-gel-2-5l.webp",
+    "variants": [
+      {
+        "variantId": "oxi-gel-2-5l",
+        "packageSize": 2.5,
+        "unit": "لتر",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "diva-hand-wash-480ml",
+    "productNameAr": "صابون يدين سائل",
+    "brandAr": "ديفا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/diva-hand-wash-480ml.webp",
+    "variants": [
+      {
+        "variantId": "diva-hand-wash-480ml",
+        "packageSize": 480,
+        "unit": "مل",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "zeina-value-kitchen-towel-6rolls",
+    "productNameAr": "مناديل مطبخ اقتصادية",
+    "brandAr": "زينة",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/zeina-value-kitchen-towel-6rolls.webp",
+    "variants": [
+      {
+        "variantId": "zeina-value-kitchen-towel-6rolls",
+        "packageSize": 6,
+        "unit": "رول",
+        "attributesAr": "5 رول + 1 هدية"
+      }
+    ]
+  },
+  {
+    "productId": "zeina-classic-tissues-480x6",
+    "productNameAr": "مناديل",
+    "brandAr": "زينة",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/zeina-classic-tissues-480x6.webp",
+    "variants": [
+      {
+        "variantId": "zeina-classic-tissues-480x6",
+        "packageSize": 6,
+        "unit": "عبوة",
+        "attributesAr": "العبوة 480 منديل"
+      }
+    ]
+  },
+  {
+    "productId": "zeina-trio-toilet-paper-12rolls",
+    "productNameAr": "مناديل تواليت تريو",
+    "brandAr": "زينة",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/zeina-trio-toilet-paper-12rolls.webp",
+    "variants": [
+      {
+        "variantId": "zeina-trio-toilet-paper-12rolls",
+        "packageSize": 12,
+        "unit": "رول"
+      }
+    ]
+  },
+  {
+    "productId": "familia-tissues-500x3",
+    "productNameAr": "مناديل",
+    "brandAr": "فاميليا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/familia-tissues-500x3.webp",
+    "variants": [
+      {
+        "variantId": "familia-tissues-500x3",
+        "packageSize": 3,
+        "unit": "عبوة",
+        "attributesAr": "العبوة 500 منديل"
+      }
+    ]
+  },
+  {
+    "productId": "familia-compressed-toilet-6rolls",
+    "productNameAr": "مناديل تواليت مضغوطة",
+    "brandAr": "فاميليا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/familia-compressed-toilet-6rolls.webp",
+    "variants": [
+      {
+        "variantId": "familia-compressed-toilet-6rolls",
+        "packageSize": 6,
+        "unit": "رول",
+        "attributesAr": "5 رول + 1 هدية"
+      }
+    ]
+  },
+  {
     "productId": "Gooda Sada Holandi Cheese 250",
     "productNameAr": "جبنة جودة",
     "categoryId": "cat_dairies",
@@ -289,7 +1677,7 @@
     "variants": [
       {
         "variantId": "Katilo Natural Low Salt Cheese weight 500",
-        "packageSize": 500,
+        "packageSize": 250,
         "unit": "جم",
         "attributesAr": "جبن ملح خفيف طبيعي وزن"
       }
@@ -548,7 +1936,7 @@
     "variants": [
       {
         "variantId": "Al Maraei zabadi lite 105 gm 9 + 3",
-        "packageSize": 106,
+        "packageSize": 105,
         "unit": "جم",
         "attributesAr": "لايت 9 + 3"
       }
@@ -563,7 +1951,7 @@
     "variants": [
       {
         "variantId": "LurpakUnsaltedButter400g",
-        "packageSize": 200,
+        "packageSize": 400,
         "unit": "جم",
         "unitEn": "Gm"
       }
@@ -578,7 +1966,7 @@
     "variants": [
       {
         "variantId": "LurpakUnsaltedButter200g",
-        "packageSize": 400,
+        "packageSize": 200,
         "unit": "جم",
         "unitEn": "Gm"
       }
@@ -608,6 +1996,227 @@
     "variants": [
       {
         "variantId": "Domti Mozarilla cheese 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "deer-light-white-cheddar-250g",
+    "productNameAr": "جبنة شيدر لايت",
+    "brandAr": "دير",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/deer-light-white-cheddar-250g.webp",
+    "variants": [
+      {
+        "variantId": "deer-light-white-cheddar-250g",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "جبنة شيدر لايت أبيض"
+      }
+    ]
+  },
+  {
+    "productId": "deer-light-red-cheddar-250g",
+    "productNameAr": "جبنة شيدر لايت",
+    "brandAr": "دير",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/deer-light-red-cheddar-250g.webp",
+    "variants": [
+      {
+        "variantId": "deer-light-red-cheddar-250g",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "جبنة شيدر لايت أحمر"
+      }
+    ]
+  },
+  {
+    "productId": "almarai-greek-yogurt-flavoured-170g",
+    "productNameAr": "زبادي يوناني بالفواكه",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/almarai-greek-yogurt-flavoured-170g.webp",
+    "variants": [
+      {
+        "variantId": "almarai-greek-yogurt-flavoured-170g",
+        "packageSize": 170,
+        "unit": "جم",
+        "attributesAr": "عدة نكهات"
+      }
+    ]
+  },
+  {
+    "productId": "almarai-greek-yogurt-plain-170g",
+    "productNameAr": "زبادي يوناني سادة",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/almarai-greek-yogurt-plain-170g.webp",
+    "variants": [
+      {
+        "variantId": "almarai-greek-yogurt-plain-170g",
+        "packageSize": 170,
+        "unit": "جم",
+        "attributesAr": "5% / 2% / 0.2% دسم"
+      }
+    ]
+  },
+  {
+    "productId": "almarai-flavoured-milk-200ml-x6",
+    "productNameAr": "لبن بالنكهات 6 عبوات",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/almarai-flavoured-milk-200ml-x6.webp",
+    "variants": [
+      {
+        "variantId": "almarai-flavoured-milk-200ml-x6",
+        "packageSize": 1200,
+        "unit": "مل",
+        "attributesAr": "موز / فراولة / شوكولاتة، العبوة 200 مل"
+      }
+    ]
+  },
+  {
+    "productId": "beyti-full-cream-milk-900ml",
+    "productNameAr": "لبن كامل الدسم",
+    "brandAr": "بيتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/beyti-full-cream-milk-900ml.webp",
+    "variants": [
+      {
+        "variantId": "beyti-full-cream-milk-900ml",
+        "packageSize": 900,
+        "unit": "مل",
+        "attributesAr": "زجاجة أو كرتونة"
+      }
+    ]
+  },
+  {
+    "productId": "lamar-milk-1l",
+    "productNameAr": "لبن",
+    "brandAr": "لمار",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lamar-milk-1l.webp",
+    "variants": [
+      {
+        "variantId": "lamar-milk-1l",
+        "packageSize": 1,
+        "unit": "لتر",
+        "attributesAr": "كامل / نصف / خالي الدسم / زيرو فات"
+      }
+    ]
+  },
+  {
+    "productId": "almarai-full-cream-milk-1400ml",
+    "productNameAr": "لبن كامل الدسم",
+    "brandAr": "المراعي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/almarai-full-cream-milk-1400ml.webp",
+    "variants": [
+      {
+        "variantId": "almarai-full-cream-milk-1400ml",
+        "packageSize": 1400,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "gebnety-cheese-500g",
+    "productNameAr": "جبنة",
+    "brandAr": "جبنتي",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/gebnety-cheese-500g.webp",
+    "variants": [
+      {
+        "variantId": "gebnety-cheese-500g",
+        "packageSize": 500,
+        "unit": "جم",
+        "attributesAr": "عدة أنواع، نباتي الدهن"
+      }
+    ]
+  },
+  {
+    "productId": "labanita-triangles-48",
+    "productNameAr": "جبنة مثلثات",
+    "brandAr": "لبنيتا",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/labanita-triangles-48.webp",
+    "variants": [
+      {
+        "variantId": "labanita-triangles-48",
+        "packageSize": 48,
+        "unit": "قطعة",
+        "attributesAr": "كاملة الدسم"
+      }
+    ]
+  },
+  {
+    "productId": "yopolis-feta-450g",
+    "productNameAr": "جبنة فيتا",
+    "brandAr": "يوبوليس",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/yopolis-feta-450g.webp",
+    "variants": [
+      {
+        "variantId": "yopolis-feta-450g",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "yopolis-istanbuli-450g",
+    "productNameAr": "جبنة اسطنبولي",
+    "brandAr": "يوبوليس",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/yopolis-istanbuli-450g.webp",
+    "variants": [
+      {
+        "variantId": "yopolis-istanbuli-450g",
+        "packageSize": 450,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "chtoura-mozzarella-shredded-1kg",
+    "productNameAr": "جبنة موزاريلا مبشورة",
+    "brandAr": "شتورا",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/chtoura-mozzarella-shredded-1kg.webp",
+    "variants": [
+      {
+        "variantId": "chtoura-mozzarella-shredded-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "نباتي الدهن"
+      }
+    ]
+  },
+  {
+    "productId": "juhayna-milk-1l",
+    "productNameAr": "لبن",
+    "brandAr": "جهينة",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/juhayna-milk-1l.webp",
+    "variants": [
+      {
+        "variantId": "juhayna-milk-1l",
+        "packageSize": 1,
+        "unit": "لتر",
+        "attributesAr": "كامل / خالي الدسم"
+      }
+    ]
+  },
+  {
+    "productId": "sunny-blended-butter-1kg",
+    "productNameAr": "زبدة خليط",
+    "brandAr": "صني",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sunny-blended-butter-1kg.webp",
+    "variants": [
+      {
+        "variantId": "sunny-blended-butter-1kg",
         "packageSize": 1,
         "unit": "كجم"
       }
@@ -664,6 +2273,136 @@
         "unitEn": "Eggs",
         "attributesAr": "طازج ",
         "attributesEn": "Fresh"
+      }
+    ]
+  },
+  {
+    "productId": "sofy-maxi-long-48pads",
+    "productNameAr": "فوط صحية ماكسي طويل ميجا",
+    "brandAr": "سوفي",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sofy-maxi-long-48pads.webp",
+    "variants": [
+      {
+        "variantId": "sofy-maxi-long-48pads",
+        "packageSize": 48,
+        "unit": "فوطة",
+        "attributesAr": "3 عبوات، العبوة 16 فوطة"
+      }
+    ]
+  },
+  {
+    "productId": "sofy-maxi-long-42pads",
+    "productNameAr": "فوط صحية ماكسي طويل ميجا",
+    "brandAr": "سوفي",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sofy-maxi-long-42pads.webp",
+    "variants": [
+      {
+        "variantId": "sofy-maxi-long-42pads",
+        "packageSize": 42,
+        "unit": "فوطة",
+        "attributesAr": "3 عبوات، العبوة 14 فوطة"
+      }
+    ]
+  },
+  {
+    "productId": "molped-soft-32pads",
+    "productNameAr": "فوط صحية حماية ناعمة",
+    "brandAr": "مولبد",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/molped-soft-32pads.webp",
+    "variants": [
+      {
+        "variantId": "molped-soft-32pads",
+        "packageSize": 32,
+        "unit": "فوطة",
+        "attributesAr": "عبوتان، العبوة 16 فوطة"
+      }
+    ]
+  },
+  {
+    "productId": "molped-soft-28pads",
+    "productNameAr": "فوط صحية حماية ناعمة",
+    "brandAr": "مولبد",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/molped-soft-28pads.webp",
+    "variants": [
+      {
+        "variantId": "molped-soft-28pads",
+        "packageSize": 28,
+        "unit": "فوطة",
+        "attributesAr": "عبوتان، العبوة 14 فوطة"
+      }
+    ]
+  },
+  {
+    "productId": "molfix-pants-size4-76",
+    "productNameAr": "حفاضات أطفال كيلوت مقاس 4",
+    "brandAr": "مولفكس",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/molfix-pants-size4-76.webp",
+    "variants": [
+      {
+        "variantId": "molfix-pants-size4-76",
+        "packageSize": 76,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "molfix-pants-size5-66",
+    "productNameAr": "حفاضات أطفال كيلوت مقاس 5",
+    "brandAr": "مولفكس",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/molfix-pants-size5-66.webp",
+    "variants": [
+      {
+        "variantId": "molfix-pants-size5-66",
+        "packageSize": 66,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "molfix-pants-size6-60",
+    "productNameAr": "حفاضات أطفال كيلوت مقاس 6",
+    "brandAr": "مولفكس",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/molfix-pants-size6-60.webp",
+    "variants": [
+      {
+        "variantId": "molfix-pants-size6-60",
+        "packageSize": 60,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "bebem-natural-size4-58",
+    "productNameAr": "حفاضات أطفال طبيعي مقاس 4",
+    "brandAr": "بي بم",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/bebem-natural-size4-58.webp",
+    "variants": [
+      {
+        "variantId": "bebem-natural-size4-58",
+        "packageSize": 58,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "bebem-natural-size5-58",
+    "productNameAr": "حفاضات أطفال طبيعي مقاس 5",
+    "brandAr": "بي بم",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/bebem-natural-size5-58.webp",
+    "variants": [
+      {
+        "variantId": "bebem-natural-size5-58",
+        "packageSize": 58,
+        "unit": "حفاضة"
       }
     ]
   },
@@ -1862,6 +3601,20 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg"
+      }
+    ]
+  },
+  {
+    "productId": "balady-orange-1kg",
+    "productNameAr": "برتقال",
+    "brandAr": "بلدي",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/balady-orange-1kg.webp",
+    "variants": [
+      {
+        "variantId": "balady-orange-1kg",
+        "packageSize": 1,
+        "unit": "كيلو"
       }
     ]
   },
@@ -4068,6 +5821,51 @@
     ]
   },
   {
+    "productId": "abu-moslem-duck-1kg",
+    "productNameAr": "بط مجمد",
+    "brandAr": "أبو مسلم",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-moslem-duck-1kg.webp",
+    "variants": [
+      {
+        "variantId": "abu-moslem-duck-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "shahd-chicken-panee-1kg",
+    "productNameAr": "دجاج بانيه",
+    "brandAr": "شهد",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shahd-chicken-panee-1kg.webp",
+    "variants": [
+      {
+        "variantId": "shahd-chicken-panee-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "عادي"
+      }
+    ]
+  },
+  {
+    "productId": "welatain-chicken-strips-1kg",
+    "productNameAr": "ستريبس دجاج",
+    "brandAr": "ولعتين",
+    "categoryId": "cat_frozenchicken",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/welatain-chicken-strips-1kg.webp",
+    "variants": [
+      {
+        "variantId": "welatain-chicken-strips-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "أصلي عادي"
+      }
+    ]
+  },
+  {
     "productId": "kofta rich 850 gm",
     "productNameAr": "كفتة",
     "brandAr": "ريتش",
@@ -4138,6 +5936,35 @@
     ]
   },
   {
+    "productId": "halwani-beef-burger-1kg",
+    "productNameAr": "بيف برجر",
+    "brandAr": "حلواني",
+    "categoryId": "cat_frozenmeat",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/halwani-beef-burger-1kg.webp",
+    "variants": [
+      {
+        "variantId": "halwani-beef-burger-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "20 قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "koki-beef-kofta-900g",
+    "productNameAr": "كفتة بقري",
+    "brandAr": "كوكي",
+    "categoryId": "cat_frozenmeat",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/koki-beef-kofta-900g.webp",
+    "variants": [
+      {
+        "variantId": "koki-beef-kofta-900g",
+        "packageSize": 900,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
     "productId": "jefrix molokhia makhroota 400 gm",
     "productNameAr": "ملوخية",
     "brandAr": "جيفركس",
@@ -4149,6 +5976,21 @@
         "packageSize": 400,
         "unit": "جم",
         "attributesAr": "مخروطة"
+      }
+    ]
+  },
+  {
+    "productId": "mink-shampoo-800ml",
+    "productNameAr": "شامبو",
+    "brandAr": "مينك",
+    "categoryId": "cat_haircare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mink-shampoo-800ml.webp",
+    "variants": [
+      {
+        "variantId": "mink-shampoo-800ml",
+        "packageSize": 800,
+        "unit": "مل",
+        "attributesAr": "عسل / زيت زيتون"
       }
     ]
   },
@@ -4317,7 +6159,7 @@
   {
     "productId": "Don Lopez Whole Wheat grain flour 1 kg",
     "productNameAr": "دقيق الحبة الكاملة",
-    "brandAr": "دون بوبيز",
+    "brandAr": "دون لوبيز",
     "categoryId": "cat_kitchenstaples",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Ci4_ESGhtKnYCp9CoJMBD3_Y0pmqEA4VqUuJGy_e4sdZ3UZhn5m3-L-m&s=10",
     "variants": [
@@ -4395,6 +6237,1003 @@
         "variantId": "Al doha white sugar 1 kg",
         "packageSize": 1,
         "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "Al doha freek 500 gm",
+    "productNameAr": "فريك",
+    "brandAr": "الضحى",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://m.media-amazon.com/images/I/71e9CGmBokL._AC_UF1000,1000_QL80_.jpg",
+    "variants": [
+      {
+        "variantId": "Al doha freek 500 gm",
+        "packageSize": 500,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "Al doha lobia 500 gm",
+    "productNameAr": "لوبيا",
+    "brandAr": "الضحى",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQroxHhxSWBMILXgArsksLOdtM4p1ZONKrmM6Yf8h2MZrE6Xdkel3kgH0o&s=10",
+    "variants": [
+      {
+        "variantId": "Al doha lobia 500 gm",
+        "packageSize": 500,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "Al doha zorra feshar pop corn 500 gm",
+    "productNameAr": "ذرة فشار",
+    "brandAr": "الضحى",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGRCa1ezd315N_p2TEWN3TKu0IH5o7SDI157eaiQhW8Q&s",
+    "variants": [
+      {
+        "variantId": "Al doha zorra feshar pop corn 500 gm",
+        "packageSize": 500,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "whole wheat macaroni penne - rings don lopez 400 gm",
+    "productNameAr": "مكرونة الحبة الكاملة",
+    "brandAr": "دون لوبيز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREwUSSIOGIIoU1pfVM26doMbMuuzwqCzSHs805FknjrQ&s",
+    "variants": [
+      {
+        "variantId": "whole wheat macaroni penne - rings don lopez 400 gm",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "lammetna macarona anwa3 400 gm",
+    "productNameAr": "مكرونة",
+    "brandAr": "لمتنا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_j7GAV1CYrRdv5U-7Od3QmY-hys8EvAa_24bIQa33uA&s=10",
+    "variants": [
+      {
+        "variantId": "lammetna macarona anwa3 400 gm",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "al doha macarona anwa3 400 gm",
+    "productNameAr": "مكرونة",
+    "brandAr": "الضحى",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYfopP8-65N7yl3tV4j7Q1tyKTwEBxHWnOyjbiUyob1pOIOiaul3G0ARI&s=10",
+    "variants": [
+      {
+        "variantId": "al doha macarona anwa3 400 gm",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "al maleka macarona anwa3 1 kg",
+    "productNameAr": "مكرونة",
+    "brandAr": "الملكة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbnmxAi6zruy7k2JNxfbL8dpx24JtH_fqC1gtRpRS9NYxDpH0nMO_w8Ls&s=10",
+    "variants": [
+      {
+        "variantId": "al maleka macarona anwa3 1 kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "regina macarona anwa3 400 gm",
+    "productNameAr": "مكرونة",
+    "brandAr": "ريجينا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://m.media-amazon.com/images/I/61jiTrCKd6L._AC_UF894,1000_QL80_.jpg",
+    "variants": [
+      {
+        "variantId": "regina macarona anwa3 400 gm",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "al doha macarona b soos al alfrido 158 gm",
+    "productNameAr": "مكرونة",
+    "brandAr": "الضحى",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://m.media-amazon.com/images/I/71y7dbEcikL._AC_UF894,1000_QL80_.jpg",
+    "variants": [
+      {
+        "variantId": "al doha macarona b soos al alfrido 158 gm",
+        "packageSize": 158,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "heinze tomato salsa 360 gm jar",
+    "productNameAr": "صلصة طماطم",
+    "brandAr": "هاينز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://m.media-amazon.com/images/S/aplus-media/sota/1a1a7125-8c36-4182-b5ad-e9daf49c02d1.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+    "variants": [
+      {
+        "variantId": "heinze tomato salsa 360 gm jar",
+        "packageSize": 360,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "allora salsa tomato safi7 400 gm",
+    "productNameAr": "صلصة طماطم",
+    "brandAr": "ألورا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAInFdXaBavRZBAlTLc6y1d4dj9dy83LqiRuBP6oiEWA&s",
+    "variants": [
+      {
+        "variantId": "allora salsa tomato safi7 400 gm",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "allora salsa tomato jar 380 gm",
+    "productNameAr": "صلصة طماطم",
+    "brandAr": "ألورا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgdSH71mgNVO_IFKhYplJ5X4Jsv3EN3h5TuZVzT-3UeWUdxevBsxGar4A&s=10",
+    "variants": [
+      {
+        "variantId": "allora salsa tomato jar 380 gm",
+        "packageSize": 380,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "rawabi-cream-ghee-1-5kg",
+    "productNameAr": "سمن",
+    "brandAr": "روابي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rawabi-cream-ghee-1-5kg.webp",
+    "variants": [
+      {
+        "variantId": "rawabi-cream-ghee-1-5kg",
+        "packageSize": 1.5,
+        "unit": "كجم",
+        "attributesAr": "بالقشطة"
+      }
+    ]
+  },
+  {
+    "productId": "ganna-newzealand-ghee-1-5kg",
+    "productNameAr": "سمن",
+    "brandAr": "جنة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ganna-newzealand-ghee-1-5kg.webp",
+    "variants": [
+      {
+        "variantId": "ganna-newzealand-ghee-1-5kg",
+        "packageSize": 1.5,
+        "unit": "كجم",
+        "attributesAr": "نيوزلندي"
+      }
+    ]
+  },
+  {
+    "productId": "allora-white-vinegar-1l",
+    "productNameAr": "خل أبيض",
+    "brandAr": "ألورا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/allora-white-vinegar-1l.webp",
+    "variants": [
+      {
+        "variantId": "allora-white-vinegar-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "heinz-natural-vinegar-1l",
+    "productNameAr": "خل طبيعي",
+    "brandAr": "هاينز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/heinz-natural-vinegar-1l.webp",
+    "variants": [
+      {
+        "variantId": "heinz-natural-vinegar-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "california-garden-fava-assorted-400g",
+    "productNameAr": "فول مدمس بالخلطات",
+    "brandAr": "حدائق كاليفورنيا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/california-garden-fava-assorted-400g.webp",
+    "variants": [
+      {
+        "variantId": "california-garden-fava-assorted-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "california-garden-fava-plain-400g",
+    "productNameAr": "فول مدمس سادة",
+    "brandAr": "حدائق كاليفورنيا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/california-garden-fava-plain-400g.webp",
+    "variants": [
+      {
+        "variantId": "california-garden-fava-plain-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "americana-fava-assorted-400g",
+    "productNameAr": "فول مدمس بالخلطات",
+    "brandAr": "أمريكانا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/americana-fava-assorted-400g.webp",
+    "variants": [
+      {
+        "variantId": "americana-fava-assorted-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "americana-fava-plain-easy-open-400g",
+    "productNameAr": "فول مدمس سادة",
+    "brandAr": "أمريكانا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/americana-fava-plain-easy-open-400g.webp",
+    "variants": [
+      {
+        "variantId": "americana-fava-plain-easy-open-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "سهل الفتح"
+      }
+    ]
+  },
+  {
+    "productId": "doha-easy-pasta-mac-cheese-175g",
+    "productNameAr": "مكرونة ماك آند تشيز",
+    "brandAr": "الضحى",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/doha-easy-pasta-mac-cheese-175g.webp",
+    "variants": [
+      {
+        "variantId": "doha-easy-pasta-mac-cheese-175g",
+        "packageSize": 175,
+        "unit": "جم",
+        "attributesAr": "بصوص الجبنة"
+      }
+    ]
+  },
+  {
+    "productId": "kelloggs-noodles-japanese-chicken-bbq-80g",
+    "productNameAr": "نودلز",
+    "brandAr": "كيلوجز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kelloggs-noodles-japanese-chicken-bbq-80g.webp",
+    "variants": [
+      {
+        "variantId": "kelloggs-noodles-japanese-chicken-bbq-80g",
+        "packageSize": 80,
+        "unit": "جم",
+        "attributesAr": "دجاج ياباني بصوص الباربكيو"
+      }
+    ]
+  },
+  {
+    "productId": "dobella-pomegranate-molasses-540g",
+    "productNameAr": "دبس رمان",
+    "brandAr": "دوبيلا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/dobella-pomegranate-molasses-540g.webp",
+    "variants": [
+      {
+        "variantId": "dobella-pomegranate-molasses-540g",
+        "packageSize": 540,
+        "unit": "جم",
+        "attributesAr": "سكويز"
+      }
+    ]
+  },
+  {
+    "productId": "altahya-mushroom-slices-800g",
+    "productNameAr": "مشروم شرائح",
+    "brandAr": "الطاهية",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/altahya-mushroom-slices-800g.webp",
+    "variants": [
+      {
+        "variantId": "altahya-mushroom-slices-800g",
+        "packageSize": 800,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "altahya-sweet-corn-340g",
+    "productNameAr": "ذرة حلوة",
+    "brandAr": "الطاهية",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/altahya-sweet-corn-340g.webp",
+    "variants": [
+      {
+        "variantId": "altahya-sweet-corn-340g",
+        "packageSize": 340,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "choice-sweet-chili-sauce-300g",
+    "productNameAr": "صوص سويت شيلي",
+    "brandAr": "تشويس",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/choice-sweet-chili-sauce-300g.webp",
+    "variants": [
+      {
+        "variantId": "choice-sweet-chili-sauce-300g",
+        "packageSize": 300,
+        "unit": "جم",
+        "attributesAr": "بريميم"
+      }
+    ]
+  },
+  {
+    "productId": "don-lopez-vine-leaves-900g",
+    "productNameAr": "ورق عنب",
+    "brandAr": "دون لوبيز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/don-lopez-vine-leaves-900g.webp",
+    "variants": [
+      {
+        "variantId": "don-lopez-vine-leaves-900g",
+        "packageSize": 900,
+        "unit": "جم",
+        "attributesAr": "نباتي"
+      }
+    ]
+  },
+  {
+    "productId": "fitness-corn-flakes-plain-375g",
+    "productNameAr": "كورن فليكس",
+    "brandAr": "فيتنس",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fitness-corn-flakes-plain-375g.webp",
+    "variants": [
+      {
+        "variantId": "fitness-corn-flakes-plain-375g",
+        "packageSize": 375,
+        "unit": "جم",
+        "attributesAr": "سادة"
+      }
+    ]
+  },
+  {
+    "productId": "mega-oat-flakes-500g",
+    "productNameAr": "شوفان",
+    "brandAr": "ميجا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mega-oat-flakes-500g.webp",
+    "variants": [
+      {
+        "variantId": "mega-oat-flakes-500g",
+        "packageSize": 500,
+        "unit": "جم",
+        "attributesAr": "أكياس"
+      }
+    ]
+  },
+  {
+    "productId": "halwani-tahina-240g",
+    "productNameAr": "طحينة",
+    "brandAr": "حلواني",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/halwani-tahina-240g.webp",
+    "variants": [
+      {
+        "variantId": "halwani-tahina-240g",
+        "packageSize": 240,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "california-garden-sweet-corn-330g",
+    "productNameAr": "ذرة حلوة",
+    "brandAr": "حدائق كاليفورنيا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/california-garden-sweet-corn-330g.webp",
+    "variants": [
+      {
+        "variantId": "california-garden-sweet-corn-330g",
+        "packageSize": 330,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "maggi-cheese-bechamel-mix-75g",
+    "productNameAr": "خلطة بشاميل",
+    "brandAr": "ماجي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/maggi-cheese-bechamel-mix-75g.webp",
+    "variants": [
+      {
+        "variantId": "maggi-cheese-bechamel-mix-75g",
+        "packageSize": 75,
+        "unit": "جم",
+        "attributesAr": "بالجبنة"
+      }
+    ]
+  },
+  {
+    "productId": "maggi-burger-mix-40g",
+    "productNameAr": "خلطة برجر",
+    "brandAr": "ماجي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/maggi-burger-mix-40g.webp",
+    "variants": [
+      {
+        "variantId": "maggi-burger-mix-40g",
+        "packageSize": 40,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "maggi-chicken-stock-108g",
+    "productNameAr": "مرقة دجاج",
+    "brandAr": "ماجي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/maggi-chicken-stock-108g.webp",
+    "variants": [
+      {
+        "variantId": "maggi-chicken-stock-108g",
+        "packageSize": 108,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "maggi-chicken-stock-8-cubes-72g",
+    "productNameAr": "مرقة دجاج",
+    "brandAr": "ماجي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/maggi-chicken-stock-8-cubes-72g.webp",
+    "variants": [
+      {
+        "variantId": "maggi-chicken-stock-8-cubes-72g",
+        "packageSize": 72,
+        "unit": "جم",
+        "attributesAr": "8 مكعبات"
+      }
+    ]
+  },
+  {
+    "productId": "knorr-cream-vegetable-soup-70g",
+    "productNameAr": "شوربة كريمة الخضروات",
+    "brandAr": "كنور",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/knorr-cream-vegetable-soup-70g.webp",
+    "variants": [
+      {
+        "variantId": "knorr-cream-vegetable-soup-70g",
+        "packageSize": 70,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "sprinkle-fries-seasoning-90g",
+    "productNameAr": "توابل بطاطس",
+    "brandAr": "سبرينكل",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sprinkle-fries-seasoning-90g.webp",
+    "variants": [
+      {
+        "variantId": "sprinkle-fries-seasoning-90g",
+        "packageSize": 90,
+        "unit": "جم",
+        "attributesAr": "بسطرمة / الشرق الأقصى"
+      }
+    ]
+  },
+  {
+    "productId": "spicy-kofta-mix-45g",
+    "productNameAr": "خلطة كفتة حاتي",
+    "brandAr": "سبايسي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/spicy-kofta-mix-45g.webp",
+    "variants": [
+      {
+        "variantId": "spicy-kofta-mix-45g",
+        "packageSize": 45,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "spicy-shawerma-burger-mix-45g",
+    "productNameAr": "خلطة شاورما وبرجر",
+    "brandAr": "سبايسي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/spicy-shawerma-burger-mix-45g.webp",
+    "variants": [
+      {
+        "variantId": "spicy-shawerma-burger-mix-45g",
+        "packageSize": 45,
+        "unit": "جم",
+        "attributesAr": "شاورما دجاج ولحم / بيف برجر"
+      }
+    ]
+  },
+  {
+    "productId": "shana-honey-bear-500g",
+    "productNameAr": "عسل نحل",
+    "brandAr": "شانه",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shana-honey-bear-500g.webp",
+    "variants": [
+      {
+        "variantId": "shana-honey-bear-500g",
+        "packageSize": 500,
+        "unit": "جم",
+        "attributesAr": "نوارة، عبوة دبدوب"
+      }
+    ]
+  },
+  {
+    "productId": "shana-honey-royal-jelly-400g",
+    "productNameAr": "عسل نحل بغذاء الملكات",
+    "brandAr": "شانه",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shana-honey-royal-jelly-400g.webp",
+    "variants": [
+      {
+        "variantId": "shana-honey-royal-jelly-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "shana-oat-flakes-500g",
+    "productNameAr": "رقائق شوفان",
+    "brandAr": "شانه",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shana-oat-flakes-500g.webp",
+    "variants": [
+      {
+        "variantId": "shana-oat-flakes-500g",
+        "packageSize": 500,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "shana-honey-cocoa-250g",
+    "productNameAr": "عسل نحل بالكاكاو",
+    "brandAr": "شانه",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shana-honey-cocoa-250g.webp",
+    "variants": [
+      {
+        "variantId": "shana-honey-cocoa-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "shana-peanut-butter-creamy-360g",
+    "productNameAr": "زبدة فول سوداني",
+    "brandAr": "شانه",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shana-peanut-butter-creamy-360g.webp",
+    "variants": [
+      {
+        "variantId": "shana-peanut-butter-creamy-360g",
+        "packageSize": 360,
+        "unit": "جم",
+        "attributesAr": "كريمي"
+      }
+    ]
+  },
+  {
+    "productId": "alain-tomato-paste-tin-800g",
+    "productNameAr": "معجون طماطم",
+    "brandAr": "العين",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alain-tomato-paste-tin-800g.webp",
+    "variants": [
+      {
+        "variantId": "alain-tomato-paste-tin-800g",
+        "packageSize": 800,
+        "unit": "جم",
+        "attributesAr": "صفيح"
+      }
+    ]
+  },
+  {
+    "productId": "addme-tomato-sauce-jar-300g",
+    "productNameAr": "صلصة طماطم",
+    "brandAr": "أدمي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/addme-tomato-sauce-jar-300g.webp",
+    "variants": [
+      {
+        "variantId": "addme-tomato-sauce-jar-300g",
+        "packageSize": 300,
+        "unit": "جم",
+        "attributesAr": "زجاج"
+      }
+    ]
+  },
+  {
+    "productId": "ganna-butter-flavour-ghee-350g",
+    "productNameAr": "سمن",
+    "brandAr": "جنة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ganna-butter-flavour-ghee-350g.webp",
+    "variants": [
+      {
+        "variantId": "ganna-butter-flavour-ghee-350g",
+        "packageSize": 350,
+        "unit": "جم",
+        "attributesAr": "بطعم الزبدة الصفراء"
+      }
+    ]
+  },
+  {
+    "productId": "ganna-newzealand-ghee-350g",
+    "productNameAr": "سمن",
+    "brandAr": "جنة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ganna-newzealand-ghee-350g.webp",
+    "variants": [
+      {
+        "variantId": "ganna-newzealand-ghee-350g",
+        "packageSize": 350,
+        "unit": "جم",
+        "attributesAr": "نيوزلندي"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-ghee-2-5kg",
+    "productNameAr": "سمن",
+    "brandAr": "كريستال",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-ghee-2-5kg.webp",
+    "variants": [
+      {
+        "variantId": "crystal-ghee-2-5kg",
+        "packageSize": 2.5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-ghee-350g",
+    "productNameAr": "سمن",
+    "brandAr": "كريستال",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-ghee-350g.webp",
+    "variants": [
+      {
+        "variantId": "crystal-ghee-350g",
+        "packageSize": 350,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-ghee-700g",
+    "productNameAr": "سمن",
+    "brandAr": "كريستال",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-ghee-700g.webp",
+    "variants": [
+      {
+        "variantId": "crystal-ghee-700g",
+        "packageSize": 700,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "wadi-food-vinegar-1l",
+    "productNameAr": "خل",
+    "brandAr": "وادي فود",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/wadi-food-vinegar-1l.webp",
+    "variants": [
+      {
+        "variantId": "wadi-food-vinegar-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "rusks-loose-1kg",
+    "productNameAr": "بقسماط",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rusks-loose-1kg.webp",
+    "variants": [
+      {
+        "variantId": "rusks-loose-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "alfairouz-white-sugar-1kg",
+    "productNameAr": "سكر",
+    "brandAr": "الفيروز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alfairouz-white-sugar-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alfairouz-white-sugar-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "alaseel-multipurpose-flour-1kg",
+    "productNameAr": "دقيق متعدد الاستخدامات",
+    "brandAr": "الأصيل",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alaseel-multipurpose-flour-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alaseel-multipurpose-flour-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "emtenan-clover-honey-800g",
+    "productNameAr": "عسل نحل",
+    "brandAr": "إمتنان",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/emtenan-clover-honey-800g.webp",
+    "variants": [
+      {
+        "variantId": "emtenan-clover-honey-800g",
+        "packageSize": 800,
+        "unit": "جم",
+        "attributesAr": "نوارة البرسيم"
+      }
+    ]
+  },
+  {
+    "productId": "khalti-bahia-white-sugar-1kg",
+    "productNameAr": "سكر",
+    "brandAr": "خالتي بهية",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/khalti-bahia-white-sugar-1kg.webp",
+    "variants": [
+      {
+        "variantId": "khalti-bahia-white-sugar-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "alatyab-flour-1kg",
+    "productNameAr": "دقيق متعدد الاستخدامات",
+    "brandAr": "الأطيب",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alatyab-flour-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alatyab-flour-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "alatyab-pasta-1kg",
+    "productNameAr": "مكرونة",
+    "brandAr": "الأطيب",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alatyab-pasta-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alatyab-pasta-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "عدة أشكال"
+      }
+    ]
+  },
+  {
+    "productId": "hawaa-pasta-400g",
+    "productNameAr": "مكرونة",
+    "brandAr": "حواء",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hawaa-pasta-400g.webp",
+    "variants": [
+      {
+        "variantId": "hawaa-pasta-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "عدة أشكال"
+      }
+    ]
+  },
+  {
+    "productId": "heinz-tuna-solid-sunflower-185g",
+    "productNameAr": "تونة قطعة واحدة",
+    "brandAr": "هاينز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/heinz-tuna-solid-sunflower-185g.webp",
+    "variants": [
+      {
+        "variantId": "heinz-tuna-solid-sunflower-185g",
+        "packageSize": 185,
+        "unit": "جم",
+        "attributesAr": "زيت عباد الشمس"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-farmers-ghee-1-5kg",
+    "productNameAr": "سمن",
+    "brandAr": "كريستال",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-farmers-ghee-1-5kg.webp",
+    "variants": [
+      {
+        "variantId": "crystal-farmers-ghee-1-5kg",
+        "packageSize": 1.5,
+        "unit": "كجم",
+        "attributesAr": "بطعم السمنة الفلاحي"
+      }
+    ]
+  },
+  {
+    "productId": "vitrac-strawberry-jam-850g",
+    "productNameAr": "مربى فراولة",
+    "brandAr": "فيتراك",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/vitrac-strawberry-jam-850g.webp",
+    "variants": [
+      {
+        "variantId": "vitrac-strawberry-jam-850g",
+        "packageSize": 850,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "wadi-food-virgin-olive-oil-1l",
+    "productNameAr": "زيت زيتون بكر",
+    "brandAr": "وادي فود",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/wadi-food-virgin-olive-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "wadi-food-virgin-olive-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر",
+        "attributesAr": "زجاجة بلاستيك"
+      }
+    ]
+  },
+  {
+    "productId": "dobella-olive-oil-250ml",
+    "productNameAr": "زيت زيتون",
+    "brandAr": "دوبيلا",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/dobella-olive-oil-250ml.webp",
+    "variants": [
+      {
+        "variantId": "dobella-olive-oil-250ml",
+        "packageSize": 250,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "shana-olive-oil-250ml",
+    "productNameAr": "زيت زيتون",
+    "brandAr": "شانه",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shana-olive-oil-250ml.webp",
+    "variants": [
+      {
+        "variantId": "shana-olive-oil-250ml",
+        "packageSize": 250,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "abubakr-virgin-olive-oil-400ml",
+    "productNameAr": "زيت زيتون بكر ممتاز",
+    "optionAr": "400 مل",
+    "optionOrder": 1,
+    "brandAr": "أبو بكر",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abubakr-virgin-olive-oil-400ml.webp",
+    "variants": [
+      {
+        "variantId": "abubakr-virgin-olive-oil-400ml",
+        "packageSize": 400,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "abubakr-virgin-olive-oil-800ml",
+    "productNameAr": "زيت زيتون بكر ممتاز",
+    "optionAr": "800 مل",
+    "optionOrder": 2,
+    "brandAr": "أبو بكر",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abubakr-virgin-olive-oil-800ml.webp",
+    "variants": [
+      {
+        "variantId": "abubakr-virgin-olive-oil-800ml",
+        "packageSize": 800,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "borges-extra-virgin-olive-oil-500ml",
+    "productNameAr": "زيت زيتون بكر ممتاز",
+    "brandAr": "برجس",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/borges-extra-virgin-olive-oil-500ml.webp",
+    "variants": [
+      {
+        "variantId": "borges-extra-virgin-olive-oil-500ml",
+        "packageSize": 500,
+        "unit": "مل"
       }
     ]
   },
@@ -4480,6 +7319,306 @@
         "variantId": "ala 2ad el 2ed rice 1 kg",
         "packageSize": 1,
         "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "doha-egyptian-rice-1kg",
+    "productNameAr": "أرز",
+    "brandAr": "الضحى",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRav2Rfnzto7Va9mGIBBvxwAfPbagrBU835Sd0wxDqEJyKdyGh1u4St1u4&s=10",
+    "variants": [
+      {
+        "variantId": "doha-egyptian-rice-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "matbakh-rice-1kg",
+    "productNameAr": "أرز",
+    "brandAr": "المطبخ",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-gj89RXGUGHgfljZn_ahWMPSZZNCvn-ohAOhdFMPumt5CYiESE34Ua7qZ&s=10",
+    "variants": [
+      {
+        "variantId": "matbakh-rice-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "wheat-belila-1kg",
+    "productNameAr": "غلة بليلة",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/wheat-belila-1kg.webp",
+    "variants": [
+      {
+        "variantId": "wheat-belila-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "american-popcorn-corn-1kg",
+    "productNameAr": "فشار أمريكي",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/american-popcorn-corn-1kg.webp",
+    "variants": [
+      {
+        "variantId": "american-popcorn-corn-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "chickpeas-large-1kg",
+    "productNameAr": "حمص كبير",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/chickpeas-large-1kg.webp",
+    "variants": [
+      {
+        "variantId": "chickpeas-large-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "oats-whole-grain-premium-1kg",
+    "productNameAr": "شوفان فاخر حبة كاملة",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oats-whole-grain-premium-1kg.webp",
+    "variants": [
+      {
+        "variantId": "oats-whole-grain-premium-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "cowpeas-regular-1kg",
+    "productNameAr": "لوبيا",
+    "optionAr": "عادية",
+    "optionOrder": 1,
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cowpeas-regular-1kg.webp",
+    "variants": [
+      {
+        "variantId": "cowpeas-regular-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "cowpeas-brazilian-1kg",
+    "productNameAr": "لوبيا",
+    "optionAr": "برازيلي",
+    "optionOrder": 2,
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cowpeas-brazilian-1kg.webp",
+    "variants": [
+      {
+        "variantId": "cowpeas-brazilian-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "white-beans-dry-1kg",
+    "productNameAr": "فاصوليا بيضاء",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/white-beans-dry-1kg.webp",
+    "variants": [
+      {
+        "variantId": "white-beans-dry-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "green-lentils-1kg",
+    "productNameAr": "عدس أخضر",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/green-lentils-1kg.webp",
+    "variants": [
+      {
+        "variantId": "green-lentils-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "fava-beans-hasa-1kg",
+    "productNameAr": "فول حصى",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fava-beans-hasa-1kg.webp",
+    "variants": [
+      {
+        "variantId": "fava-beans-hasa-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "yellow-lentils-1kg",
+    "productNameAr": "عدس أصفر",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/yellow-lentils-1kg.webp",
+    "variants": [
+      {
+        "variantId": "yellow-lentils-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "basmati-rice-premium-1kg",
+    "productNameAr": "أرز بسمتي بريميوم",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/basmati-rice-premium-1kg.webp",
+    "variants": [
+      {
+        "variantId": "basmati-rice-premium-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "basmati-rice-premium-5kg",
+    "productNameAr": "أرز بسمتي بريميوم",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/basmati-rice-premium-5kg.webp",
+    "variants": [
+      {
+        "variantId": "basmati-rice-premium-5kg",
+        "packageSize": 5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "basmati-rice-premium-10kg",
+    "productNameAr": "أرز بسمتي بريميوم",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/basmati-rice-premium-10kg.webp",
+    "variants": [
+      {
+        "variantId": "basmati-rice-premium-10kg",
+        "packageSize": 10,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "507-indian-basmati-white-5kg",
+    "productNameAr": "أرز بسمتي هندي أبيض",
+    "brandAr": "507",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/507-indian-basmati-white-5kg.webp",
+    "variants": [
+      {
+        "variantId": "507-indian-basmati-white-5kg",
+        "packageSize": 5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "indian-basmati-golden-1kg",
+    "productNameAr": "أرز بسمتي هندي ذهبي",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/indian-basmati-golden-1kg.webp",
+    "variants": [
+      {
+        "variantId": "indian-basmati-golden-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "rowaizeq-rice-25kg",
+    "productNameAr": "أرز",
+    "brandAr": "رويزق",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rowaizeq-rice-25kg.webp",
+    "variants": [
+      {
+        "variantId": "rowaizeq-rice-25kg",
+        "packageSize": 25,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "rowaizeq-rice-10kg",
+    "productNameAr": "أرز",
+    "brandAr": "رويزق",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rowaizeq-rice-10kg.webp",
+    "variants": [
+      {
+        "variantId": "rowaizeq-rice-10kg",
+        "packageSize": 10,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "rowaizeq-rice-5kg",
+    "productNameAr": "أرز",
+    "brandAr": "رويزق",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rowaizeq-rice-5kg.webp",
+    "variants": [
+      {
+        "variantId": "rowaizeq-rice-5kg",
+        "packageSize": 5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "ghalawa-egyptian-rice-1kg",
+    "productNameAr": "أرز",
+    "brandAr": "غلاوة",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ghalawa-egyptian-rice-1kg.webp",
+    "variants": [
+      {
+        "variantId": "ghalawa-egyptian-rice-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "مصري"
+      }
+    ]
+  },
+  {
+    "productId": "alatyab-egyptian-rice-5kg",
+    "productNameAr": "أرز",
+    "brandAr": "الأطيب",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alatyab-egyptian-rice-5kg.webp",
+    "variants": [
+      {
+        "variantId": "alatyab-egyptian-rice-5kg",
+        "packageSize": 5,
+        "unit": "كجم",
+        "attributesAr": "مصري"
       }
     ]
   },
@@ -4612,6 +7751,1508 @@
         "packageSize": 100,
         "unit": "جم",
         "attributesAr": "فلفل اسود حصى"
+      }
+    ]
+  },
+  {
+    "productId": "doha-cardamom-jar-40g",
+    "productNameAr": "حبهان",
+    "brandAr": "الضحى",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/doha-cardamom-jar-40g.webp",
+    "variants": [
+      {
+        "variantId": "doha-cardamom-jar-40g",
+        "packageSize": 40,
+        "unit": "جم",
+        "attributesAr": "زجاجة"
+      }
+    ]
+  },
+  {
+    "productId": "doha-cumin-shaker-65g",
+    "productNameAr": "كمون",
+    "brandAr": "الضحى",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/doha-cumin-shaker-65g.webp",
+    "variants": [
+      {
+        "variantId": "doha-cumin-shaker-65g",
+        "packageSize": 65,
+        "unit": "جم",
+        "attributesAr": "ملاحة"
+      }
+    ]
+  },
+  {
+    "productId": "doha-black-pepper-shaker-70g",
+    "productNameAr": "فلفل أسود",
+    "brandAr": "الضحى",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/doha-black-pepper-shaker-70g.webp",
+    "variants": [
+      {
+        "variantId": "doha-black-pepper-shaker-70g",
+        "packageSize": 70,
+        "unit": "جم",
+        "attributesAr": "ملاحة زجاج"
+      }
+    ]
+  },
+  {
+    "productId": "doha-ground-black-pepper-230g",
+    "productNameAr": "فلفل أسود",
+    "brandAr": "الضحى",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/doha-ground-black-pepper-230g.webp",
+    "variants": [
+      {
+        "variantId": "doha-ground-black-pepper-230g",
+        "packageSize": 230,
+        "unit": "جم",
+        "attributesAr": "فلفل أسود ناعم"
+      }
+    ]
+  },
+  {
+    "productId": "derhem-qamar-eldin-roll-400g",
+    "productNameAr": "قمر الدين سيجار",
+    "brandAr": "دراهم",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/derhem-qamar-eldin-roll-400g.webp",
+    "variants": [
+      {
+        "variantId": "derhem-qamar-eldin-roll-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "alfares-qamar-eldin-400g",
+    "productNameAr": "قمر الدين",
+    "brandAr": "الفارس الذهبي",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alfares-qamar-eldin-400g.webp",
+    "variants": [
+      {
+        "variantId": "alfares-qamar-eldin-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "basateen-barada-qamar-eldin-400g",
+    "productNameAr": "قمر الدين",
+    "brandAr": "بساتين بردى",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/basateen-barada-qamar-eldin-400g.webp",
+    "variants": [
+      {
+        "variantId": "basateen-barada-qamar-eldin-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "alaseel-qamar-eldin-400g",
+    "productNameAr": "قمر الدين",
+    "brandAr": "الأصيل",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alaseel-qamar-eldin-400g.webp",
+    "variants": [
+      {
+        "variantId": "alaseel-qamar-eldin-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "shahd-qamar-eldin-400g",
+    "productNameAr": "قمر الدين",
+    "brandAr": "شهد",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shahd-qamar-eldin-400g.webp",
+    "variants": [
+      {
+        "variantId": "shahd-qamar-eldin-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "omani-raisins-organic-250g",
+    "productNameAr": "زبيب عماني أورجانيك",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/omani-raisins-organic-250g.webp",
+    "variants": [
+      {
+        "variantId": "omani-raisins-organic-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "golden-raisins-no1-250g",
+    "productNameAr": "زبيب جولدن أصفر نمرة 1",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/golden-raisins-no1-250g.webp",
+    "variants": [
+      {
+        "variantId": "golden-raisins-no1-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "red-raisins-250g",
+    "productNameAr": "زبيب أحمر",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/red-raisins-250g.webp",
+    "variants": [
+      {
+        "variantId": "red-raisins-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "grated-coconut-250g",
+    "productNameAr": "جوز هند مبشور",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/grated-coconut-250g.webp",
+    "variants": [
+      {
+        "variantId": "grated-coconut-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "turkish-dried-apricot-size1-250g",
+    "productNameAr": "مشمشية تركي مقاس 1",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/turkish-dried-apricot-size1-250g.webp",
+    "variants": [
+      {
+        "variantId": "turkish-dried-apricot-size1-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "turkish-dried-apricot-size4-250g",
+    "productNameAr": "مشمشية تركي مقاس 4",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/turkish-dried-apricot-size4-250g.webp",
+    "variants": [
+      {
+        "variantId": "turkish-dried-apricot-size4-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "turkish-dried-figs-jumbo-250g",
+    "productNameAr": "تين حبل تركي جامبو",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/turkish-dried-figs-jumbo-250g.webp",
+    "variants": [
+      {
+        "variantId": "turkish-dried-figs-jumbo-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "sana-black-seed-oil-125ml",
+    "productNameAr": "زيت حبة البركة",
+    "brandAr": "سنا",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sana-black-seed-oil-125ml.webp",
+    "variants": [
+      {
+        "variantId": "sana-black-seed-oil-125ml",
+        "packageSize": 125,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "fivestars-dates-medium-10kg",
+    "productNameAr": "تمر وسط",
+    "brandAr": "خمس نجوم",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fivestars-dates-medium-10kg.webp",
+    "variants": [
+      {
+        "variantId": "fivestars-dates-medium-10kg",
+        "packageSize": 10,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "fivestars-dates-medium-5kg",
+    "productNameAr": "تمر وسط",
+    "brandAr": "خمس نجوم",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fivestars-dates-medium-5kg.webp",
+    "variants": [
+      {
+        "variantId": "fivestars-dates-medium-5kg",
+        "packageSize": 5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "abubakr-madina-ajwa-1kg",
+    "productNameAr": "عجوة المدينة الفاخرة",
+    "optionAr": "1 كجم",
+    "optionOrder": 1,
+    "brandAr": "أبو بكر",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abubakr-madina-ajwa-1kg.webp",
+    "variants": [
+      {
+        "variantId": "abubakr-madina-ajwa-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "fivestars-dates-packed-3kg",
+    "productNameAr": "تمر مرصوص",
+    "brandAr": "خمس نجوم",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fivestars-dates-packed-3kg.webp",
+    "variants": [
+      {
+        "variantId": "fivestars-dates-packed-3kg",
+        "packageSize": 3,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "jordan-medjool-royal-1kg",
+    "productNameAr": "تمر مجدول أردني ملكي",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/jordan-medjool-royal-1kg.webp",
+    "variants": [
+      {
+        "variantId": "jordan-medjool-royal-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "egypt-medjool-1kg",
+    "productNameAr": "تمر مجدول مصري",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/egypt-medjool-1kg.webp",
+    "variants": [
+      {
+        "variantId": "egypt-medjool-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "jordan-medjool-5kg",
+    "productNameAr": "تمر مجدول أردني",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/jordan-medjool-5kg.webp",
+    "variants": [
+      {
+        "variantId": "jordan-medjool-5kg",
+        "packageSize": 5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "alwadi-egyptian-dates-1kg",
+    "productNameAr": "تمر الوادي مصري",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alwadi-egyptian-dates-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alwadi-egyptian-dates-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "altahhan-sukkari-dates-vacuum-1kg",
+    "productNameAr": "تمر رطب سكري فاكيوم",
+    "brandAr": "الطحان",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/altahhan-sukkari-dates-vacuum-1kg.webp",
+    "variants": [
+      {
+        "variantId": "altahhan-sukkari-dates-vacuum-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "rotab-dates-1kg",
+    "productNameAr": "تمر رطب",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rotab-dates-1kg.webp",
+    "variants": [
+      {
+        "variantId": "rotab-dates-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "rotab-dates-premium-3-5kg",
+    "productNameAr": "تمر رطب فاخر",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rotab-dates-premium-3-5kg.webp",
+    "variants": [
+      {
+        "variantId": "rotab-dates-premium-3-5kg",
+        "packageSize": 3.5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "mofattal-dates-premium-3kg",
+    "productNameAr": "تمر مفتل فاخر",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mofattal-dates-premium-3kg.webp",
+    "variants": [
+      {
+        "variantId": "mofattal-dates-premium-3kg",
+        "packageSize": 3,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "macadamia-vanilla-250g",
+    "productNameAr": "مكاديميا بطعم الفانيليا",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/macadamia-vanilla-250g.webp",
+    "variants": [
+      {
+        "variantId": "macadamia-vanilla-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "cashew-split-250g",
+    "productNameAr": "كاجو فلق",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cashew-split-250g.webp",
+    "variants": [
+      {
+        "variantId": "cashew-split-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "cashew-raw-250g",
+    "productNameAr": "كاجو ني",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cashew-raw-250g.webp",
+    "variants": [
+      {
+        "variantId": "cashew-raw-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "mixed-nuts-250g",
+    "productNameAr": "مشكل مكسرات",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mixed-nuts-250g.webp",
+    "variants": [
+      {
+        "variantId": "mixed-nuts-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "cashew-roasted-jumbo-250g",
+    "productNameAr": "كاجو محمص جامبو",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cashew-roasted-jumbo-250g.webp",
+    "variants": [
+      {
+        "variantId": "cashew-roasted-jumbo-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "brazil-nuts-jumbo-250g",
+    "productNameAr": "جوز برازيلي جامبو",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/brazil-nuts-jumbo-250g.webp",
+    "variants": [
+      {
+        "variantId": "brazil-nuts-jumbo-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "almonds-salted-250g",
+    "productNameAr": "لوز مملح",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/almonds-salted-250g.webp",
+    "variants": [
+      {
+        "variantId": "almonds-salted-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "cashew-vietnam-jumbo-250g",
+    "productNameAr": "كاجو فيتنامي جامبو",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cashew-vietnam-jumbo-250g.webp",
+    "variants": [
+      {
+        "variantId": "cashew-vietnam-jumbo-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "pecan-vanilla-250g",
+    "productNameAr": "بيكان بطعم الفانيليا",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pecan-vanilla-250g.webp",
+    "variants": [
+      {
+        "variantId": "pecan-vanilla-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "almonds-roasted-lemon-250g",
+    "productNameAr": "لوز محمص بالليمون",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/almonds-roasted-lemon-250g.webp",
+    "variants": [
+      {
+        "variantId": "almonds-roasted-lemon-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "cashew-smoked-jumbo-250g",
+    "productNameAr": "كاجو جامبو مدخن",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cashew-smoked-jumbo-250g.webp",
+    "variants": [
+      {
+        "variantId": "cashew-smoked-jumbo-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "pistachio-roasted-ketchup-250g",
+    "productNameAr": "فستق محمص بالكاتشب",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pistachio-roasted-ketchup-250g.webp",
+    "variants": [
+      {
+        "variantId": "pistachio-roasted-ketchup-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "almonds-smoked-250g",
+    "productNameAr": "لوز مدخن",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/almonds-smoked-250g.webp",
+    "variants": [
+      {
+        "variantId": "almonds-smoked-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "pumpkin-seeds-250g",
+    "productNameAr": "بذور يقطين",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pumpkin-seeds-250g.webp",
+    "variants": [
+      {
+        "variantId": "pumpkin-seeds-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "walnut-coloured-250g",
+    "productNameAr": "عين جمل ملون",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/walnut-coloured-250g.webp",
+    "variants": [
+      {
+        "variantId": "walnut-coloured-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "abubakr-basic-spices-set-420g",
+    "productNameAr": "مجموعة 6 بهارات أساسية",
+    "optionAr": "6 عبوات",
+    "optionOrder": 1,
+    "brandAr": "أبو بكر",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abubakr-basic-spices-set-420g.webp",
+    "variants": [
+      {
+        "variantId": "abubakr-basic-spices-set-420g",
+        "packageSize": 420,
+        "unit": "جم",
+        "attributesAr": "فلفل أسود وكمون بلدي وبابريكا والسبع بهارات وثوم بودر وبصل بودر"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-mm-chocolate-250g",
+    "productNameAr": "شيكولاتة إم آند إم",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-mm-chocolate-250g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-mm-chocolate-250g",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "حبات شيكولاتة ملونة"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-tostino-250g",
+    "productNameAr": "توستينو مقرمشات",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-tostino-250g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-tostino-250g",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "جبنة / كاتشب / كونو"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-jelly-candy-100g",
+    "productNameAr": "جيلي كاندي",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-jelly-candy-100g.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-jelly-candy-100g",
+        "packageSize": 100,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-dairy-milk-irresistible-105g",
+    "productNameAr": "شوكولاتة ديري ميلك",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-dairy-milk-irresistible-105g.webp",
+    "variants": [
+      {
+        "variantId": "cadbury-dairy-milk-irresistible-105g",
+        "packageSize": 105,
+        "unit": "جم",
+        "attributesAr": "ستيكي توفي / ناتي كريم"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-dairy-milk-irresistible-minis-136-5g",
+    "productNameAr": "شوكولاتة ديري ميلك ميني",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-dairy-milk-irresistible-minis-136-5g.webp",
+    "variants": [
+      {
+        "variantId": "cadbury-dairy-milk-irresistible-minis-136-5g",
+        "packageSize": 136.5,
+        "unit": "جم",
+        "attributesAr": "ستيكي توفي / ناتي كريم"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-dairy-milk-nuts-160g",
+    "productNameAr": "شوكولاتة ديري ميلك",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-dairy-milk-nuts-160g.webp",
+    "variants": [
+      {
+        "variantId": "cadbury-dairy-milk-nuts-160g",
+        "packageSize": 160,
+        "unit": "جم",
+        "attributesAr": "لوز / بندق"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-minis-156g",
+    "productNameAr": "شوكولاتة ميني",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-minis-156g.webp",
+    "variants": [
+      {
+        "variantId": "cadbury-minis-156g",
+        "packageSize": 156,
+        "unit": "جم",
+        "attributesAr": "بندق / بابلي / أوريو / فليك"
+      }
+    ]
+  },
+  {
+    "productId": "mandolin-wafer-33g",
+    "productNameAr": "ويفر مغطى بالشوكولاتة",
+    "brandAr": "ماندولين",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mandolin-wafer-33g.webp",
+    "variants": [
+      {
+        "variantId": "mandolin-wafer-33g",
+        "packageSize": 33,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-choco-rolls-22g",
+    "productNameAr": "شوكو رولز",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-choco-rolls-22g.webp",
+    "variants": [
+      {
+        "variantId": "cadbury-choco-rolls-22g",
+        "packageSize": 22,
+        "unit": "جم",
+        "attributesAr": "محشو كريمة"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-fingers-124g",
+    "productNameAr": "بسكويت فينجرز",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-fingers-124g.webp",
+    "variants": [
+      {
+        "variantId": "cadbury-fingers-124g",
+        "packageSize": 124,
+        "unit": "جم",
+        "attributesAr": "شوكولاتة / كراميل"
+      }
+    ]
+  },
+  {
+    "productId": "rola-dark-milk-80g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "رولا",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rola-dark-milk-80g.webp",
+    "variants": [
+      {
+        "variantId": "rola-dark-milk-80g",
+        "packageSize": 80,
+        "unit": "جم",
+        "attributesAr": "دارك / حليب"
+      }
+    ]
+  },
+  {
+    "productId": "rola-hazelnut-almond-80g",
+    "productNameAr": "شوكولاتة بالمكسرات",
+    "brandAr": "رولا",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rola-hazelnut-almond-80g.webp",
+    "variants": [
+      {
+        "variantId": "rola-hazelnut-almond-80g",
+        "packageSize": 80,
+        "unit": "جم",
+        "attributesAr": "بندق / لوز"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-selections-200g",
+    "productNameAr": "شوكولاتة سيليكشنز",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_sweets",
+    "variants": [
+      {
+        "variantId": "cadbury-selections-200g",
+        "packageSize": 200,
+        "unit": "جم",
+        "attributesAr": "علبة"
+      }
+    ]
+  },
+  {
+    "productId": "cadbury-selections-600g",
+    "productNameAr": "شوكولاتة سيليكشنز",
+    "brandAr": "كادبوري",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-selections-600g.webp",
+    "variants": [
+      {
+        "variantId": "cadbury-selections-600g",
+        "packageSize": 600,
+        "unit": "جم",
+        "attributesAr": "علبة"
+      }
+    ]
+  },
+  {
+    "productId": "celebrations-163g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "سيليبريشنز",
+    "categoryId": "cat_sweets",
+    "variants": [
+      {
+        "variantId": "celebrations-163g",
+        "packageSize": 163,
+        "unit": "جم",
+        "attributesAr": "كيس"
+      }
+    ]
+  },
+  {
+    "productId": "celebrations-340g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "سيليبريشنز",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/celebrations-340g.webp",
+    "variants": [
+      {
+        "variantId": "celebrations-340g",
+        "packageSize": 340,
+        "unit": "جم",
+        "attributesAr": "كيس"
+      }
+    ]
+  },
+  {
+    "productId": "celebrations-550g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "سيليبريشنز",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/celebrations-550g.webp",
+    "variants": [
+      {
+        "variantId": "celebrations-550g",
+        "packageSize": 550,
+        "unit": "جم",
+        "attributesAr": "علبة"
+      }
+    ]
+  },
+  {
+    "productId": "milka-90g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "ميلكا",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/milka-90g.webp",
+    "variants": [
+      {
+        "variantId": "milka-90g",
+        "packageSize": 90,
+        "unit": "جم",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "hatlo-cones-pistachio-100g",
+    "productNameAr": "وافل كونز فستق",
+    "brandAr": "هاتلو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hatlo-cones-pistachio-100g.webp",
+    "variants": [
+      {
+        "variantId": "hatlo-cones-pistachio-100g",
+        "packageSize": 100,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "hatlo-cones-chocolate-biscuit-coffee-100g",
+    "productNameAr": "وافل كونز",
+    "brandAr": "هاتلو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hatlo-cones-chocolate-biscuit-coffee-100g.webp",
+    "variants": [
+      {
+        "variantId": "hatlo-cones-chocolate-biscuit-coffee-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "شوكولاتة / بيسكت / قهوة"
+      }
+    ]
+  },
+  {
+    "productId": "mms-150g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "إم آند إم",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mms-150g.webp",
+    "variants": [
+      {
+        "variantId": "mms-150g",
+        "packageSize": 150,
+        "unit": "جم",
+        "attributesAr": "شوكولاتة / بالسوداني"
+      }
+    ]
+  },
+  {
+    "productId": "mms-100g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "إم آند إم",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mms-100g.webp",
+    "variants": [
+      {
+        "variantId": "mms-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "شوكولاتة / بالسوداني"
+      }
+    ]
+  },
+  {
+    "productId": "maxello-wafer-fingers",
+    "productNameAr": "ويفر فينجرز",
+    "brandAr": "ماكسيللو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/maxello-wafer-fingers.webp",
+    "variants": [
+      {
+        "variantId": "maxello-wafer-fingers",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "شوكولاتة / بندق / فانيليا / فراولة"
+      }
+    ]
+  },
+  {
+    "productId": "maxello-swiss-roll-50g",
+    "productNameAr": "سويس رول",
+    "brandAr": "ماكسيللو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/maxello-swiss-roll-50g.webp",
+    "variants": [
+      {
+        "variantId": "maxello-swiss-roll-50g",
+        "packageSize": 50,
+        "unit": "جم",
+        "attributesAr": "فانيليا / فراولة / شوكولاتة"
+      }
+    ]
+  },
+  {
+    "productId": "hatlo-cones-strawberry-mango-100g",
+    "productNameAr": "وافل كونز فواكه",
+    "brandAr": "هاتلو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hatlo-cones-strawberry-mango-100g.webp",
+    "variants": [
+      {
+        "variantId": "hatlo-cones-strawberry-mango-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "فراولة / مانجو"
+      }
+    ]
+  },
+  {
+    "productId": "ferrero-rocher-24pcs-300g",
+    "productNameAr": "شوكولاتة روشيه",
+    "brandAr": "فيريرو",
+    "categoryId": "cat_sweets",
+    "variants": [
+      {
+        "variantId": "ferrero-rocher-24pcs-300g",
+        "packageSize": 300,
+        "unit": "جم",
+        "attributesAr": "24 قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "ferrero-rocher-8pcs-100g",
+    "productNameAr": "شوكولاتة روشيه",
+    "brandAr": "فيريرو",
+    "categoryId": "cat_sweets",
+    "variants": [
+      {
+        "variantId": "ferrero-rocher-8pcs-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "8 قطع"
+      }
+    ]
+  },
+  {
+    "productId": "nutella-350g",
+    "productNameAr": "كريمة شوكولاتة بالبندق",
+    "brandAr": "نوتيلا",
+    "categoryId": "cat_sweets",
+    "variants": [
+      {
+        "variantId": "nutella-350g",
+        "packageSize": 350,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "ferrero-rocher-16pcs-200g",
+    "productNameAr": "شوكولاتة روشيه",
+    "brandAr": "فيريرو",
+    "categoryId": "cat_sweets",
+    "variants": [
+      {
+        "variantId": "ferrero-rocher-16pcs-200g",
+        "packageSize": 200,
+        "unit": "جم",
+        "attributesAr": "16 قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "ferrero-collection-15pcs-172g",
+    "productNameAr": "شوكولاتة كولكشن",
+    "brandAr": "فيريرو",
+    "categoryId": "cat_sweets",
+    "variants": [
+      {
+        "variantId": "ferrero-collection-15pcs-172g",
+        "packageSize": 172,
+        "unit": "جم",
+        "attributesAr": "15 قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "nutella-600g",
+    "productNameAr": "كريمة شوكولاتة بالبندق",
+    "brandAr": "نوتيلا",
+    "categoryId": "cat_sweets",
+    "variants": [
+      {
+        "variantId": "nutella-600g",
+        "packageSize": 600,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "fankoush-plain-coloured-1kg",
+    "productNameAr": "فنكوش",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fankoush-plain-coloured-1kg.webp",
+    "variants": [
+      {
+        "variantId": "fankoush-plain-coloured-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "سادة / ألوان"
+      }
+    ]
+  },
+  {
+    "productId": "oreo-filled-12x52-5g",
+    "productNameAr": "بسكويت",
+    "brandAr": "أوريو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oreo-filled-12x52-5g.webp",
+    "variants": [
+      {
+        "variantId": "oreo-filled-12x52-5g",
+        "packageSize": 630,
+        "unit": "جم",
+        "attributesAr": "كريمة / محشو شوكولاتة، 12 قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "butter-bites-sandwich-5packs",
+    "productNameAr": "بسكويت ساندوتش",
+    "brandAr": "باتر بايتس",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/butter-bites-sandwich-5packs.webp",
+    "variants": [
+      {
+        "variantId": "butter-bites-sandwich-5packs",
+        "packageSize": 5,
+        "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "hatlo-cones-chocolate-85g",
+    "productNameAr": "وافل كونو شوكولاتة",
+    "brandAr": "هاتلو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hatlo-cones-chocolate-85g.webp",
+    "variants": [
+      {
+        "variantId": "hatlo-cones-chocolate-85g",
+        "packageSize": 85,
+        "unit": "جم",
+        "attributesAr": "عدة نكهات"
+      }
+    ]
+  },
+  {
+    "productId": "galaxy-crispy-2x14g",
+    "productNameAr": "شوكولاتة كرسبي",
+    "brandAr": "جلاكسي",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/galaxy-crispy-2x14g.webp",
+    "variants": [
+      {
+        "variantId": "galaxy-crispy-2x14g",
+        "packageSize": 28,
+        "unit": "جم",
+        "attributesAr": "قطعتان، القطعة 14 جم"
+      }
+    ]
+  },
+  {
+    "productId": "galaxy-smooth-milk-5x30g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "جلاكسي",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/galaxy-smooth-milk-5x30g.webp",
+    "variants": [
+      {
+        "variantId": "galaxy-smooth-milk-5x30g",
+        "packageSize": 150,
+        "unit": "جم",
+        "attributesAr": "5 قطع، القطعة 30 جم"
+      }
+    ]
+  },
+  {
+    "productId": "nutezetlla-hazelnut-spread-900g",
+    "productNameAr": "كريمة شوكولاتة بالبندق",
+    "brandAr": "نوتزيتلا",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nutezetlla-hazelnut-spread-900g.webp",
+    "variants": [
+      {
+        "variantId": "nutezetlla-hazelnut-spread-900g",
+        "packageSize": 900,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "hatlo-tortilla-pack",
+    "productNameAr": "تورتيلا مقرمشة",
+    "brandAr": "هاتلو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hatlo-tortilla-pack.webp",
+    "variants": [
+      {
+        "variantId": "hatlo-tortilla-pack",
+        "packageSize": 1,
+        "unit": "عبوة",
+        "attributesAr": "باربكيو / جبنة متبلة"
+      }
+    ]
+  },
+  {
+    "productId": "tiger-excellence-pack",
+    "productNameAr": "شيبسي اكسلانس",
+    "brandAr": "تايجر",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tiger-excellence-pack.webp",
+    "variants": [
+      {
+        "variantId": "tiger-excellence-pack",
+        "packageSize": 1,
+        "unit": "عبوة",
+        "attributesAr": "فلفل حلو / ليمون وتوابل"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-sunflower-oil-1-6l",
+    "productNameAr": "زيت عباد",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-sunflower-oil-1-6l.webp",
+    "variants": [
+      {
+        "variantId": "crystal-sunflower-oil-1-6l",
+        "packageSize": 1.6,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-corn-oil-1-6l",
+    "productNameAr": "زيت ذرة",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-corn-oil-1-6l.webp",
+    "variants": [
+      {
+        "variantId": "crystal-corn-oil-1-6l",
+        "packageSize": 1.6,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-sunflower-oil-5l",
+    "productNameAr": "زيت عباد",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-sunflower-oil-5l.webp",
+    "variants": [
+      {
+        "variantId": "crystal-sunflower-oil-5l",
+        "packageSize": 5,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "alya-oil-1l",
+    "productNameAr": "زيت",
+    "brandAr": "قلية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alya-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "alya-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "hedeya-oil-1l",
+    "productNameAr": "زيت",
+    "brandAr": "هدية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hedeya-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "hedeya-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "helwa-frying-oil-700ml",
+    "productNameAr": "زيت قلي",
+    "brandAr": "حلوة",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/helwa-frying-oil-700ml.webp",
+    "variants": [
+      {
+        "variantId": "helwa-frying-oil-700ml",
+        "packageSize": 700,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "helwa-blended-oil-4-5l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "حلوة",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/helwa-blended-oil-4-5l.webp",
+    "variants": [
+      {
+        "variantId": "helwa-blended-oil-4-5l",
+        "packageSize": 4.5,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "afia-corn-oil-700ml",
+    "productNameAr": "زيت ذرة",
+    "brandAr": "عافية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/afia-corn-oil-700ml.webp",
+    "variants": [
+      {
+        "variantId": "afia-corn-oil-700ml",
+        "packageSize": 700,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "momtaz-blended-oil-700ml",
+    "productNameAr": "زيت خليط",
+    "brandAr": "ممتاز",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/momtaz-blended-oil-700ml.webp",
+    "variants": [
+      {
+        "variantId": "momtaz-blended-oil-700ml",
+        "packageSize": 700,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "afia-corn-plus-oil-700ml",
+    "productNameAr": "زيت ذرة بلس",
+    "brandAr": "عافية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/afia-corn-plus-oil-700ml.webp",
+    "variants": [
+      {
+        "variantId": "afia-corn-plus-oil-700ml",
+        "packageSize": 700,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "afia-sunflower-oil-700ml",
+    "productNameAr": "زيت عباد",
+    "brandAr": "عافية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/afia-sunflower-oil-700ml.webp",
+    "variants": [
+      {
+        "variantId": "afia-sunflower-oil-700ml",
+        "packageSize": 700,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "momtaz-blended-oil-1l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "ممتاز",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/momtaz-blended-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "momtaz-blended-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "momtaz-blended-oil-2-5l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "ممتاز",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/momtaz-blended-oil-2-5l.webp",
+    "variants": [
+      {
+        "variantId": "momtaz-blended-oil-2-5l",
+        "packageSize": 2.5,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "hedeya-oil-2-1l",
+    "productNameAr": "زيت",
+    "brandAr": "هدية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hedeya-oil-2-1l.webp",
+    "variants": [
+      {
+        "variantId": "hedeya-oil-2-1l",
+        "packageSize": 2.1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "hedeya-oil-700ml",
+    "productNameAr": "زيت",
+    "brandAr": "هدية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hedeya-oil-700ml.webp",
+    "variants": [
+      {
+        "variantId": "hedeya-oil-700ml",
+        "packageSize": 700,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "hedeya-oil-4-5l",
+    "productNameAr": "زيت",
+    "brandAr": "هدية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hedeya-oil-4-5l.webp",
+    "variants": [
+      {
+        "variantId": "hedeya-oil-4-5l",
+        "packageSize": 4.5,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-sunflower-oil-700ml",
+    "productNameAr": "زيت عباد",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-sunflower-oil-700ml.webp",
+    "variants": [
+      {
+        "variantId": "crystal-sunflower-oil-700ml",
+        "packageSize": 700,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-sunflower-oil-1l",
+    "productNameAr": "زيت عباد",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-sunflower-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "crystal-sunflower-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-sunflower-oil-2-2l",
+    "productNameAr": "زيت عباد",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-sunflower-oil-2-2l.webp",
+    "variants": [
+      {
+        "variantId": "crystal-sunflower-oil-2-2l",
+        "packageSize": 2.2,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-corn-oil-3-5l",
+    "productNameAr": "زيت ذرة",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-corn-oil-3-5l.webp",
+    "variants": [
+      {
+        "variantId": "crystal-corn-oil-3-5l",
+        "packageSize": 3.5,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "helwa-blended-oil-2-25l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "حلوة",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/helwa-blended-oil-2-25l.webp",
+    "variants": [
+      {
+        "variantId": "helwa-blended-oil-2-25l",
+        "packageSize": 2.25,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-corn-oil-2-2l",
+    "productNameAr": "زيت ذرة",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-corn-oil-2-2l.webp",
+    "variants": [
+      {
+        "variantId": "crystal-corn-oil-2-2l",
+        "packageSize": 2.2,
+        "unit": "لتر"
       }
     ]
   },

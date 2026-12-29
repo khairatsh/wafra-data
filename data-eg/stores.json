@@ -559,5 +559,18 @@
       "dept_fastfood"
     ],
     "featuredInCat": true
+  },
+  {
+    "storeId": "abubakr-herbspice-newdamietta",
+    "storeNameAr": "عطارة أبو بكر",
+    "storeNameEn": "Abu Bakr Herbs & Spices Store",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/stores/abubakr-herbspice.webp",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_spicesstore",
+    "departmentIds": [
+      "dept_grocery",
+      "dept_spices"
+    ],
+    "featuredInCat": true
   }
 ]
