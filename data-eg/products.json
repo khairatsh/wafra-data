@@ -627,8 +627,7 @@
         "unit": "بيضة",
         "unitEn": "Eggs",
         "attributesAr": "طازج ",
-        "attributesEn": "Fresh",
-        "categoryId": "cat_eggs"
+        "attributesEn": "Fresh"
       }
     ]
   },
@@ -646,8 +645,7 @@
         "unit": "بيضة",
         "unitEn": "Eggs",
         "attributesAr": "طازج ",
-        "attributesEn": "Fresh",
-        "categoryId": "cat_eggs"
+        "attributesEn": "Fresh"
       }
     ]
   },
@@ -665,8 +663,7 @@
         "unit": "بيضة",
         "unitEn": "Eggs",
         "attributesAr": "طازج ",
-        "attributesEn": "Fresh",
-        "categoryId": "cat_eggs"
+        "attributesEn": "Fresh"
       }
     ]
   },
@@ -711,8 +708,7 @@
         "variantId": "Avocado-wafra-32588",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -729,8 +725,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "جاهز للأكل",
-        "attributesEn": "ready to eat",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "ready to eat"
       }
     ]
   },
@@ -741,7 +736,15 @@
     "brandAr": "ذهبي",
     "brandEn": "Golden",
     "categoryId": "cat_freshfruits",
-    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h0e/he7/61655066443806/330761_main.jpg?im=Resize=(300,300)"
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h0e/he7/61655066443806/330761_main.jpg?im=Resize=(300,300)",
+    "variants": [
+      {
+        "variantId": "imported-Golden-Pineapples-wafra-330761",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "unitEn": "Kg"
+      }
+    ]
   },
   {
     "productId": "Green-papaya-wafra-32561",
@@ -756,8 +759,7 @@
         "variantId": "Green-papaya-wafra-32561",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -772,8 +774,7 @@
         "variantId": "Passion-Fruit-wafra-350994",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -790,8 +791,7 @@
         "variantId": "Navel-Orange-wafra-32487",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -808,8 +808,7 @@
         "variantId": "Mafa-Navel-Orange-wafra-578907",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -826,8 +825,7 @@
         "variantId": "Red-Plum-wafra-32507",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -842,8 +840,7 @@
         "variantId": "Imported-Plum-wafra-32501",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -862,8 +859,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "ذهبي وسط",
-        "attributesEn": "Medium Golden",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Medium Golden"
       }
     ]
   },
@@ -881,8 +877,7 @@
         "variantId": "Red-Apples-wafra-369185",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -901,8 +896,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -919,8 +913,7 @@
         "variantId": "Royal-Gala-Small-Apples-wafra-387719",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -937,8 +930,7 @@
         "variantId": "Royal-Gala-Apples-wafra-398651",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -955,8 +947,7 @@
         "variantId": "Egyptian-Maknoz-Date-wafra-509155",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -973,8 +964,7 @@
         "unit": "جم",
         "unitEn": "Gm",
         "attributesAr": "فاخر",
-        "attributesEn": "Premium",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Premium"
       }
     ]
   },
@@ -991,8 +981,7 @@
         "variantId": "Barshoumy-Fig-wafra-308079",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1009,8 +998,7 @@
         "variantId": "White-Grapefruit-wafra-32493",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1027,8 +1015,7 @@
         "variantId": "Pink-Grapefruit-wafra-32494",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1043,8 +1030,7 @@
         "variantId": "Guava-wafra-32558",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1059,8 +1045,7 @@
         "variantId": "Coconut-wafra-43023",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1077,8 +1062,7 @@
         "variantId": "Fresh-Coconut-wafra-673691---1-Pieces",
         "packageSize": 1,
         "unit": "قطعة",
-        "unitEn": "Piece",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Piece"
       }
     ]
   },
@@ -1093,8 +1077,7 @@
         "variantId": "Dragon-Fruit-wafra-460134",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1109,8 +1092,7 @@
         "variantId": "Pomegranate-wafra-397729",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1125,8 +1107,7 @@
         "variantId": "Sweet-Melon-wafra-32550",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1141,8 +1122,7 @@
         "variantId": "Strawberry-wafra-447663",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1157,8 +1137,7 @@
         "variantId": "Persimmon-wafra-32569",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1173,8 +1152,7 @@
         "variantId": "Cantaloupe-wafra-32551",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1189,8 +1167,7 @@
         "variantId": "Cherry-wafra-32533",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1205,8 +1182,7 @@
         "variantId": "Clementine-wafra-32495",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1223,8 +1199,7 @@
         "variantId": "South-African-Pear-wafra-292807",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1242,8 +1217,7 @@
         "variantId": "Chinese-Pears-wafra-43857",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1259,8 +1233,7 @@
         "variantId": "Kiwi-wafra-287170",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1277,8 +1250,7 @@
         "variantId": "Mango-Keitt-wafra-32523",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1294,8 +1266,7 @@
         "variantId": "Mandarin-wafra-32496",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1313,8 +1284,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "بلدي",
-        "attributesEn": "Local",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Local"
       }
     ]
   },
@@ -1331,8 +1301,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1349,8 +1318,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد فاخر",
-        "attributesEn": "Premium Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Premium Imported"
       }
     ]
   },
@@ -1367,8 +1335,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد فاخر",
-        "attributesEn": "Premium Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Premium Imported"
       }
     ]
   },
@@ -1385,8 +1352,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد فاخر",
-        "attributesEn": "Premium Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Premium Imported"
       }
     ]
   },
@@ -1403,8 +1369,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1421,8 +1386,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1439,8 +1403,7 @@
         "unit": "جم",
         "unitEn": "Gm",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1457,8 +1420,7 @@
         "unit": "جم",
         "unitEn": "Gm",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1477,8 +1439,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1497,8 +1458,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1515,8 +1475,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1533,8 +1492,7 @@
         "unit": "قطعة",
         "unitEn": "Piece",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1551,8 +1509,7 @@
         "unit": "جم",
         "unitEn": "Gm",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1571,8 +1528,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1591,8 +1547,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1609,8 +1564,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1627,8 +1581,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1645,8 +1598,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "فاخر",
-        "attributesEn": "Premium",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Premium"
       }
     ]
   },
@@ -1663,8 +1615,7 @@
         "variantId": "pealed-mekashar-harankash-plate",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1681,8 +1632,7 @@
         "variantId": "bar7i-bala7",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1701,8 +1651,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1721,8 +1670,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "مستورد",
-        "attributesEn": "Imported",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Imported"
       }
     ]
   },
@@ -1739,8 +1687,7 @@
         "variantId": "sugary-apples",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1755,8 +1702,7 @@
         "variantId": "youssafy-local",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1773,8 +1719,7 @@
         "variantId": "sugary-watermelon-per-kg",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1791,8 +1736,7 @@
         "variantId": "red-stripped-watermelon-per-kg",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1809,8 +1753,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "فاخر",
-        "attributesEn": "Premium",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Premium"
       }
     ]
   },
@@ -1829,8 +1772,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "سوبر",
-        "attributesEn": "Super",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Super"
       }
     ]
   },
@@ -1849,8 +1791,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "إكسترا",
-        "attributesEn": "Extra",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Extra"
       }
     ]
   },
@@ -1869,8 +1810,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "فاخر",
-        "attributesEn": "Premium",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Premium"
       }
     ]
   },
@@ -1887,8 +1827,7 @@
         "variantId": "syrian-sugary-Plum-barqoq-wafra-32501",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1905,8 +1844,7 @@
         "unit": "كيلو",
         "unitEn": "Kg",
         "attributesAr": "فاخر",
-        "attributesEn": "Premium",
-        "categoryId": "cat_freshfruits"
+        "attributesEn": "Premium"
       }
     ]
   },
@@ -1923,8 +1861,7 @@
         "variantId": "sugary-oranges",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshfruits"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -1942,8 +1879,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "قطع لحم بقري بلدي",
-        "attributesEn": "Balady Beef Cubes",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Cubes"
       }
     ]
   },
@@ -1960,8 +1896,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "لحم بقري مفروم بلدي",
-        "attributesEn": "Balady Minced Beef",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Minced Beef"
       }
     ]
   },
@@ -1978,8 +1913,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "مكعبات لحم بقري بلدي قليل الدسم",
-        "attributesEn": "Balady Low Fat Beef Cubes",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Low Fat Beef Cubes"
       }
     ]
   },
@@ -1996,8 +1930,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "سجق بقري",
-        "attributesEn": "Beef Sausage",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Beef Sausage"
       }
     ]
   },
@@ -2014,8 +1947,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "اسكالوب بقري بلدي",
-        "attributesEn": "Balady Beef Escalope",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Escalope"
       }
     ]
   },
@@ -2032,8 +1964,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "انتركوت بقري بلدي",
-        "attributesEn": "Balady Beef Entercote",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Entercote"
       }
     ]
   },
@@ -2050,8 +1981,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "ستيك ريب اي بلدي",
-        "attributesEn": "Balady Beef Rib-Eye",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Rib-Eye"
       }
     ]
   },
@@ -2068,8 +1998,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "برجر لحم بقري",
-        "attributesEn": "Beef Burger",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Beef Burger"
       }
     ]
   },
@@ -2086,8 +2015,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "موزة بقري بلدي",
-        "attributesEn": "Balady Beef Shank",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Shank"
       }
     ]
   },
@@ -2104,8 +2032,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "كفته بقري",
-        "attributesEn": "Beef Kofta",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Beef Kofta"
       }
     ]
   },
@@ -2122,8 +2049,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "دوش بقري",
-        "attributesEn": "Beef Brisket",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Beef Brisket"
       }
     ]
   },
@@ -2140,8 +2066,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "ستروجانوف باللحم بلدي",
-        "attributesEn": "Balady Beef Stroganoff",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Stroganoff"
       }
     ]
   },
@@ -2158,8 +2083,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "رامب بقري بلدي",
-        "attributesEn": "Balady Beef Rump",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Rump"
       }
     ]
   },
@@ -2176,8 +2100,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "سمانة بقري بلدي",
-        "attributesEn": "Balady Beef Knuckle",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Knuckle"
       }
     ]
   },
@@ -2195,8 +2118,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "كبدة بقري",
-        "attributesEn": "Beef Liver",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Beef Liver"
       }
     ]
   },
@@ -2213,8 +2135,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "عرق فلتو بلدي",
-        "attributesEn": "Balady Beef Fillet",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Fillet"
       }
     ]
   },
@@ -2231,8 +2152,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "ظهر فخدة بلدي بقري",
-        "attributesEn": "Balady Beef Silverside",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Silverside"
       }
     ]
   },
@@ -2249,8 +2169,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "عرق فلتو بلدي كامل",
-        "attributesEn": "Balady Roast Beef whole",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Roast Beef whole"
       }
     ]
   },
@@ -2267,8 +2186,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "ممبار",
-        "attributesEn": "Mombar",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Mombar"
       }
     ]
   },
@@ -2285,8 +2203,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "كبده اسكندراني",
-        "attributesEn": "Alexandrian Liver",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Alexandrian Liver"
       }
     ]
   },
@@ -2303,8 +2220,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "ستيك بلدي مخلي",
-        "attributesEn": "Balady Beef Bavette",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Beef Bavette"
       }
     ]
   },
@@ -2321,8 +2237,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "رقبة ضاني بلدي",
-        "attributesEn": "Balady Lamb Neck",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Lamb Neck"
       }
     ]
   },
@@ -2339,8 +2254,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "كتف ضاني بلدى",
-        "attributesEn": "Balady Lamb Shoulder",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Lamb Shoulder"
       }
     ]
   },
@@ -2357,8 +2271,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "مكعبات لحم ضاني بالعظم بلدي",
-        "attributesEn": "Balady Lamb Stew Cubes with Bones",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Lamb Stew Cubes with Bones"
       }
     ]
   },
@@ -2375,8 +2288,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "موزة ضاني بلدي",
-        "attributesEn": "Balady Lamb Shank",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Lamb Shank"
       }
     ]
   },
@@ -2393,8 +2305,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "ريش ضاني بلدي",
-        "attributesEn": "Balady Lamb Ribs",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Lamb Ribs"
       }
     ]
   },
@@ -2411,8 +2322,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "فخدة ضاني بلدي",
-        "attributesEn": "Balady Lamb Leg",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Lamb Leg"
       }
     ]
   },
@@ -2429,8 +2339,7 @@
         "unit": "كجم",
         "unitEn": "Kg",
         "attributesAr": "بيت كلاوي ضاني",
-        "attributesEn": "Balady Lamb Tenderloin",
-        "categoryId": "cat_freshmeat"
+        "attributesEn": "Balady Lamb Tenderloin"
       }
     ]
   },
@@ -2448,8 +2357,7 @@
         "variantId": "white-fresh-chicken",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2467,8 +2375,7 @@
         "variantId": "red-fresh-chicken",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2484,8 +2391,7 @@
         "variantId": "Chicken Breast Fillet",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2501,8 +2407,7 @@
         "variantId": "Chicken Legs",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2518,8 +2423,7 @@
         "variantId": "Chicken Breast Bone In",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2535,8 +2439,7 @@
         "variantId": "Chicken Drumstick",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2552,8 +2455,7 @@
         "variantId": "Chicken Liver",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2569,8 +2471,7 @@
         "variantId": "Boneless Chicken Legs",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2586,8 +2487,7 @@
         "variantId": "Chicken Wings",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2603,8 +2503,7 @@
         "variantId": "Grined Boneless Chicken Legs",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2620,8 +2519,7 @@
         "variantId": "Grined Boneless Chicken Breast",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2639,8 +2537,7 @@
         "variantId": "home-raised chicken",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2658,8 +2555,7 @@
         "variantId": "faiuomy chicken",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2677,8 +2573,7 @@
         "variantId": "dokki chicken",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2696,8 +2591,7 @@
         "variantId": "large rozzy chicken",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2715,8 +2609,7 @@
         "variantId": "balady white duck",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2734,8 +2627,7 @@
         "variantId": "jumbo semman",
         "packageSize": 1,
         "unit": "الواحدة",
-        "unitEn": "Piece",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Piece"
       }
     ]
   },
@@ -2753,8 +2645,7 @@
         "variantId": "semman omahat mothers couple",
         "packageSize": 1,
         "unit": "الجوز",
-        "unitEn": "Couple",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Couple"
       }
     ]
   },
@@ -2770,8 +2661,7 @@
         "variantId": "Chicken Kidnies",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2789,8 +2679,7 @@
         "variantId": "balady shamourt rabbits",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2808,8 +2697,7 @@
         "variantId": "morgan ducks",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2827,8 +2715,7 @@
         "variantId": "balady roumy roaster",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2846,8 +2733,7 @@
         "variantId": "bashayer semman",
         "packageSize": 4,
         "unit": "حبات",
-        "unitEn": "Pcs",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Pcs"
       }
     ]
   },
@@ -2865,8 +2751,7 @@
         "variantId": "zaghalel pigeon",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2884,8 +2769,7 @@
         "variantId": "moled duck",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshpoultary"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2902,8 +2786,7 @@
         "variantId": "Olivetta-Lemon-Safflower-wafra-376758",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2920,8 +2803,7 @@
         "variantId": "White-Eggplants-wafra-32607",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2938,8 +2820,7 @@
         "variantId": "Black-Eggplants-wafra-32608",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2956,8 +2837,7 @@
         "variantId": "Belco-Black-Eggplant-wafra-641464",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2974,8 +2854,7 @@
         "variantId": "Eggplant-wafra-33091",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -2992,8 +2871,7 @@
         "variantId": "Big-Eggplants-wafra-32606",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3008,8 +2886,7 @@
         "variantId": "Brocolli-wafra-32820",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3026,8 +2903,7 @@
         "variantId": "Spring-Onion---Jumbo-wafra-500831",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3044,8 +2920,7 @@
         "variantId": "White-Onion-wafra-32763",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3063,8 +2938,7 @@
         "variantId": "Red-Onions-wafra-32762",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3079,8 +2953,7 @@
         "variantId": "Sweet-Potatoes-wafra-32882",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3097,8 +2970,7 @@
         "variantId": "Baby-Potato-wafra-662685",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3116,8 +2988,7 @@
         "variantId": "Potato-for-Cooking-wafra-32750",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3134,8 +3005,7 @@
         "variantId": "Potato-for-Frying-wafra-157967",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3150,8 +3020,7 @@
         "variantId": "Beet-wafra-377134",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3168,8 +3037,7 @@
         "variantId": "Red-Beets-wafra-32591",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3186,8 +3054,7 @@
         "variantId": "local-Garlic-wafra-32760",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3204,8 +3071,7 @@
         "variantId": "Chinese-Garlic-wafra-32760",
         "packageSize": 1,
         "unit": "ربطة",
-        "unitEn": "pack",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "pack"
       }
     ]
   },
@@ -3220,8 +3086,7 @@
         "variantId": "Carrot-wafra-32634",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3236,8 +3101,7 @@
         "variantId": "Lettuce-wafra-32576",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3254,8 +3118,7 @@
         "variantId": "Top-Crops-Red-Leaf-Lettuce-wafra-655185---200-gm",
         "packageSize": 200,
         "unit": "جم",
-        "unitEn": "Gm",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Gm"
       }
     ]
   },
@@ -3272,8 +3135,7 @@
         "variantId": "Top-Crops-Red-Oakleaf-Lettuce-wafra-655188",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3290,8 +3152,7 @@
         "variantId": "Top-Crops-Batavia-Lettuce-wafra-655182",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3308,8 +3169,7 @@
         "variantId": "Green-Latoga-wafra-443767",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3326,8 +3186,7 @@
         "variantId": "Lollo-Rosso-Green-Lettuce-wafra-289478",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3344,8 +3203,7 @@
         "variantId": "Top-Crops-Mixed-Lettuce-wafra-655183---200-gm",
         "packageSize": 200,
         "unit": "جم",
-        "unitEn": "Gm",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Gm"
       }
     ]
   },
@@ -3362,8 +3220,7 @@
         "variantId": "Cucumber-wafra-32594",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3380,8 +3237,7 @@
         "variantId": "English-Cucumber-wafra-447582",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3396,8 +3252,7 @@
         "variantId": "Sweet-Corn-wafra-574119",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3414,8 +3269,7 @@
         "variantId": "Rosemary-Balady-wafra-365349---100-g",
         "packageSize": 100,
         "unit": "جم",
-        "unitEn": "Gm",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Gm"
       }
     ]
   },
@@ -3432,8 +3286,7 @@
         "variantId": "Italian-Basil-wafra-272347---100gm",
         "packageSize": 100,
         "unit": "جم",
-        "unitEn": "Gm",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Gm"
       }
     ]
   },
@@ -3448,8 +3301,7 @@
         "variantId": "Ginger-wafra-32761",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3466,8 +3318,7 @@
         "variantId": "Baby-Spinach-wafra-33201---100-gram",
         "packageSize": 100,
         "unit": "جم",
-        "unitEn": "Gm",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Gm"
       }
     ]
   },
@@ -3484,8 +3335,7 @@
         "variantId": "Premium-Spinach-wafra-287354---500-gram",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3502,8 +3352,7 @@
         "variantId": "Shamya-Egyptian-Grape-Leaf-wafra-590278---900gm",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3520,8 +3369,7 @@
         "variantId": "Balady-Tomatoes-wafra-32631",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3538,8 +3386,7 @@
         "variantId": "Grade-A-Tomato-wafra-479987",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3556,8 +3403,7 @@
         "variantId": "Cherry-Tomatoes-wafra-287361---250-gram",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3572,8 +3418,7 @@
         "variantId": "Lemon-Grass-wafra-401239---100-gram",
         "packageSize": 100,
         "unit": "جم",
-        "unitEn": "Gm",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Gm"
       }
     ]
   },
@@ -3590,8 +3435,7 @@
         "variantId": "White-Radish-wafra-32597",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3608,8 +3452,7 @@
         "variantId": "Red-Radish-wafra-32598",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3627,8 +3470,7 @@
         "variantId": "Grade-A-Mixed-Capsicum-wafra-287358",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3645,8 +3487,7 @@
         "variantId": "Red-Capsicum-wafra-109429",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3663,8 +3504,7 @@
         "variantId": "Hungarian-Red-Sweet-Capsicum-wafra-609479",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3681,8 +3521,7 @@
         "variantId": "Green-Capsicum-wafra-444979",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3699,8 +3538,7 @@
         "variantId": "Chili-Green-Tall-wafra-396924",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3717,8 +3555,7 @@
         "variantId": "Yellow-Capsicum-wafra-109427",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3735,8 +3572,7 @@
         "variantId": "Balady-Bell-Peppers-wafra-32652",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3751,8 +3587,7 @@
         "variantId": "Cucumis-wafra-32646",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3767,8 +3602,7 @@
         "variantId": "Cauliflower-wafra-32604",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3783,8 +3617,7 @@
         "variantId": "Taro-wafra-32640",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3799,8 +3632,7 @@
         "variantId": "Iceberg-wafra-218900",
         "packageSize": 1,
         "unit": "قطعة",
-        "unitEn": "Piece",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Piece"
       }
     ]
   },
@@ -3815,8 +3647,7 @@
         "variantId": "Cabbage-wafra-32603",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3833,8 +3664,7 @@
         "variantId": "White-Cabbage-wafra-32601",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3851,8 +3681,7 @@
         "variantId": "Red-Cabbage-wafra-32602",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3867,8 +3696,7 @@
         "variantId": "Zucchini-wafra-32609",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3885,8 +3713,7 @@
         "variantId": "Adalia-Lemon-wafra-32485",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3903,8 +3730,7 @@
         "variantId": "Balady-Lemon-wafra-32483",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3921,8 +3747,7 @@
         "variantId": "Olivetta-Lemon-Mix-wafra-376757",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -3937,8 +3762,7 @@
         "variantId": "Mushroom-wafra-447669---200-gm",
         "packageSize": 1,
         "unit": "طبق",
-        "unitEn": "Plate",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Plate"
       }
     ]
   },
@@ -3955,8 +3779,7 @@
         "variantId": "Brown-Mushroom-wafra-289419----250-gm",
         "packageSize": 1,
         "unit": "طبق",
-        "unitEn": "Plate",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Plate"
       }
     ]
   },
@@ -3973,8 +3796,7 @@
         "variantId": "Red-Oak-Leaf-wafra-324019",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -4060,8 +3882,7 @@
         "variantId": "fasoolia-green",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -4076,8 +3897,7 @@
         "variantId": "fresh-peans-basla",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -4094,8 +3914,7 @@
         "variantId": "fool-greeen",
         "packageSize": 1,
         "unit": "كيلو",
-        "unitEn": "Kg",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Kg"
       }
     ]
   },
@@ -4112,8 +3931,7 @@
         "variantId": "small-mahshi-Cabbage-wafra-32603-per piece",
         "packageSize": 1,
         "unit": "قطعة",
-        "unitEn": "Piece",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Piece"
       }
     ]
   },
@@ -4130,8 +3948,7 @@
         "variantId": "medium-mahshi-Cabbage-wafra-32603-per piece",
         "packageSize": 1,
         "unit": "قطعة",
-        "unitEn": "Piece",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Piece"
       }
     ]
   },
@@ -4148,8 +3965,7 @@
         "variantId": "large-mahshi-Cabbage-wafra-32603-per piece",
         "packageSize": 1,
         "unit": "قطعة",
-        "unitEn": "Piece",
-        "categoryId": "cat_freshvegetables"
+        "unitEn": "Piece"
       }
     ]
   },
@@ -4802,6 +4618,8 @@
   {
     "productId": "Shawerma Sandwich Medium-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shawerma Sandwich Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4816,6 +4634,8 @@
   {
     "productId": "Shawerma Sandwich Large-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Sandwich Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4830,6 +4650,8 @@
   {
     "productId": "Shawerma Sandwich Double Large-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما كبير دبل",
+    "optionAr": "كبير دبل",
+    "optionOrder": 4,
     "productNameEn": "Shawerma Sandwich Double Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4844,6 +4666,8 @@
   {
     "productId": "Shawerma Mozzarilla Sandwich Medium-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما موزاريلا وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shawerma Mozzarilla Sandwich Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4858,6 +4682,8 @@
   {
     "productId": "Shawerma Mozzarilla Sandwich Large-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما موزاريلا كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Mozzarilla Sandwich Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4872,6 +4698,8 @@
   {
     "productId": "Shawerma Fries Sandwich Medium-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما بطاطس وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shawerma Fries Sandwich Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4886,6 +4714,8 @@
   {
     "productId": "Shawerma Fries Sandwich Large-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما بطاطس كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Fries Sandwich Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4900,6 +4730,8 @@
   {
     "productId": "Shawerma Fries Mozzarilla Sandwich Large-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما بطاطس موزاريلا كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Fries Mozzarilla Sandwich Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4914,6 +4746,8 @@
   {
     "productId": "Fries Sandwich Chammi-Set Al Sham-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس سادة شامي",
+    "optionAr": "شامي",
+    "optionOrder": 1,
     "productNameEn": "Fries Sandwich Chammi",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4928,6 +4762,8 @@
   {
     "productId": "Fries Sandwich French-Set Al Sham-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس سادة فرنساوي",
+    "optionAr": "فرنساوي",
+    "optionOrder": 2,
     "productNameEn": "Fries Sandwich French",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4942,6 +4778,8 @@
   {
     "productId": "Fries Mozzarilla Sandwich Chammi-Set Al Sham-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس موزاريلا شامي",
+    "optionAr": "شامي",
+    "optionOrder": 1,
     "productNameEn": "Fries Mozzarilla Sandwich Chammi",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4956,6 +4794,8 @@
   {
     "productId": "Fries Mozzarilla Sandwich French-Set Al Sham-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس موزاريلا فرنساوي",
+    "optionAr": "فرنساوي",
+    "optionOrder": 2,
     "productNameEn": "Fries Mozzarilla Sandwich French",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4970,6 +4810,8 @@
   {
     "productId": "Fries Cheddar Sandwich Chammi-Set Al Sham-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس شيدر شامي",
+    "optionAr": "شامي",
+    "optionOrder": 1,
     "productNameEn": "Fries Cheddar Sandwich Chammi",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4984,6 +4826,8 @@
   {
     "productId": "Fries Cheddar Sandwich French-Set Al Sham-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس شيدر فرنساوي",
+    "optionAr": "فرنساوي",
+    "optionOrder": 2,
     "productNameEn": "Fries Cheddar Sandwich French",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -4998,6 +4842,8 @@
   {
     "productId": "Fries Mix-Cheese Sandwich Chammi-Set Al Sham-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس ميكس تشيز شامي",
+    "optionAr": "شامي",
+    "optionOrder": 1,
     "productNameEn": "Fries Mix-Cheese Sandwich Chammi",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5012,6 +4858,8 @@
   {
     "productId": "Fries Mix-Cheese Sandwich French-Set Al Sham-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس ميكس تشيز فرنساوي",
+    "optionAr": "فرنساوي",
+    "optionOrder": 2,
     "productNameEn": "Fries Mix-Cheese Sandwich French",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5082,6 +4930,8 @@
   {
     "productId": "Shawerma Fatta Large-Set Al Sham-cat_shawerma",
     "productNameAr": "فتة شاورما كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Fatta Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5096,6 +4946,8 @@
   {
     "productId": "Shawerma Fatta Small-Set Al Sham-cat_shawerma",
     "productNameAr": "فتة شاورما صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Shawerma Fatta Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5138,6 +4990,8 @@
   {
     "productId": "Arabi Meal-Set Al Sham-cat_shawerma",
     "productNameAr": "وجبة عربي",
+    "optionAr": "عادية",
+    "optionOrder": 1,
     "productNameEn": "Arabi Meal",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5153,6 +5007,8 @@
   {
     "productId": "Double Arabi Meal-Set Al Sham-cat_shawerma",
     "productNameAr": "وجبة عربي دبل",
+    "optionAr": "دبل",
+    "optionOrder": 2,
     "productNameEn": "Double Arabi Meal",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5168,6 +5024,8 @@
   {
     "productId": "Extra Arabi Meal-Set Al Sham-cat_shawerma",
     "productNameAr": "وجبة عربي اكسترا",
+    "optionAr": "اكسترا",
+    "optionOrder": 3,
     "productNameEn": "Extra Arabi Meal",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5183,6 +5041,8 @@
   {
     "productId": "Arabi Mozzarilla Meal-Set Al Sham-cat_shawerma",
     "productNameAr": "وجبة عربي موزاريلا",
+    "optionAr": "عادية",
+    "optionOrder": 1,
     "productNameEn": "Arabi Mozzarilla Meal",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5198,6 +5058,8 @@
   {
     "productId": "Double Arabi Mozzarilla Meal-Set Al Sham-cat_shawerma",
     "productNameAr": "وجبة عربي دبل موزاريلا",
+    "optionAr": "دبل",
+    "optionOrder": 2,
     "productNameEn": "Double Arabi Mozzarilla Meal",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5213,6 +5075,8 @@
   {
     "productId": "Extra Arabi Mozzarilla Meal-Set Al Sham-cat_shawerma",
     "productNameAr": "وجبة عربي اكسترا موزاريلا",
+    "optionAr": "اكسترا",
+    "optionOrder": 3,
     "productNameEn": "Extra Arabi Mozzarilla Meal",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5684,6 +5548,8 @@
   {
     "productId": "Whole Chicken Grilled-Set Al Sham-cat_grills",
     "productNameAr": "فرخة كاملة شواية",
+    "optionAr": "كاملة",
+    "optionOrder": 2,
     "productNameEn": "Whole Chicken Grilled",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5699,6 +5565,8 @@
   {
     "productId": "Half Chicken Grilled-Set Al Sham-cat_grills",
     "productNameAr": "نص فرخة شواية",
+    "optionAr": "نص",
+    "optionOrder": 1,
     "productNameEn": "Half Chicken Grilled",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5714,6 +5582,8 @@
   {
     "productId": "1/4 Chicken Grilled - Breast-Set Al Sham-cat_grills",
     "productNameAr": "ربع فرخة شواية - صدر",
+    "optionAr": "صدر",
+    "optionOrder": 1,
     "productNameEn": "1/4 Chicken Grilled - Breast",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5729,6 +5599,8 @@
   {
     "productId": "1/4 Chicken Grilled - Leg-Set Al Sham-cat_grills",
     "productNameAr": "ربع فرخة شواية - ورك",
+    "optionAr": "ورك",
+    "optionOrder": 2,
     "productNameEn": "1/4 Chicken Grilled - Leg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5759,6 +5631,8 @@
   {
     "productId": "Whole Chicken Broasted-Set Al Sham-cat_broasted",
     "productNameAr": "فرخة كاملة بروست",
+    "optionAr": "كاملة",
+    "optionOrder": 2,
     "productNameEn": "Whole Chicken Broasted",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5774,6 +5648,8 @@
   {
     "productId": "Half Chicken Broasted-Set Al Sham-cat_broasted",
     "productNameAr": "نص فرخة بروست",
+    "optionAr": "نص",
+    "optionOrder": 1,
     "productNameEn": "Half Chicken Broasted",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5789,6 +5665,8 @@
   {
     "productId": "1/4 Chicken Broasted - Breast-Set Al Sham-cat_broasted",
     "productNameAr": "ربع فرخة بروست - صدر",
+    "optionAr": "صدر",
+    "optionOrder": 1,
     "productNameEn": "1/4 Chicken Broasted - Breast",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5804,6 +5682,8 @@
   {
     "productId": "1/4 Chicken Broasted - Leg-Set Al Sham-cat_broasted",
     "productNameAr": "ربع فرخة بروست - ورك",
+    "optionAr": "ورك",
+    "optionOrder": 2,
     "productNameEn": "1/4 Chicken Broasted - Leg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5819,6 +5699,8 @@
   {
     "productId": "Drumsticks 2 Pcs-Set Al Sham-cat_broasted",
     "productNameAr": "دبوس 2 قطعة",
+    "optionAr": "2 قطعة",
+    "optionOrder": 1,
     "productNameEn": "Drumsticks 2 Pcs",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5834,6 +5716,8 @@
   {
     "productId": "Drumsticks 4 Pcs-Set Al Sham-cat_broasted",
     "productNameAr": "دبوس 4 قطع",
+    "optionAr": "4 قطع",
+    "optionOrder": 2,
     "productNameEn": "Drumsticks 4 Pcs",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5849,6 +5733,8 @@
   {
     "productId": "Drumsticks 6 Pcs-Set Al Sham-cat_broasted",
     "productNameAr": "دبوس 6 قطع",
+    "optionAr": "6 قطع",
+    "optionOrder": 3,
     "productNameEn": "Drumsticks 6 Pcs",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5864,6 +5750,8 @@
   {
     "productId": "Drumsticks 8 Pcs-Set Al Sham-cat_broasted",
     "productNameAr": "دبوس 8 قطع",
+    "optionAr": "8 قطع",
+    "optionOrder": 4,
     "productNameEn": "Drumsticks 8 Pcs",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5894,6 +5782,8 @@
   {
     "productId": "Shawerma 1/3 kg-Set Al Sham-cat_grills",
     "productNameAr": "شاورما فراخ - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Shawerma 1/3 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5909,6 +5799,8 @@
   {
     "productId": "Shawerma 1/2 kg-Set Al Sham-cat_grills",
     "productNameAr": "شاورما فراخ - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Shawerma 1/2 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5924,6 +5816,8 @@
   {
     "productId": "Shawerma 1 kg-Set Al Sham-cat_grills",
     "productNameAr": "شاورما فراخ - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Shawerma 1 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5939,6 +5833,8 @@
   {
     "productId": "Shish Tawook 1/3 kg-Set Al Sham-cat_grills",
     "productNameAr": "شيش طاووق - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Shish Tawook 1/3 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5954,6 +5850,8 @@
   {
     "productId": "Shish Tawook 1/2 kg-Set Al Sham-cat_grills",
     "productNameAr": "شيش طاووق - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Shish Tawook 1/2 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5969,6 +5867,8 @@
   {
     "productId": "Shish Tawook 1 kg-Set Al Sham-cat_grills",
     "productNameAr": "شيش طاووق - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Shish Tawook 1 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5984,6 +5884,8 @@
   {
     "productId": "Kofta 1/3 kg-Set Al Sham-cat_grills",
     "productNameAr": "كفتة - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Kofta 1/3 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -5999,6 +5901,8 @@
   {
     "productId": "Kofta 1/2 kg-Set Al Sham-cat_grills",
     "productNameAr": "كفتة - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Kofta 1/2 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6014,6 +5918,8 @@
   {
     "productId": "Kofta 1 kg-Set Al Sham-cat_grills",
     "productNameAr": "كفتة - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Kofta 1 kg",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6029,6 +5935,8 @@
   {
     "productId": "Family Mix Tray-Set Al Sham-cat_boxesandtrays",
     "productNameAr": "صينية ميكس عائلي",
+    "optionAr": "عائلي",
+    "optionOrder": 4,
     "productNameEn": "Family Mix Tray",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6269,6 +6177,8 @@
   {
     "productId": "Pastrami Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بسطرمة صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Pastrami Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6283,6 +6193,8 @@
   {
     "productId": "Pastrami Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بسطرمة كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Pastrami Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6297,6 +6209,8 @@
   {
     "productId": "Pastrami Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بسطرمة وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Pastrami Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6311,6 +6225,8 @@
   {
     "productId": "Pepperoni Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بيبروني صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Pepperoni Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6325,6 +6241,8 @@
   {
     "productId": "Pepperoni Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بيبروني كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Pepperoni Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6339,6 +6257,8 @@
   {
     "productId": "Pepperoni Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بيبروني وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Pepperoni Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6353,6 +6273,8 @@
   {
     "productId": "Big Taste Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بيج تيست صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Big Taste Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6367,6 +6289,8 @@
   {
     "productId": "Big Taste Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بيج تيست كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Big Taste Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6381,6 +6305,8 @@
   {
     "productId": "Big Taste Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا بيج تيست وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Big Taste Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6395,6 +6321,8 @@
   {
     "productId": "Chicken Ranch Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا تشكن رانش صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Chicken Ranch Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6409,6 +6337,8 @@
   {
     "productId": "Chicken Ranch Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا تشكن رانش كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Chicken Ranch Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6423,6 +6353,8 @@
   {
     "productId": "Chicken Ranch Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا تشكن رانش وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Chicken Ranch Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6437,6 +6369,8 @@
   {
     "productId": "Chicken Halippino Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا تشكن هاليبينو صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Chicken Halippino Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6451,6 +6385,8 @@
   {
     "productId": "Chicken Halippino Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا تشكن هاليبينو كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Chicken Halippino Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6465,6 +6401,8 @@
   {
     "productId": "Chicken Halippino  Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا تشكن هاليبينو وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Chicken Halippino  Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6479,6 +6417,8 @@
   {
     "productId": "Vegetables Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا خضروات صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Vegetables Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6493,6 +6433,8 @@
   {
     "productId": "Vegetables Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا خضروات كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Vegetables Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6507,6 +6449,8 @@
   {
     "productId": "Vegetables Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا خضروات وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Vegetables Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6521,6 +6465,8 @@
   {
     "productId": "Set Al Sham Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ست الشام صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Set Al Sham Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6535,6 +6481,8 @@
   {
     "productId": "Set Al Sham Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ست الشام كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Set Al Sham Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6549,6 +6497,8 @@
   {
     "productId": "Set Al Sham Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ست الشام وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Set Al Sham Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6563,6 +6513,8 @@
   {
     "productId": "sussage Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا سجق صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "sussage Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6577,6 +6529,8 @@
   {
     "productId": "sussage Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا سجق كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "sussage Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6591,6 +6545,8 @@
   {
     "productId": "sussage Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا سجق وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "sussage Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6605,6 +6561,8 @@
   {
     "productId": "meat supreme Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا سوبريم لحوم صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "meat supreme Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6619,6 +6577,8 @@
   {
     "productId": "meat supreme Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا سوبريم لحوم كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "meat supreme Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6633,6 +6593,8 @@
   {
     "productId": "meat supreme Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا سوبريم لحوم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "meat supreme Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6647,6 +6609,8 @@
   {
     "productId": "Shawerma Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شاورما صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Shawerma Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6661,6 +6625,8 @@
   {
     "productId": "Shawerma Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شاورما كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6675,6 +6641,8 @@
   {
     "productId": "Shawerma Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شاورما وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shawerma Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6689,6 +6657,8 @@
   {
     "productId": "Shish BBQ Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شيش باربيكيو صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Shish BBQ Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6703,6 +6673,8 @@
   {
     "productId": "Shish BBQ Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شيش باربيكيو كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shish BBQ Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6717,6 +6689,8 @@
   {
     "productId": "Shish BBQ Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شيش باربيكيو وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shish BBQ Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6731,6 +6705,8 @@
   {
     "productId": "Shish Tawook Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شيش طاووق صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Shish Tawook Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6745,6 +6721,8 @@
   {
     "productId": "Shish Tawook Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شيش طاووق كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shish Tawook Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6759,6 +6737,8 @@
   {
     "productId": "Shish Tawook Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا شيش طاووق وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shish Tawook Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6773,6 +6753,8 @@
   {
     "productId": "Crunch Brunch Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانش برانش صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Crunch Brunch Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6787,6 +6769,8 @@
   {
     "productId": "Crunch Brunch Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانش برانش كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Crunch Brunch Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6801,6 +6785,8 @@
   {
     "productId": "Crunch Brunch Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانش برانش وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Crunch Brunch Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6815,6 +6801,8 @@
   {
     "productId": "Crunch Supreme Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانش سوبريم صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Crunch Supreme Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6829,6 +6817,8 @@
   {
     "productId": "Crunch Supreme Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانش سوبريم كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Crunch Supreme Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6843,6 +6833,8 @@
   {
     "productId": "Crunch Supreme Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانش سوبريم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Crunch Supreme Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6857,6 +6849,8 @@
   {
     "productId": "Crunchy Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانشي صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Crunchy Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6871,6 +6865,8 @@
   {
     "productId": "Crunchy Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانشي كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Crunchy Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6885,6 +6881,8 @@
   {
     "productId": "Crunchy Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا كرانشي وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Crunchy Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6899,6 +6897,8 @@
   {
     "productId": "MArgrita Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا مارجريتا صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "MArgrita Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6913,6 +6913,8 @@
   {
     "productId": "MArgrita Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا مارجريتا كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "MArgrita Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6927,6 +6929,8 @@
   {
     "productId": "MArgrita Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا مارجريتا وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "MArgrita Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6941,6 +6945,8 @@
   {
     "productId": "grind meat Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا لحم مفروم صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "grind meat Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6955,6 +6961,8 @@
   {
     "productId": "grind meat Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا لحم مفروم كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "grind meat Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6969,6 +6977,8 @@
   {
     "productId": "grind meat Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا لحم مفروم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "grind meat Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6983,6 +6993,8 @@
   {
     "productId": "malaki gobn Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي جبن صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "malaki gobn Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -6997,6 +7009,8 @@
   {
     "productId": "malaki gobn Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي جبن كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "malaki gobn Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7011,6 +7025,8 @@
   {
     "productId": "malaki gobn Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي جبن وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "malaki gobn Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7025,6 +7041,8 @@
   {
     "productId": "malaki frakh Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي فراخ صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "malaki frakh Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7039,6 +7057,8 @@
   {
     "productId": "malaki frakh Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي فراخ كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "malaki frakh Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7053,6 +7073,8 @@
   {
     "productId": "malaki frakh Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي فراخ وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "malaki frakh Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7067,6 +7089,8 @@
   {
     "productId": "malaki lohoom Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي لحوم صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "malaki lohoom Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7081,6 +7105,8 @@
   {
     "productId": "malaki lohoom Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي لحوم كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "malaki lohoom Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7095,6 +7121,8 @@
   {
     "productId": "malaki lohoom Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ملكي لحوم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "malaki lohoom Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7109,6 +7137,8 @@
   {
     "productId": "Mix cheese Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ميكس جبن صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Mix cheese Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7123,6 +7153,8 @@
   {
     "productId": "Mix cheese Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ميكس جبن كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Mix cheese Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7137,6 +7169,8 @@
   {
     "productId": "Mix cheese Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا ميكس جبن وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Mix cheese Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7151,6 +7185,8 @@
   {
     "productId": "hot dog Pizza Small-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا هوت دوج صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "hot dog Pizza Small",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7165,6 +7201,8 @@
   {
     "productId": "hot dog Pizza Large-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا هوت دوج كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "hot dog Pizza Large",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7179,6 +7217,8 @@
   {
     "productId": "hot dog Pizza Medium-Set Al Sham-cat_pizza",
     "productNameAr": "بيتزا هوت دوج وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "hot dog Pizza Medium",
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
@@ -7193,6 +7233,8 @@
   {
     "productId": "Kofta 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "كفتة - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Kofta 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7208,6 +7250,8 @@
   {
     "productId": "Kofta 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "كفتة - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Kofta 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7223,6 +7267,8 @@
   {
     "productId": "Kofta 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "كفتة - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Kofta 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7238,6 +7284,8 @@
   {
     "productId": "Shish Tawook 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "شيش طاووق - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Shish Tawook 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7253,6 +7301,8 @@
   {
     "productId": "Shish Tawook 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "شيش طاووق - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Shish Tawook 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7268,6 +7318,8 @@
   {
     "productId": "Shish Tawook 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "شيش طاووق - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Shish Tawook 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7283,6 +7335,8 @@
   {
     "productId": "Tarb 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "طرب - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Tarb 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7298,6 +7352,8 @@
   {
     "productId": "Tarb 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "طرب - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Tarb 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7313,6 +7369,8 @@
   {
     "productId": "Tarb 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "طرب - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Tarb 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7328,6 +7386,8 @@
   {
     "productId": "Mix 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "مشكل - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Mix 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7343,6 +7403,8 @@
   {
     "productId": "Mix 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "مشكل - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Mix 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7358,6 +7420,8 @@
   {
     "productId": "Mix 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "مشكل - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Mix 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7373,6 +7437,8 @@
   {
     "productId": "Kebab 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "كباب - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Kebab 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7388,6 +7454,8 @@
   {
     "productId": "Kebab 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "كباب - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Kebab 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7403,6 +7471,8 @@
   {
     "productId": "Kebab 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "كباب - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Kebab 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7418,6 +7488,8 @@
   {
     "productId": "Kebda 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "كبدة - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Kebda 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7433,6 +7505,8 @@
   {
     "productId": "Kebda 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "كبدة - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Kebda 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7448,6 +7522,8 @@
   {
     "productId": "Kebda 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "كبدة - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Kebda 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7463,6 +7539,8 @@
   {
     "productId": "Sussage 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "سجق - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Sussage 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7478,6 +7556,8 @@
   {
     "productId": "Sussage 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "سجق - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Sussage 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7493,6 +7573,8 @@
   {
     "productId": "Sussage 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "سجق - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Sussage 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7508,6 +7590,8 @@
   {
     "productId": "Rips 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "ريش - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Rips 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7523,6 +7607,8 @@
   {
     "productId": "Rips 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "ريش - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Rips 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7538,6 +7624,8 @@
   {
     "productId": "Rips 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "ريش - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Rips 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7553,6 +7641,8 @@
   {
     "productId": "Mix VIP 1/3 kg-Taj Mahal-cat_grills",
     "productNameAr": "مشكل VIP - وزن تلت كيلو",
+    "optionAr": "تلت كيلو",
+    "optionOrder": 2,
     "productNameEn": "Mix VIP 1/3 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7568,6 +7658,8 @@
   {
     "productId": "Mix VIP 1/2 kg-Taj Mahal-cat_grills",
     "productNameAr": "مشكل VIP - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Mix VIP 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7583,6 +7675,8 @@
   {
     "productId": "Mix VIP 1 kg-Taj Mahal-cat_grills",
     "productNameAr": "مشكل VIP - وزن كيلو",
+    "optionAr": "كيلو",
+    "optionOrder": 4,
     "productNameEn": "Mix VIP 1 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7598,6 +7692,8 @@
   {
     "productId": "Whole Chicken Grilled-Taj Mahal-cat_grills",
     "productNameAr": "فرخة كاملة شواية",
+    "optionAr": "كاملة",
+    "optionOrder": 2,
     "productNameEn": "Whole Chicken Grilled",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7613,6 +7709,8 @@
   {
     "productId": "Half Chicken Grilled-Taj Mahal-cat_grills",
     "productNameAr": "نص فرخة شواية",
+    "optionAr": "نص",
+    "optionOrder": 1,
     "productNameEn": "Half Chicken Grilled",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7628,6 +7726,8 @@
   {
     "productId": "Whole Chicken Grilled Shish-Taj Mahal-cat_grills",
     "productNameAr": "فرخة كاملة شواية شيش",
+    "optionAr": "كاملة",
+    "optionOrder": 2,
     "productNameEn": "Whole Chicken Grilled Shish",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7643,6 +7743,8 @@
   {
     "productId": "Half Chicken Grilled Shish-Taj Mahal-cat_grills",
     "productNameAr": "نص فرخة شواية شيش",
+    "optionAr": "نص",
+    "optionOrder": 1,
     "productNameEn": "Half Chicken Grilled Shish",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7703,6 +7805,8 @@
   {
     "productId": "1/4 Chicken - Breast-Taj Mahal-cat_meals",
     "productNameAr": "ربع فرخة - صدر",
+    "optionAr": "صدر",
+    "optionOrder": 1,
     "productNameEn": "1/4 Chicken - Breast",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7718,6 +7822,8 @@
   {
     "productId": "1/4 Chicken - Leg-Taj Mahal-cat_meals",
     "productNameAr": "ربع فرخة - ورك",
+    "optionAr": "ورك",
+    "optionOrder": 2,
     "productNameEn": "1/4 Chicken - Leg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7838,6 +7944,8 @@
   {
     "productId": "Taj Mahal Breast Meal-Taj Mahal-cat_meals",
     "productNameAr": "وجبة تاج محل صدر",
+    "optionAr": "صدر",
+    "optionOrder": 1,
     "productNameEn": "Taj Mahal Breast Meal",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7853,6 +7961,8 @@
   {
     "productId": "Taj Mahal Leg Meal-Taj Mahal-cat_meals",
     "productNameAr": "وجبة تاج محل ورك",
+    "optionAr": "ورك",
+    "optionOrder": 2,
     "productNameEn": "Taj Mahal Leg Meal",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7868,6 +7978,8 @@
   {
     "productId": "Taj Mahal Tarb Meal-Taj Mahal-cat_meals",
     "productNameAr": "وجبة تاج محل طرب",
+    "optionAr": "طرب",
+    "optionOrder": 3,
     "productNameEn": "Taj Mahal Tarb Meal",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7943,6 +8055,8 @@
   {
     "productId": "Shawerma Sandwich Small-Taj Mahal-cat_shawerma",
     "productNameAr": "ساندويتش شاورما صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Shawerma Sandwich Small",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7957,6 +8071,8 @@
   {
     "productId": "Shawerma Sandwich Large-Taj Mahal-cat_shawerma",
     "productNameAr": "ساندويتش شاورما كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Sandwich Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7971,6 +8087,8 @@
   {
     "productId": "Shawerma Sandwich fino-Taj Mahal-cat_shawerma",
     "productNameAr": "ساندويتش شاورما فينو",
+    "optionAr": "فينو",
+    "optionOrder": 4,
     "productNameEn": "Shawerma Sandwich fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7985,6 +8103,8 @@
   {
     "productId": "Shawerma Mozzarilla Sandwich Small-Taj Mahal-cat_shawerma",
     "productNameAr": "ساندويتش شاورما موزاريلا صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Shawerma Mozzarilla Sandwich Small",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -7999,6 +8119,8 @@
   {
     "productId": "Shawerma Mozzarilla Sandwich Large-Taj Mahal-cat_shawerma",
     "productNameAr": "ساندويتش شاورما موزاريلا كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Mozzarilla Sandwich Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8013,6 +8135,8 @@
   {
     "productId": "Shawerma Mozzarilla Sandwich fino-Taj Mahal-cat_shawerma",
     "productNameAr": "ساندويتش شاورما موزاريلا فينو",
+    "optionAr": "فينو",
+    "optionOrder": 4,
     "productNameEn": "Shawerma Mozzarilla Sandwich fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8027,6 +8151,8 @@
   {
     "productId": "Shawerma Fatta Medium-Taj Mahal-cat_shawerma",
     "productNameAr": "فتة شاورما وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shawerma Fatta Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8041,6 +8167,8 @@
   {
     "productId": "Shawerma Fatta Large-Taj Mahal-cat_shawerma",
     "productNameAr": "فتة شاورما كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Fatta Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8055,6 +8183,8 @@
   {
     "productId": "Shawerma Mozzarilla Fatta Medium-Taj Mahal-cat_shawerma",
     "productNameAr": "فتة شاورما موزاريلا وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shawerma Mozzarilla Fatta Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8069,6 +8199,8 @@
   {
     "productId": "Shawerma Mozzarilla Fatta Large-Taj Mahal-cat_shawerma",
     "productNameAr": "فتة شاورما موزاريلا كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Mozzarilla Fatta Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8083,6 +8215,8 @@
   {
     "productId": "Arabi Meal Medium-Taj Mahal-cat_shawerma",
     "productNameAr": "وجبة عربي",
+    "optionAr": "وسط",
+    "optionOrder": 1,
     "productNameEn": "Arabi Meal Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8097,6 +8231,8 @@
   {
     "productId": "Arabi Meal Large-Taj Mahal-cat_shawerma",
     "productNameAr": "وجبة عربي",
+    "optionAr": "كبير",
+    "optionOrder": 2,
     "productNameEn": "Arabi Meal Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8111,6 +8247,8 @@
   {
     "productId": "Shawerma 1/4 kg-Taj Mahal-cat_shawerma",
     "productNameAr": "شاورما فراخ - وزن ربع كيلو",
+    "optionAr": "ربع كيلو",
+    "optionOrder": 1,
     "productNameEn": "Shawerma 1/4 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8126,6 +8264,8 @@
   {
     "productId": "Shawerma 1/2 kg-Taj Mahal-cat_shawerma",
     "productNameAr": "شاورما فراخ - وزن نصف كيلو",
+    "optionAr": "نصف كيلو",
+    "optionOrder": 3,
     "productNameEn": "Shawerma 1/2 kg",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8141,6 +8281,8 @@
   {
     "productId": "Fries Sandwich Chammi-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس سادة شامي",
+    "optionAr": "شامي",
+    "optionOrder": 1,
     "productNameEn": "Fries Sandwich Chammi",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8155,6 +8297,8 @@
   {
     "productId": "Fries Sandwich French-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس سادة فرنساوي",
+    "optionAr": "فرنساوي",
+    "optionOrder": 2,
     "productNameEn": "Fries Sandwich French",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8169,6 +8313,8 @@
   {
     "productId": "Fries Mozzarilla Sandwich Chammi-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس موزاريلا شامي",
+    "optionAr": "شامي",
+    "optionOrder": 1,
     "productNameEn": "Fries Mozzarilla Sandwich Chammi",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8183,6 +8329,8 @@
   {
     "productId": "Fries Mozzarilla Sandwich French-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش بطاطس موزاريلا فرنساوي",
+    "optionAr": "فرنساوي",
+    "optionOrder": 2,
     "productNameEn": "Fries Mozzarilla Sandwich French",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8197,6 +8345,8 @@
   {
     "productId": "Zinger Sandwich syrian-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش زنجر سوري",
+    "optionAr": "سوري",
+    "optionOrder": 1,
     "productNameEn": "Zinger Sandwich syrian",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8211,6 +8361,8 @@
   {
     "productId": "Zinger Sandwich Fino-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش زنجر فينو",
+    "optionAr": "فينو",
+    "optionOrder": 2,
     "productNameEn": "Zinger Sandwich Fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8225,6 +8377,8 @@
   {
     "productId": "crespy Sandwich syrian-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كرسبي سوري",
+    "optionAr": "سوري",
+    "optionOrder": 1,
     "productNameEn": "crespy Sandwich syrian",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8239,6 +8393,8 @@
   {
     "productId": "crespy Sandwich Fino-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كرسبي فينو",
+    "optionAr": "فينو",
+    "optionOrder": 2,
     "productNameEn": "crespy Sandwich Fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8253,6 +8409,8 @@
   {
     "productId": "crunchy Sandwich syrian-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كرانشي سوري",
+    "optionAr": "سوري",
+    "optionOrder": 1,
     "productNameEn": "crunchy Sandwich syrian",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8267,6 +8425,8 @@
   {
     "productId": "crunchy Sandwich Fino-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كرانشي فينو",
+    "optionAr": "فينو",
+    "optionOrder": 2,
     "productNameEn": "crunchy Sandwich Fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8281,6 +8441,8 @@
   {
     "productId": "shish tawook Sandwich syrian-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش شيش طاووق سوري",
+    "optionAr": "سوري",
+    "optionOrder": 1,
     "productNameEn": "shish tawook Sandwich syrian",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8295,6 +8457,8 @@
   {
     "productId": "shish tawook Sandwich Fino-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش شيش طاووق فينو",
+    "optionAr": "فينو",
+    "optionOrder": 2,
     "productNameEn": "shish tawook Sandwich Fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8309,6 +8473,8 @@
   {
     "productId": "kofta 3alfahm Sandwich syrian-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كفتة ع الفحم سوري",
+    "optionAr": "سوري",
+    "optionOrder": 1,
     "productNameEn": "kofta 3alfahm Sandwich syrian",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8323,6 +8489,8 @@
   {
     "productId": "kofta 3alfahm Sandwich Fino-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كفتة ع الفحم فينو",
+    "optionAr": "فينو",
+    "optionOrder": 2,
     "productNameEn": "kofta 3alfahm Sandwich Fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8337,6 +8505,8 @@
   {
     "productId": "kabab 3alfahm Sandwich syrian-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كباب ع الفحم سوري",
+    "optionAr": "سوري",
+    "optionOrder": 1,
     "productNameEn": "kabab 3alfahm Sandwich syrian",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8351,6 +8521,8 @@
   {
     "productId": "kabab 3alfahm Sandwich Fino-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كباب ع الفحم فينو",
+    "optionAr": "فينو",
+    "optionOrder": 2,
     "productNameEn": "kabab 3alfahm Sandwich Fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8365,6 +8537,8 @@
   {
     "productId": "kebda dani Sandwich syrian-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كبدة ضاني سوري",
+    "optionAr": "سوري",
+    "optionOrder": 1,
     "productNameEn": "kebda dani Sandwich syrian",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8379,6 +8553,8 @@
   {
     "productId": "kebda dani Sandwich Fino-Taj Mahal-cat_sandwishes",
     "productNameAr": "ساندويتش كبدة ضاني فينو",
+    "optionAr": "فينو",
+    "optionOrder": 2,
     "productNameEn": "kebda dani Sandwich Fino",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8393,6 +8569,8 @@
   {
     "productId": "Feteer Meshaltet S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشلتت صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Feteer Meshaltet S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8407,6 +8585,8 @@
   {
     "productId": "Feteer Meshaltet M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشلتت وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Feteer Meshaltet M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8421,6 +8601,8 @@
   {
     "productId": "Feteer Meshaltet L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشلتت كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Feteer Meshaltet L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8435,6 +8617,8 @@
   {
     "productId": "Feteer Gebn Roumy S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير جبن رومي صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Feteer Gebn Roumy S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8449,6 +8633,8 @@
   {
     "productId": "Feteer Gebn Roumy M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير جبن رومي وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Feteer Gebn Roumy M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8463,6 +8649,8 @@
   {
     "productId": "Feteer Gebn Roumy L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير جبن رومي كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Feteer Gebn Roumy L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8477,6 +8665,8 @@
   {
     "productId": "Feteer Mix Gebn S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل جبن صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Feteer Mix Gebn S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8491,6 +8681,8 @@
   {
     "productId": "Feteer Mix Gebn m-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل جبن وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Feteer Mix Gebn m",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8505,6 +8697,8 @@
   {
     "productId": "Feteer Mix Gebn L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل جبن كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Feteer Mix Gebn L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8519,6 +8713,8 @@
   {
     "productId": "Feeter MeSHAKEL FRAKH S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل فراخ صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Feeter MeSHAKEL FRAKH S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8534,6 +8730,8 @@
   {
     "productId": "Feeter MeSHAKEL FRAKH M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل فراخ وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Feeter MeSHAKEL FRAKH M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8549,6 +8747,8 @@
   {
     "productId": "Feeter MeSHAKEL FRAKH L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل فراخ كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Feeter MeSHAKEL FRAKH L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8564,6 +8764,8 @@
   {
     "productId": "Feteer shawERMA FRAKH S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير شاورما فراخ صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "Feteer shawERMA FRAKH S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8578,6 +8780,8 @@
   {
     "productId": "Feteer shawERMA FRAKH M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير شاورما فراخ وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Feteer shawERMA FRAKH M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8592,6 +8796,8 @@
   {
     "productId": "Feteer shawERMA FRAKH L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير شاورما فراخ كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Feteer shawERMA FRAKH L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8606,6 +8812,8 @@
   {
     "productId": "FETEER SHISH TAWOOK S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير شيش طاووق صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER SHISH TAWOOK S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8620,6 +8828,8 @@
   {
     "productId": "FETEER SHISH TAWOOK M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير شيش طاووق وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER SHISH TAWOOK M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8634,6 +8844,8 @@
   {
     "productId": "FETEER SHISH TAWOOK L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير شيش طاووق كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER SHISH TAWOOK L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8648,6 +8860,8 @@
   {
     "productId": "FETEER CHICKEN RANCH S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير تشكن رانش صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER CHICKEN RANCH S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8662,6 +8876,8 @@
   {
     "productId": "FETEER CHICKEN RANCH M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير تشكن رانش وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER CHICKEN RANCH M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8676,6 +8892,8 @@
   {
     "productId": "FETEER CHICKEN RANCH L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير تشكن رانش كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER CHICKEN RANCH L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8690,6 +8908,8 @@
   {
     "productId": "FETEER Mix Lohoom S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل لحوم صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Mix Lohoom S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8705,6 +8925,8 @@
   {
     "productId": "FETEER Mix Lohoom M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل لحوم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Mix Lohoom M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8720,6 +8942,8 @@
   {
     "productId": "FETEER Mix Lohoom L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير مشكل لحوم كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Mix Lohoom L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8735,6 +8959,8 @@
   {
     "productId": "FETEER Sussage S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سجق صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Sussage S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8749,6 +8975,8 @@
   {
     "productId": "FETEER Sussage M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سجق وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Sussage M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8763,6 +8991,8 @@
   {
     "productId": "FETEER Sussage L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سجق كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Sussage L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8777,6 +9007,8 @@
   {
     "productId": "FETEER Sussees S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سوسيس صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Sussees S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8791,6 +9023,8 @@
   {
     "productId": "FETEER Sussees M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سوسيس وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Sussees M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8805,6 +9039,8 @@
   {
     "productId": "FETEER Sussees L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سوسيس كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Sussees L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8819,6 +9055,8 @@
   {
     "productId": "FETEER Grined Meat S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير لحمة مفرومة صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Grined Meat S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8833,6 +9071,8 @@
   {
     "productId": "FETEER Grined Meat M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير لحمة مفرومة وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Grined Meat M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8847,6 +9087,8 @@
   {
     "productId": "FETEER Grined Meat L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير لحمة مفرومة كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Grined Meat L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8861,6 +9103,8 @@
   {
     "productId": "FETEER PAstrami S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بسطرمة صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER PAstrami S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8875,6 +9119,8 @@
   {
     "productId": "FETEER PAstrami M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بسطرمة وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER PAstrami M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8889,6 +9135,8 @@
   {
     "productId": "FETEER PAstrami L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بسطرمة كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER PAstrami L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8903,6 +9151,8 @@
   {
     "productId": "FETEER Kofta Balady S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كفتة بلدي صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Kofta Balady S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8917,6 +9167,8 @@
   {
     "productId": "FETEER Kofta Balady M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كفتة بلدي وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Kofta Balady M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8931,6 +9183,8 @@
   {
     "productId": "FETEER Kofta Balady L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كفتة بلدي كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Kofta Balady L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8945,6 +9199,8 @@
   {
     "productId": "FETEER Mega Lohoom M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير ميجا لحوم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Mega Lohoom M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8959,6 +9215,8 @@
   {
     "productId": "FETEER Sussage Kiri S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سجق كيري صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Sussage Kiri S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8974,6 +9232,8 @@
   {
     "productId": "FETEER Sussage Kiri M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سجق كيري وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Sussage Kiri M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -8989,6 +9249,8 @@
   {
     "productId": "FETEER Sussage Pastrami Kiri S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سجق بسطرمة كيري صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Sussage Pastrami Kiri S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9004,6 +9266,8 @@
   {
     "productId": "FETEER Sussage Pastrami Kiri M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير سجق بسطرمة كيري وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Sussage Pastrami Kiri M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9019,6 +9283,8 @@
   {
     "productId": "FETEER Tuna S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير تونة قطع صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Tuna S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9033,6 +9299,8 @@
   {
     "productId": "FETEER Tuna M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير تونة قطع وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Tuna M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9047,6 +9315,8 @@
   {
     "productId": "FETEER Tuna L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير تونة قطع كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Tuna L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9061,6 +9331,8 @@
   {
     "productId": "FETEER Crispy Shrimp S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير جمبري كرسبي صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Crispy Shrimp S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9075,6 +9347,8 @@
   {
     "productId": "Qaboory samn balady M-Taj Mahal-cat_feteer",
     "productNameAr": "قبوري سمن بلدي وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Qaboory samn balady M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9089,6 +9363,8 @@
   {
     "productId": "Qaboory samn balady L-Taj Mahal-cat_feteer",
     "productNameAr": "قبوري سمن بلدي كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Qaboory samn balady L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9103,6 +9379,8 @@
   {
     "productId": "FETEER Sweet M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير حلو سادة بالسكر وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Sweet M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9117,6 +9395,8 @@
   {
     "productId": "FETEER Sweet L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير حلو سادة بالسكر كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Sweet L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9131,6 +9411,8 @@
   {
     "productId": "FETEER Cream M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Cream M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9145,6 +9427,8 @@
   {
     "productId": "FETEER Cream L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Cream L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9159,6 +9443,8 @@
   {
     "productId": "FETEER Boghasha Sugar - Milk M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بغاشة سكر ولبن وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Boghasha Sugar - Milk M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9173,6 +9459,8 @@
   {
     "productId": "FETEER Boghasha Sugar - Milk L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بغاشة سكر ولبن كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Boghasha Sugar - Milk L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9187,6 +9475,8 @@
   {
     "productId": "FETEER Boghasha M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بغاشة وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Boghasha M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9202,6 +9492,8 @@
   {
     "productId": "FETEER Boghasha L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بغاشة كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Boghasha L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9217,6 +9509,8 @@
   {
     "productId": "FETEER Cream Goz Zebib S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة جوز وزبيب صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Cream Goz Zebib S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9231,6 +9525,8 @@
   {
     "productId": "FETEER Cream Goz Zebib M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة جوز وزبيب وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Cream Goz Zebib M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9245,6 +9541,8 @@
   {
     "productId": "FETEER Cream Goz Zebib L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة جوز وزبيب كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Cream Goz Zebib L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9259,6 +9557,8 @@
   {
     "productId": "FETEER Cream Mekasarat S-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة مكسرات صغير",
+    "optionAr": "صغير",
+    "optionOrder": 1,
     "productNameEn": "FETEER Cream Mekasarat S",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9273,6 +9573,8 @@
   {
     "productId": "FETEER Cream Mekasarat M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة مكسرات وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Cream Mekasarat M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9287,6 +9589,8 @@
   {
     "productId": "FETEER Cream Mekasarat L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة مكسرات كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Cream Mekasarat L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9301,6 +9605,8 @@
   {
     "productId": "FETEER Honey Moon M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير شهر العسل وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Honey Moon M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9315,6 +9621,8 @@
   {
     "productId": "FETEER Honey Moon L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير شهر العسل كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Honey Moon L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9329,6 +9637,8 @@
   {
     "productId": "FETEER Lotus M-Taj Mahal-cat_feteer",
     "productNameAr": "فطيرة اللوتس وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Lotus M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9343,6 +9653,8 @@
   {
     "productId": "FETEER Lotus L-Taj Mahal-cat_feteer",
     "productNameAr": "فطيرة اللوتس كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Lotus L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9357,6 +9669,8 @@
   {
     "productId": "FETEER Nuttela - nuts M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بالنوتيلا والبندق وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Nuttela - nuts M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9371,6 +9685,8 @@
   {
     "productId": "FETEER Nuttela - nuts L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير بالنوتيلا والبندق كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Nuttela - nuts L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9385,6 +9701,8 @@
   {
     "productId": "FETEER Konafa - Basbosa M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كنافة وبسبوسة وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Konafa - Basbosa M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9399,6 +9717,8 @@
   {
     "productId": "FETEER Konafa - Basbosa L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كنافة وبسبوسة كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Konafa - Basbosa L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9413,6 +9733,8 @@
   {
     "productId": "FETEER Cream Agwa M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة عجوة وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Cream Agwa M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9427,6 +9749,8 @@
   {
     "productId": "FETEER Cream Agwa L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير كريمة عجوة كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Cream Agwa L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9441,6 +9765,8 @@
   {
     "productId": "FETEER half Lotus half nurella M-Taj Mahal-cat_feteer",
     "productNameAr": "فطير نص لوتس و نص نوتيلا وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER half Lotus half nurella M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9455,6 +9781,8 @@
   {
     "productId": "FETEER half Lotus half nurella L-Taj Mahal-cat_feteer",
     "productNameAr": "فطير نص لوتس و نص نوتيلا كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER half Lotus half nurella L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9469,6 +9797,8 @@
   {
     "productId": "FETEER Taj Mahal M-Taj Mahal-cat_feteer",
     "productNameAr": "فطيرة تاج محل وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "FETEER Taj Mahal M",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9484,6 +9814,8 @@
   {
     "productId": "FETEER Taj Mahal L-Taj Mahal-cat_feteer",
     "productNameAr": "فطيرة تاج محل كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "FETEER Taj Mahal L",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9499,6 +9831,8 @@
   {
     "productId": "Cheese Lovers Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا عشاق الجبن وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Cheese Lovers Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9513,6 +9847,8 @@
   {
     "productId": "Cheese Lovers Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا عشاق الجبن كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Cheese Lovers Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9527,6 +9863,8 @@
   {
     "productId": "Margrita Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا مارجريتا وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Pepperoni Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9541,6 +9879,8 @@
   {
     "productId": "Margrita Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا مارجريتا كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Pepperoni Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9555,6 +9895,8 @@
   {
     "productId": "Mix cheese Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا ميكس جبن وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Mix cheese Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9569,6 +9911,8 @@
   {
     "productId": "Mix cheese Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا ميكس جبن كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Mix cheese Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9583,6 +9927,8 @@
   {
     "productId": "Vegetables Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا خضروات وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Vegetables Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9597,6 +9943,8 @@
   {
     "productId": "Vegetables Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا خضروات كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Vegetables Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9611,6 +9959,8 @@
   {
     "productId": "Shawerma Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا شاورما وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shawerma Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9625,6 +9975,8 @@
   {
     "productId": "Shawerma Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا شاورما كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shawerma Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9639,6 +9991,8 @@
   {
     "productId": "Shish Tawook Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا شيش طاووق وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Shish Tawook Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9653,6 +10007,8 @@
   {
     "productId": "Shish Tawook Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا شيش طاووق كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Shish Tawook Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9667,6 +10023,8 @@
   {
     "productId": "Zinger Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا زنجر وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Zinger Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9681,6 +10039,8 @@
   {
     "productId": "Zinger Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا زنجر كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Zinger Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9695,6 +10055,8 @@
   {
     "productId": "Crunchy Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا كرانشي وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Crunchy Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9709,6 +10071,8 @@
   {
     "productId": "Crunchy Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا كرانشي كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Crunchy Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9723,6 +10087,8 @@
   {
     "productId": "Chicken BBQ Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا تشكن باربيكيو وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Chicken BBQ Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9737,6 +10103,8 @@
   {
     "productId": "Chicken BBQ Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا تشكن باربيكيو كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Chicken BBQ Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9751,6 +10119,8 @@
   {
     "productId": "Mix Frakh Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا ميكس فراخ وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Mix Frakh Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9765,6 +10135,8 @@
   {
     "productId": "Mix Frakh Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا ميكس فراخ كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Mix Frakh Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9779,6 +10151,8 @@
   {
     "productId": "Chicken Ranch Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا تشكن رانش وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Chicken Ranch Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9793,6 +10167,8 @@
   {
     "productId": "Chicken Ranch Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا تشكن رانش كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Chicken Ranch Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9807,6 +10183,8 @@
   {
     "productId": "Rosto Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا روستو وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Rosto Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9821,6 +10199,8 @@
   {
     "productId": "Rosto Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا روستو كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Rosto Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9835,6 +10215,8 @@
   {
     "productId": "Panee Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا بانيه وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Panee Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9849,6 +10231,8 @@
   {
     "productId": "Panee Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا بانيه كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Panee Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9863,6 +10247,8 @@
   {
     "productId": "sussage Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا سجق وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "sussage Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9877,6 +10263,8 @@
   {
     "productId": "sussage Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا سجق كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "sussage Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9891,6 +10279,8 @@
   {
     "productId": "Soosses Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا سوسيس وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Soosses Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9905,6 +10295,8 @@
   {
     "productId": "Soosses Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا سوسيس كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Soosses Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9919,6 +10311,8 @@
   {
     "productId": "grind meat Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا لحم مفروم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "grind meat Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9933,6 +10327,8 @@
   {
     "productId": "grind meat Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا لحم مفروم كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "grind meat Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9947,6 +10343,8 @@
   {
     "productId": "Pepperoni Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا بيبروني وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Pepperoni Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9961,6 +10359,8 @@
   {
     "productId": "Pepperoni Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا بيبروني كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Pepperoni Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9975,6 +10375,8 @@
   {
     "productId": "Pastrami Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا بسطرمة وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Pastrami Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -9989,6 +10391,8 @@
   {
     "productId": "Pastrami Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا بسطرمة كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Pastrami Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -10003,6 +10407,8 @@
   {
     "productId": "Mix Lohoom Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا مشكل لحوم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Mix Lohoom Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -10017,6 +10423,8 @@
   {
     "productId": "Mix Lohoom Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا مشكل لحوم كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Mix Lohoom Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -10031,6 +10439,8 @@
   {
     "productId": "meat supreme Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا سوبريم لحوم وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "meat supreme Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -10045,6 +10455,8 @@
   {
     "productId": "meat supreme Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا سوبريم لحوم كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "meat supreme Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -10059,6 +10471,8 @@
   {
     "productId": "Texas Beef Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا تكساس بيف وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Texas Beef Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -10073,6 +10487,8 @@
   {
     "productId": "Texas Beef Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا تكساس بيف كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Texas Beef Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -10087,6 +10503,8 @@
   {
     "productId": "Crespy Shrimp Pizza Medium-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا جمبري كريسبي وسط",
+    "optionAr": "وسط",
+    "optionOrder": 2,
     "productNameEn": "Crespy Shrimp Pizza Medium",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
@@ -10101,6 +10519,8 @@
   {
     "productId": "Crespy Shrimp Pizza Large-Taj Mahal-cat_pizza",
     "productNameAr": "بيتزا جمبري كريسبي كبير",
+    "optionAr": "كبير",
+    "optionOrder": 3,
     "productNameEn": "Crespy Shrimp Pizza Large",
     "brandAr": "تاج محل",
     "brandEn": "Taj Mahal",
