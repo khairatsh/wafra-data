@@ -3818,6 +3818,34 @@
     ]
   },
   {
+    "productId": "italian-sugary-apples-kg",
+    "productNameAr": "تفاح",
+    "brandAr": "سكري إيطالي",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://benselemanmarket.com/wp-content/uploads/2025/02/11228-1.webp",
+    "variants": [
+      {
+        "variantId": "italian-sugary-apples-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "imported-mandarin-kg",
+    "productNameAr": "مندرين",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hde/h6d/35139575283742/32496_main.jpg?im=Resize=(300,300)",
+    "variants": [
+      {
+        "variantId": "imported-mandarin-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "مستورد"
+      }
+    ]
+  },
+  {
     "productId": "Balady Beef Cubes",
     "productNameAr": "لحم بقري",
     "productNameEn": "Beef",
