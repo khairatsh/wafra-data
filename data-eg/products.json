@@ -1,5 +1,185 @@
 [
   {
+    "productId": "tornado-ty-c24bee",
+    "productNameAr": "تكييف 3 حصان بارد ساخن",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-ty-c24bee.webp",
+    "variants": [
+      {
+        "variantId": "tornado-ty-c24bee",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "TY-C24BEE، ديجيتال، تبريد سريع"
+      }
+    ]
+  },
+  {
+    "productId": "sharp-ay-xp24bhe",
+    "productNameAr": "تكييف 3 حصان إنفرتر بارد ساخن",
+    "brandAr": "شارب",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sharp-ay-xp24bhe.webp",
+    "variants": [
+      {
+        "variantId": "sharp-ay-xp24bhe",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "AY-XP24BHE، ديجيتال"
+      }
+    ]
+  },
+  {
+    "productId": "sharp-ay-xp18bhe",
+    "productNameAr": "تكييف 2.25 حصان إنفرتر بارد ساخن",
+    "brandAr": "شارب",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sharp-ay-xp18bhe.webp",
+    "variants": [
+      {
+        "variantId": "sharp-ay-xp18bhe",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "AY-XP18BHE"
+      }
+    ]
+  },
+  {
+    "productId": "sharp-ay-xp12bme",
+    "productNameAr": "تكييف 1.5 حصان إنفرتر بارد ساخن",
+    "brandAr": "شارب",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sharp-ay-xp12bme.webp",
+    "variants": [
+      {
+        "variantId": "sharp-ay-xp12bme",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "AY-XP12BME"
+      }
+    ]
+  },
+  {
+    "productId": "sharp-ay-ap12zhe",
+    "productNameAr": "تكييف 1.5 حصان بارد ساخن",
+    "brandAr": "شارب",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sharp-ay-ap12zhe.webp",
+    "variants": [
+      {
+        "variantId": "sharp-ay-ap12zhe",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "AY-AP12ZHE، ديجيتال"
+      }
+    ]
+  },
+  {
+    "productId": "unionaire-arti024hy50xwfr",
+    "productNameAr": "تكييف 3 حصان بارد ساخن",
+    "brandAr": "يونيون إير",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/unionaire-arti024hy50xwfr.webp",
+    "variants": [
+      {
+        "variantId": "unionaire-arti024hy50xwfr",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ARTI024HY50XWFR-SG-SER-S1"
+      }
+    ]
+  },
+  {
+    "productId": "lg-s4nh24rzaca",
+    "productNameAr": "تكييف هيرو 3 حصان بارد ساخن",
+    "brandAr": "إل جي",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-s4nh24rzaca.webp",
+    "variants": [
+      {
+        "variantId": "lg-s4nh24rzaca",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "S4NH24RZACA"
+      }
+    ]
+  },
+  {
+    "productId": "lg-s4nw12ja3ae",
+    "productNameAr": "تكييف 1.5 حصان إنفرتر بارد ساخن",
+    "brandAr": "إل جي",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-s4nw12ja3ae.webp",
+    "variants": [
+      {
+        "variantId": "lg-s4nw12ja3ae",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "S4NW12JA3AE"
+      }
+    ]
+  },
+  {
+    "productId": "lg-s4nh12rzaca",
+    "productNameAr": "تكييف هيرو 1.5 حصان بارد ساخن",
+    "brandAr": "إل جي",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-s4nh12rzaca.webp",
+    "variants": [
+      {
+        "variantId": "lg-s4nh12rzaca",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "S4NH12RZACA"
+      }
+    ]
+  },
+  {
+    "productId": "unionaire-arti018hy50xwfr",
+    "productNameAr": "تكييف 2.25 حصان بارد ساخن",
+    "brandAr": "يونيون إير",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/unionaire-arti018hy50xwfr.webp",
+    "variants": [
+      {
+        "variantId": "unionaire-arti018hy50xwfr",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ARTI018HY50XWFRSGSERS2"
+      }
+    ]
+  },
+  {
+    "productId": "hisense-hi-18vhpa",
+    "productNameAr": "تكييف 2.25 حصان إنفرتر بارد ساخن",
+    "brandAr": "هايسنس",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hisense-hi-18vhpa.webp",
+    "variants": [
+      {
+        "variantId": "hisense-hi-18vhpa",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "HI-18VHPA"
+      }
+    ]
+  },
+  {
+    "productId": "hisense-hi-12vhpa",
+    "productNameAr": "تكييف 1.5 حصان إنفرتر بارد ساخن",
+    "brandAr": "هايسنس",
+    "categoryId": "cat_airconditiones",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hisense-hi-12vhpa.webp",
+    "variants": [
+      {
+        "variantId": "hisense-hi-12vhpa",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "HI-12VHPA"
+      }
+    ]
+  },
+  {
     "productId": "shana-karak-tea-125g",
     "productNameAr": "شاي كرك",
     "brandAr": "شانه",
@@ -8044,6 +8224,559 @@
     ]
   },
   {
+    "productId": "lg-gtf402sban",
+    "productNameAr": "ثلاجة 401 لتر ديجيتال",
+    "brandAr": "إل جي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-gtf402sban.webp",
+    "variants": [
+      {
+        "variantId": "lg-gtf402sban",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "GTF402SBAN"
+      }
+    ]
+  },
+  {
+    "productId": "lg-gbf339svam",
+    "productNameAr": "ثلاجة كومبي 324 لتر",
+    "brandAr": "إل جي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-gbf339svam.webp",
+    "variants": [
+      {
+        "variantId": "lg-gbf339svam",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "GBF339SVAM، سيلفر، تركي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-gtf452svan",
+    "productNameAr": "ثلاجة 450 لتر ديجيتال إنفرتر",
+    "brandAr": "إل جي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-gtf452svan.webp",
+    "variants": [
+      {
+        "variantId": "lg-gtf452svan",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "GTF452SVAN، سيلفر"
+      }
+    ]
+  },
+  {
+    "productId": "ariston-art70f1452xna",
+    "productNameAr": "ثلاجة 455 لتر",
+    "brandAr": "أريستون",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ariston-art70f1452xna.webp",
+    "variants": [
+      {
+        "variantId": "ariston-art70f1452xna",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ART70F1452XNA، سيلفر"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-rf-580atv-bk",
+    "productNameAr": "ثلاجة 450 لتر",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-rf-580atv-bk.webp",
+    "variants": [
+      {
+        "variantId": "tornado-rf-580atv-bk",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "RF-580ATV-BK، أسود"
+      }
+    ]
+  },
+  {
+    "productId": "sharp-sj-pc48a-bk",
+    "productNameAr": "ثلاجة بلازما بشاشة ديجيتال",
+    "brandAr": "شارب",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sharp-sj-pc48a-bk.webp",
+    "variants": [
+      {
+        "variantId": "sharp-sj-pc48a-bk",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "SJ-PC48A(BK)، أسود"
+      }
+    ]
+  },
+  {
+    "productId": "kiriazi-kh282-1-ld",
+    "productNameAr": "ثلاجة ديفروست 280 لتر 10 قدم",
+    "brandAr": "كريازي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kiriazi-kh282-1-ld.webp",
+    "variants": [
+      {
+        "variantId": "kiriazi-kh282-1-ld",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "KH 282/1 LD"
+      }
+    ]
+  },
+  {
+    "productId": "unionaire-urn-420lbg1a-dthr",
+    "productNameAr": "ثلاجة 350 لتر ديجيتال",
+    "brandAr": "يونيون إير",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/unionaire-urn-420lbg1a-dthr.webp",
+    "variants": [
+      {
+        "variantId": "unionaire-urn-420lbg1a-dthr",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "URN-420LBG1A-DTHR، زجاج أسود"
+      }
+    ]
+  },
+  {
+    "productId": "whitepoint-wpmr91s",
+    "productNameAr": "ميني بار 91 لتر",
+    "brandAr": "وايت بوينت",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/whitepoint-wpmr91s.webp",
+    "variants": [
+      {
+        "variantId": "whitepoint-wpmr91s",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "WPMR91S، سيلفر"
+      }
+    ]
+  },
+  {
+    "productId": "electrostar-lres315",
+    "productNameAr": "ثلاجة ديفروست 315 لتر 11 قدم",
+    "brandAr": "إلكتروستار",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/electrostar-lres315.webp",
+    "variants": [
+      {
+        "variantId": "electrostar-lres315",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "LRES315 DF/DWR"
+      }
+    ]
+  },
+  {
+    "productId": "kiriazi-kh370ln-1",
+    "productNameAr": "ثلاجة سوليتير 370 لتر",
+    "brandAr": "كريازي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kiriazi-kh370ln-1.webp",
+    "variants": [
+      {
+        "variantId": "kiriazi-kh370ln-1",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "KH370LN/1، مقبض جانبي، أسود"
+      }
+    ]
+  },
+  {
+    "productId": "zanussi-zcg922a6xb",
+    "productNameAr": "بوتاجاز 5 شعلة",
+    "brandAr": "زانوسي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/zanussi-zcg922a6xb.webp",
+    "variants": [
+      {
+        "variantId": "zanussi-zcg922a6xb",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ستيل بلس ZCG922A6XB"
+      }
+    ]
+  },
+  {
+    "productId": "lagermania-9c10gla1x4aww",
+    "productNameAr": "بوتاجاز كلاسيك 90 سم تاتش",
+    "brandAr": "لاجيرمانيا",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lagermania-9c10gla1x4aww.webp",
+    "variants": [
+      {
+        "variantId": "lagermania-9c10gla1x4aww",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "9C10GLA1X4AWW، مدخلين"
+      }
+    ]
+  },
+  {
+    "productId": "lagermania-9h10gla1xa",
+    "productNameAr": "بوتاجاز 5 شعلة 90 × 60",
+    "brandAr": "لاجيرمانيا",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lagermania-9h10gla1xa.webp",
+    "variants": [
+      {
+        "variantId": "lagermania-9h10gla1xa",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "9H10GLA1XA، ستانلس"
+      }
+    ]
+  },
+  {
+    "productId": "unionaire-c69ss-gc-447-m13",
+    "productNameAr": "بوتاجاز 90 سم",
+    "brandAr": "يونيون إير",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/unionaire-c69ss-gc-447-m13.webp",
+    "variants": [
+      {
+        "variantId": "unionaire-c69ss-gc-447-m13",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "C69SS-GC-447-FDSO-2W-M13-AL، ستانلس"
+      }
+    ]
+  },
+  {
+    "productId": "kiriazi-9700w-1f",
+    "productNameAr": "بوتاجاز جوكر دي لوكس 5 شعلة",
+    "brandAr": "كريازي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kiriazi-9700w-1f.webp",
+    "variants": [
+      {
+        "variantId": "kiriazi-9700w-1f",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "9700W/1F، أمان ومروحة"
+      }
+    ]
+  },
+  {
+    "productId": "unionaire-c68ss-gc-447-m12",
+    "productNameAr": "بوتاجاز ماكس",
+    "brandAr": "يونيون إير",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/unionaire-c68ss-gc-447-m12.webp",
+    "variants": [
+      {
+        "variantId": "unionaire-c68ss-gc-447-m12",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "C68SS-GC-447-IFSO-2W-M12-AL، ستانلس"
+      }
+    ]
+  },
+  {
+    "productId": "kiriazi-6400s",
+    "productNameAr": "بوتاجاز 4 شعلة ستيل",
+    "brandAr": "كريازي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kiriazi-6400s.webp",
+    "variants": [
+      {
+        "variantId": "kiriazi-6400s",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "6400 S"
+      }
+    ]
+  },
+  {
+    "productId": "zanussi-zwf7240ss6",
+    "productNameAr": "غسالة فرونت 7 كيلو",
+    "brandAr": "زانوسي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/zanussi-zwf7240ss6.webp",
+    "variants": [
+      {
+        "variantId": "zanussi-zwf7240ss6",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ZWF7240SS6 TC4، 1200 لفة، فضي"
+      }
+    ]
+  },
+  {
+    "productId": "zanussi-zwf8240ds5",
+    "productNameAr": "غسالة فرونت بيرلا ماكس 8 كيلو",
+    "brandAr": "زانوسي",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/zanussi-zwf8240ds5.webp",
+    "variants": [
+      {
+        "variantId": "zanussi-zwf8240ds5",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ZWF8240DS5، رمادي"
+      }
+    ]
+  },
+  {
+    "productId": "ariston-wfst8gwhr",
+    "productNameAr": "غسالة فرونت إنفرتر 8 كيلو",
+    "brandAr": "أريستون",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ariston-wfst8gwhr.webp",
+    "variants": [
+      {
+        "variantId": "ariston-wfst8gwhr",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "WFST8GWHR، 1400 لفة، رمادي"
+      }
+    ]
+  },
+  {
+    "productId": "whitepoint-wpw61015pds",
+    "productNameAr": "غسالة أوتوماتيك 6 كيلو",
+    "brandAr": "وايت بوينت",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/whitepoint-wpw61015pds.webp",
+    "variants": [
+      {
+        "variantId": "whitepoint-wpw61015pds",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "WPW61015PDS، 1000 لفة، تركي"
+      }
+    ]
+  },
+  {
+    "productId": "whitepoint-wpw81215dswvs",
+    "productNameAr": "غسالة إنفرتر 8 كيلو",
+    "brandAr": "وايت بوينت",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/whitepoint-wpw81215dswvs.webp",
+    "variants": [
+      {
+        "variantId": "whitepoint-wpw81215dswvs",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "WPW81215DSWVS، 1200 لفة"
+      }
+    ]
+  },
+  {
+    "productId": "sharp-es-fe752kle-w",
+    "productNameAr": "غسالة فرونت 7.5 كيلو",
+    "brandAr": "شارب",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sharp-es-fe752kle-w.webp",
+    "variants": [
+      {
+        "variantId": "sharp-es-fe752kle-w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ES-FE752KLE-W، 1200 لفة"
+      }
+    ]
+  },
+  {
+    "productId": "whitepoint-wptl9dbtea",
+    "productNameAr": "غسالة 9 كيلو",
+    "brandAr": "وايت بوينت",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/whitepoint-wptl9dbtea.webp",
+    "variants": [
+      {
+        "variantId": "whitepoint-wptl9dbtea",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "WPTL9DBTEA، 5 برامج"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-top-washer-9kg-touch",
+    "productNameAr": "غسالة توب 9 كيلو تاتش",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-top-washer-9kg-touch.webp",
+    "variants": [
+      {
+        "variantId": "tornado-top-washer-9kg-touch",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "سيلفر غامق"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-twt-tln10lwt",
+    "productNameAr": "غسالة توب 10 كيلو بالطلمبة",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-twt-tln10lwt.webp",
+    "variants": [
+      {
+        "variantId": "tornado-twt-tln10lwt",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "TWT-TLN10LWT، أبيض"
+      }
+    ]
+  },
+  {
+    "productId": "whitepoint-wpd105ds",
+    "productNameAr": "غسالة أطباق 10 أفراد",
+    "brandAr": "وايت بوينت",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/whitepoint-wpd105ds.webp",
+    "variants": [
+      {
+        "variantId": "whitepoint-wpd105ds",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "WPD 105 DS، 5 برامج، سيلفر"
+      }
+    ]
+  },
+  {
+    "productId": "whitepoint-wpd148hdb",
+    "productNameAr": "غسالة أطباق 14 فردًا",
+    "brandAr": "وايت بوينت",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/whitepoint-wpd148hdb.webp",
+    "variants": [
+      {
+        "variantId": "whitepoint-wpd148hdb",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "WPD148HDB، 8 برامج، أسود"
+      }
+    ]
+  },
+  {
+    "productId": "sharp-qw-v610-ss",
+    "productNameAr": "غسالة أطباق 10 أفراد 45 سم",
+    "brandAr": "شارب",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sharp-qw-v610-ss.webp",
+    "variants": [
+      {
+        "variantId": "sharp-qw-v610-ss",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "QW-V610-SS، 6 برامج، ستانلس"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-gas-water-heater-10l",
+    "productNameAr": "سخان غاز طبيعي 10 لتر",
+    "brandAr": "فريش",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-gas-water-heater-10l.webp",
+    "variants": [
+      {
+        "variantId": "fresh-gas-water-heater-10l",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "فلات، فضي"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-gas-water-heater-6l",
+    "productNameAr": "سخان غاز طبيعي 6 لتر",
+    "brandAr": "فريش",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-gas-water-heater-6l.webp",
+    "variants": [
+      {
+        "variantId": "fresh-gas-water-heater-6l",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "فلات، فضي"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-instant-water-heater-11kw",
+    "productNameAr": "سخان مياه كهرباء فوري",
+    "brandAr": "فريش",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-instant-water-heater-11kw.webp",
+    "variants": [
+      {
+        "variantId": "fresh-instant-water-heater-11kw",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "11 كيلو وات"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-marina-relax-15l",
+    "productNameAr": "سخان كهرباء مارينا ريلاكس 15 لتر",
+    "brandAr": "فريش",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-marina-relax-15l.webp",
+    "variants": [
+      {
+        "variantId": "fresh-marina-relax-15l",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "أبيض"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-relax-50l",
+    "productNameAr": "سخان كهرباء ريلاكس 50 لتر",
+    "brandAr": "فريش",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-relax-50l.webp",
+    "variants": [
+      {
+        "variantId": "fresh-relax-50l",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-relax-led-40l",
+    "productNameAr": "سخان كهرباء ريلاكس ليد 40 لتر",
+    "brandAr": "فريش",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-relax-led-40l.webp",
+    "variants": [
+      {
+        "variantId": "fresh-relax-led-40l",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-venus-30l",
+    "productNameAr": "سخان كهرباء فينوس 30 لتر",
+    "brandAr": "فريش",
+    "categoryId": "cat_majorappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-venus-30l.webp",
+    "variants": [
+      {
+        "variantId": "fresh-venus-30l",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ميكانيكال، أبيض"
+      }
+    ]
+  },
+  {
     "productId": "wadi-food-virgin-olive-oil-1l",
     "productNameAr": "زيت زيتون بكر",
     "brandAr": "وادي فود",
@@ -8530,6 +9263,982 @@
         "packageSize": 20,
         "unit": "قطعة",
         "attributesAr": "كيس 15 + 5"
+      }
+    ]
+  },
+  {
+    "productId": "philips-bhh880",
+    "productNameAr": "فرشاة حرارية لتسريح الشعر",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-bhh880.webp",
+    "variants": [
+      {
+        "variantId": "philips-bhh880",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "BHH880"
+      }
+    ]
+  },
+  {
+    "productId": "braun-fs1000",
+    "productNameAr": "ماكينة إزالة شعر الوجه",
+    "brandAr": "براون",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/braun-fs1000.webp",
+    "variants": [
+      {
+        "variantId": "braun-fs1000",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "FS1000"
+      }
+    ]
+  },
+  {
+    "productId": "philips-bre235-00",
+    "productNameAr": "ماكينة إزالة الشعر",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-bre235-00.webp",
+    "variants": [
+      {
+        "variantId": "philips-bre235-00",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "BRE235/00"
+      }
+    ]
+  },
+  {
+    "productId": "philips-bhs377",
+    "productNameAr": "مكواة شعر سيراميك 230 درجة",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-bhs377.webp",
+    "variants": [
+      {
+        "variantId": "philips-bhs377",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "BHS377"
+      }
+    ]
+  },
+  {
+    "productId": "philips-bhd272",
+    "productNameAr": "مجفف شعر دراي كير برو",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-bhd272.webp",
+    "variants": [
+      {
+        "variantId": "philips-bhd272",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "BHD272، 2100 وات"
+      }
+    ]
+  },
+  {
+    "productId": "philips-bha310",
+    "productNameAr": "مصفف شعر 4 ملحقات",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-bha310.webp",
+    "variants": [
+      {
+        "variantId": "philips-bha310",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "BHA310، 800 وات"
+      }
+    ]
+  },
+  {
+    "productId": "braun-bt3520",
+    "productNameAr": "ماكينة تشذيب اللحية سيريز 3",
+    "brandAr": "براون",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/braun-bt3520.webp",
+    "variants": [
+      {
+        "variantId": "braun-bt3520",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "BT3520"
+      }
+    ]
+  },
+  {
+    "productId": "braun-xt5200",
+    "productNameAr": "ماكينة حلاقة للجسم والوجه",
+    "brandAr": "براون",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/braun-xt5200.webp",
+    "variants": [
+      {
+        "variantId": "braun-xt5200",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "XT5200"
+      }
+    ]
+  },
+  {
+    "productId": "philips-bg3017",
+    "productNameAr": "ماكينة حلاقة للجسم جاف ورطب",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-bg3017.webp",
+    "variants": [
+      {
+        "variantId": "philips-bg3017",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "BG3017"
+      }
+    ]
+  },
+  {
+    "productId": "braun-bg3500",
+    "productNameAr": "ماكينة حلاقة للجسم جاف ورطب",
+    "brandAr": "براون",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/braun-bg3500.webp",
+    "variants": [
+      {
+        "variantId": "braun-bg3500",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "BG3500"
+      }
+    ]
+  },
+  {
+    "productId": "braun-mgk5420",
+    "productNameAr": "ماكينة حلاقة رجالي 9 في 1 جاف ورطب",
+    "brandAr": "براون",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/braun-mgk5420.webp",
+    "variants": [
+      {
+        "variantId": "braun-mgk5420",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "MGK5420"
+      }
+    ]
+  },
+  {
+    "productId": "kumtel-lx-2835",
+    "productNameAr": "دفاية 4 شمعة ثابتة",
+    "brandAr": "كومتل",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kumtel-lx-2835.webp",
+    "variants": [
+      {
+        "variantId": "kumtel-lx-2835",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "LX-2835"
+      }
+    ]
+  },
+  {
+    "productId": "ehome-2820",
+    "productNameAr": "دفاية 3 شمعة",
+    "brandAr": "إي هوم",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ehome-2820.webp",
+    "variants": [
+      {
+        "variantId": "ehome-2820",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "موديل 2820، 1500 وات"
+      }
+    ]
+  },
+  {
+    "productId": "sonai-mar-909",
+    "productNameAr": "دفاية مروحة كومفي إير",
+    "brandAr": "سوناي",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sonai-mar-909.webp",
+    "variants": [
+      {
+        "variantId": "sonai-mar-909",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "MAR-909، 2000 وات"
+      }
+    ]
+  },
+  {
+    "productId": "delonghi-trrs12-oil-heater",
+    "productNameAr": "دفاية زيت 12 ريشة",
+    "brandAr": "ديلونجي",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/delonghi-trrs12-oil-heater.webp",
+    "variants": [
+      {
+        "variantId": "delonghi-trrs12-oil-heater",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "TRRS12، 3 مستويات للحرارة"
+      }
+    ]
+  },
+  {
+    "productId": "heller-oil-heater-11-fins",
+    "productNameAr": "دفاية زيت 11 ريشة بمروحة",
+    "brandAr": "هيلر",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/heller-oil-heater-11-fins.webp",
+    "variants": [
+      {
+        "variantId": "heller-oil-heater-11-fins",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "2000 وات"
+      }
+    ]
+  },
+  {
+    "productId": "heller-mav2513t",
+    "productNameAr": "دفاية زيت 13 ريشة بمروحة",
+    "brandAr": "هيلر",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/heller-mav2513t.webp",
+    "variants": [
+      {
+        "variantId": "heller-mav2513t",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "MAV2513T، 2500 وات"
+      }
+    ]
+  },
+  {
+    "productId": "moulinex-super-blender-700w",
+    "productNameAr": "خلاط سوبر بلندر بمطحنة",
+    "brandAr": "مولينكس",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/moulinex-super-blender-700w.webp",
+    "variants": [
+      {
+        "variantId": "moulinex-super-blender-700w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "700 وات، فرنساوي"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-blender-718",
+    "productNameAr": "خلاط",
+    "brandAr": "فريش",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-blender-718.webp",
+    "variants": [
+      {
+        "variantId": "fresh-blender-718",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "موديل 718، صلصة"
+      }
+    ]
+  },
+  {
+    "productId": "nouval-turbo-blender-400w",
+    "productNameAr": "خلاط تربو بدون مطحنة",
+    "brandAr": "نوفال",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nouval-turbo-blender-400w.webp",
+    "variants": [
+      {
+        "variantId": "nouval-turbo-blender-400w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "400 وات"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-blender-iron-juicer-set",
+    "productNameAr": "طقم خلاط ومكواة وعصارة",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-blender-iron-juicer-set.webp",
+    "variants": [
+      {
+        "variantId": "mienta-blender-iron-juicer-set",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "خلاط 400 وات، مكواة 2200 وات، عصارة 40 وات"
+      }
+    ]
+  },
+  {
+    "productId": "braun-mq10-001p",
+    "productNameAr": "هاند بلندر بلاستيك",
+    "brandAr": "براون",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/braun-mq10-001p.webp",
+    "variants": [
+      {
+        "variantId": "braun-mq10-001p",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "MQ10.001P، 450 وات"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-hb111138b",
+    "productNameAr": "مضرب غاطس",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-hb111138b.webp",
+    "variants": [
+      {
+        "variantId": "mienta-hb111138b",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "HB111138B، 450 وات، 1 لتر"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-chopper-450w",
+    "productNameAr": "قطاعة بصل وثوم وخضراوات",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-chopper-450w.webp",
+    "variants": [
+      {
+        "variantId": "mienta-chopper-450w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "450 وات"
+      }
+    ]
+  },
+  {
+    "productId": "mediatech-mt-3001",
+    "productNameAr": "كبة",
+    "brandAr": "ميدياتك",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mediatech-mt-3001.webp",
+    "variants": [
+      {
+        "variantId": "mediatech-mt-3001",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "MT-3001، 500 وات، 0.5 لتر"
+      }
+    ]
+  },
+  {
+    "productId": "sary-sr-ch210036",
+    "productNameAr": "كبة",
+    "brandAr": "ساري",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sary-sr-ch210036.webp",
+    "variants": [
+      {
+        "variantId": "sary-sr-ch210036",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "SR-CH210036، 300 وات، 750 مل"
+      }
+    ]
+  },
+  {
+    "productId": "kenwood-khh05",
+    "productNameAr": "عجان 5 لتر",
+    "brandAr": "كينوود",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kenwood-khh05.webp",
+    "variants": [
+      {
+        "variantId": "kenwood-khh05",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "KHH05، 1400 وات"
+      }
+    ]
+  },
+  {
+    "productId": "moulinex-double-force-1000w",
+    "productNameAr": "محضر طعام دبل فورس",
+    "brandAr": "مولينكس",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/moulinex-double-force-1000w.webp",
+    "variants": [
+      {
+        "variantId": "moulinex-double-force-1000w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "1000 وات، 27 وظيفة"
+      }
+    ]
+  },
+  {
+    "productId": "hirfi-multi-act-1000w",
+    "productNameAr": "محضر طعام مالتي أكت",
+    "brandAr": "هيرفي",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hirfi-multi-act-1000w.webp",
+    "variants": [
+      {
+        "variantId": "hirfi-multi-act-1000w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "1000 وات، 32 وظيفة، أسود"
+      }
+    ]
+  },
+  {
+    "productId": "nouval-baily-kettle-1-7l",
+    "productNameAr": "غلاية بويلي 1.7 لتر",
+    "brandAr": "نوفال",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nouval-baily-kettle-1-7l.webp",
+    "variants": [
+      {
+        "variantId": "nouval-baily-kettle-1-7l",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "2000 وات"
+      }
+    ]
+  },
+  {
+    "productId": "pyrex-glass-kettle-2l",
+    "productNameAr": "غلاية زجاج بيركس 2 لتر",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pyrex-glass-kettle-2l.webp",
+    "variants": [
+      {
+        "variantId": "pyrex-glass-kettle-2l",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "1500 / 2000 وات"
+      }
+    ]
+  },
+  {
+    "productId": "ocean-power-kettle-1-5l",
+    "productNameAr": "غلاية 1.5 لتر",
+    "brandAr": "أوشن باور",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ocean-power-kettle-1-5l.webp",
+    "variants": [
+      {
+        "variantId": "ocean-power-kettle-1-5l",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "1500 وات"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-ek201837a",
+    "productNameAr": "غلاية زجاج 1.7 لتر",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-ek201837a.webp",
+    "variants": [
+      {
+        "variantId": "mienta-ek201837a",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "EK201837A، 2200 وات"
+      }
+    ]
+  },
+  {
+    "productId": "sary-yd1832-bk",
+    "productNameAr": "غلاية 1.8 لتر",
+    "brandAr": "ساري",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sary-yd1832-bk.webp",
+    "variants": [
+      {
+        "variantId": "sary-yd1832-bk",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "YD1832-BK، أسود"
+      }
+    ]
+  },
+  {
+    "productId": "sonai-mar-3970",
+    "productNameAr": "غلاية بلاستيك 1.7 لتر",
+    "brandAr": "سوناي",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sonai-mar-3970.webp",
+    "variants": [
+      {
+        "variantId": "sonai-mar-3970",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "MAR-3970، أسود"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-cm31528a",
+    "productNameAr": "ماكينة قهوة تركي",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-cm31528a.webp",
+    "variants": [
+      {
+        "variantId": "mienta-cm31528a",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "CM31528A"
+      }
+    ]
+  },
+  {
+    "productId": "sonai-mar-420",
+    "productNameAr": "ماكينة قهوة مود",
+    "brandAr": "سوناي",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sonai-mar-420.webp",
+    "variants": [
+      {
+        "variantId": "sonai-mar-420",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "MAR-420، نحاسي"
+      }
+    ]
+  },
+  {
+    "productId": "blackdecker-dcm48",
+    "productNameAr": "ماكينة قهوة أمريكان 2 فنجان",
+    "brandAr": "بلاك آند ديكر",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/blackdecker-dcm48.webp",
+    "variants": [
+      {
+        "variantId": "blackdecker-dcm48",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "DCM48"
+      }
+    ]
+  },
+  {
+    "productId": "okka-ok0059-barista-solo",
+    "productNameAr": "ماكينة إسبريسو باريستا سولو",
+    "brandAr": "أوكا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/okka-ok0059-barista-solo.webp",
+    "variants": [
+      {
+        "variantId": "okka-ok0059-barista-solo",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "OK0059-04، نحاسي"
+      }
+    ]
+  },
+  {
+    "productId": "okka-coffee-arzum-blender-set",
+    "productNameAr": "طقم ماكينة قهوة وخلاط أرزوم",
+    "brandAr": "أوكا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/okka-coffee-arzum-blender-set.webp",
+    "variants": [
+      {
+        "variantId": "okka-coffee-arzum-blender-set",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "ماكينة 2 فنجان، نحاسي"
+      }
+    ]
+  },
+  {
+    "productId": "philips-hda150-60",
+    "productNameAr": "ماكينة قهوة تركي 4 أكواب",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-hda150-60.webp",
+    "variants": [
+      {
+        "variantId": "philips-hda150-60",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "HDA150/60"
+      }
+    ]
+  },
+  {
+    "productId": "philips-na230-00",
+    "productNameAr": "قلاية هوائية ديجيتال 6.2 لتر",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-na230-00.webp",
+    "variants": [
+      {
+        "variantId": "philips-na230-00",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "NA230/00، 1700 وات"
+      }
+    ]
+  },
+  {
+    "productId": "blackdecker-af700",
+    "productNameAr": "قلاية هوائية ديجيتال 5.8 لتر",
+    "brandAr": "بلاك آند ديكر",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/blackdecker-af700.webp",
+    "variants": [
+      {
+        "variantId": "blackdecker-af700",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "AF700، 1700 وات"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-air-fryer-5-5l",
+    "productNameAr": "قلاية هوائية مانيوال 5.5 لتر",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-air-fryer-5-5l.webp",
+    "variants": [
+      {
+        "variantId": "mienta-air-fryer-5-5l",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "1500 وات"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-hp41225a",
+    "productNameAr": "سخان كهربائي دويتو 2 عين",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-hp41225a.webp",
+    "variants": [
+      {
+        "variantId": "mienta-hp41225a",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "HP41225A، 2500 وات"
+      }
+    ]
+  },
+  {
+    "productId": "tecvera-hotplate-2-2500w",
+    "productNameAr": "سخان كهربائي 2 عين",
+    "brandAr": "تك فيرا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tecvera-hotplate-2-2500w.webp",
+    "variants": [
+      {
+        "variantId": "tecvera-hotplate-2-2500w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "2500 وات، تركي"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-hp41125b",
+    "productNameAr": "سخان كهربائي 1 عين",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-hp41125b.webp",
+    "variants": [
+      {
+        "variantId": "mienta-hp41125b",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "HP41125B، 1500 وات"
+      }
+    ]
+  },
+  {
+    "productId": "mienta-mw321117a",
+    "productNameAr": "ميكروويف 32 لتر",
+    "brandAr": "ميانتا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mienta-mw321117a.webp",
+    "variants": [
+      {
+        "variantId": "mienta-mw321117a",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "MW321117A، 1000 وات"
+      }
+    ]
+  },
+  {
+    "productId": "ido-to45sg-bk",
+    "productNameAr": "فرن توستر 45 لتر",
+    "brandAr": "أي دو",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ido-to45sg-bk.webp",
+    "variants": [
+      {
+        "variantId": "ido-to45sg-bk",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "TO45SG-BK، 1800 وات"
+      }
+    ]
+  },
+  {
+    "productId": "nouval-easy-loinen-1600w",
+    "productNameAr": "مكواة إيزي لونين",
+    "brandAr": "نوفال",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nouval-easy-loinen-1600w.webp",
+    "variants": [
+      {
+        "variantId": "nouval-easy-loinen-1600w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "1600 وات"
+      }
+    ]
+  },
+  {
+    "productId": "mini-iron-portable",
+    "productNameAr": "مكواة صغيرة",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mini-iron-portable.webp",
+    "variants": [
+      {
+        "variantId": "mini-iron-portable",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "philips-sth30",
+    "productNameAr": "مكواة بخار محمولة قابلة للطي",
+    "brandAr": "فيليبس",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/philips-sth30.webp",
+    "variants": [
+      {
+        "variantId": "philips-sth30",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "STH30، 1000 وات"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-cordless-steam-iron-2200w",
+    "productNameAr": "مكواة بخار لاسلكية",
+    "brandAr": "فريش",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-cordless-steam-iron-2200w.webp",
+    "variants": [
+      {
+        "variantId": "fresh-cordless-steam-iron-2200w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "500016474، 2200 وات"
+      }
+    ]
+  },
+  {
+    "productId": "ido-si2400-bgy",
+    "productNameAr": "مكواة بخار",
+    "brandAr": "أي دو",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ido-si2400-bgy.webp",
+    "variants": [
+      {
+        "variantId": "ido-si2400-bgy",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "SI2400-BGY، 2400 وات"
+      }
+    ]
+  },
+  {
+    "productId": "kenwood-vc7050",
+    "productNameAr": "مكنسة علبة",
+    "brandAr": "كينوود",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kenwood-vc7050.webp",
+    "variants": [
+      {
+        "variantId": "kenwood-vc7050",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "VC7050، 2200 وات، أسود"
+      }
+    ]
+  },
+  {
+    "productId": "blackdecker-vm1680",
+    "productNameAr": "مكنسة بدون كيس",
+    "brandAr": "بلاك آند ديكر",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/blackdecker-vm1680.webp",
+    "variants": [
+      {
+        "variantId": "blackdecker-vm1680",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "VM1680، 1600 وات"
+      }
+    ]
+  },
+  {
+    "productId": "tecvera-vacuum-700w",
+    "productNameAr": "مكنسة",
+    "brandAr": "تك فيرا",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tecvera-vacuum-700w.webp",
+    "variants": [
+      {
+        "variantId": "tecvera-vacuum-700w",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "700 وات"
+      }
+    ]
+  },
+  {
+    "productId": "tank-power-plus-7-stages",
+    "productNameAr": "فلتر مياه باور بلس 7 مراحل",
+    "brandAr": "تانك",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tank-power-plus-7-stages.webp",
+    "variants": [
+      {
+        "variantId": "tank-power-plus-7-stages",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "tank-plus-5-stages",
+    "productNameAr": "فلتر مياه بلس 5 مراحل",
+    "brandAr": "تانك",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tank-plus-5-stages.webp",
+    "variants": [
+      {
+        "variantId": "tank-plus-5-stages",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "tank-power-3-stages-single",
+    "productNameAr": "فلتر مياه باور سنجل 3 مراحل",
+    "brandAr": "تانك",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tank-power-3-stages-single.webp",
+    "variants": [
+      {
+        "variantId": "tank-power-3-stages-single",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "tank-power-cartridges-5-stages",
+    "productNameAr": "عبوة شمع باور 5 مراحل",
+    "brandAr": "تانك",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tank-power-cartridges-5-stages.webp",
+    "variants": [
+      {
+        "variantId": "tank-power-cartridges-5-stages",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "tank-power-cartridges-economy",
+    "productNameAr": "عبوة شمع باور اقتصادية",
+    "brandAr": "تانك",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tank-power-cartridges-economy.webp",
+    "variants": [
+      {
+        "variantId": "tank-power-cartridges-economy",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "electric-water-pump",
+    "productNameAr": "مضخة مياه كهرباء",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/electric-water-pump.webp",
+    "variants": [
+      {
+        "variantId": "electric-water-pump",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "ship-air-diffuser",
+    "productNameAr": "فواحة سفينة بأدابتور",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ship-air-diffuser.webp",
+    "variants": [
+      {
+        "variantId": "ship-air-diffuser",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "table-lamp-plate",
+    "productNameAr": "أباجورة طبق",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/table-lamp-plate.webp",
+    "variants": [
+      {
+        "variantId": "table-lamp-plate",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "homegold-hg-088",
+    "productNameAr": "لمامة وبر كهرباء",
+    "brandAr": "هوم جولد",
+    "categoryId": "cat_smallappliances",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/homegold-hg-088.webp",
+    "variants": [
+      {
+        "variantId": "homegold-hg-088",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "HG-088"
       }
     ]
   },
@@ -10348,6 +12057,546 @@
         "packageSize": 1,
         "unit": "كجم",
         "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "samsung-ua50u8000h",
+    "productNameAr": "شاشة سمارت 50 بوصة",
+    "brandAr": "سامسونج",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/samsung-ua50u8000h.webp",
+    "variants": [
+      {
+        "variantId": "samsung-ua50u8000h",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "UA50U8000H، كريستال UHD، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "samsung-ua55u8000h",
+    "productNameAr": "شاشة سمارت 55 بوصة",
+    "brandAr": "سامسونج",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/samsung-ua55u8000h.webp",
+    "variants": [
+      {
+        "variantId": "samsung-ua55u8000h",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "UA55U8000H، كريستال UHD، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "samsung-ua65u8000h",
+    "productNameAr": "شاشة سمارت 65 بوصة",
+    "brandAr": "سامسونج",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/samsung-ua65u8000h.webp",
+    "variants": [
+      {
+        "variantId": "samsung-ua65u8000h",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "UA65U8000H، كريستال UHD، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "toshiba-50c350rp",
+    "productNameAr": "شاشة سمارت 50 بوصة",
+    "brandAr": "توشيبا",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toshiba-50c350rp.webp",
+    "variants": [
+      {
+        "variantId": "toshiba-50c350rp",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "50C350RP، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "toshiba-55m450rp",
+    "productNameAr": "شاشة سمارت 55 بوصة",
+    "brandAr": "توشيبا",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toshiba-55m450rp.webp",
+    "variants": [
+      {
+        "variantId": "toshiba-55m450rp",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "55M450RP، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "toshiba-65c350rp",
+    "productNameAr": "شاشة سمارت 65 بوصة",
+    "brandAr": "توشيبا",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toshiba-65c350rp.webp",
+    "variants": [
+      {
+        "variantId": "toshiba-65c350rp",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "65C350RP، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-75nu830b6la",
+    "productNameAr": "شاشة سمارت 75 بوصة",
+    "brandAr": "إل جي",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-75nu830b6la.webp",
+    "variants": [
+      {
+        "variantId": "lg-75nu830b6la",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "75NU830B6LA، نانو 4K، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-55qned70a6a",
+    "productNameAr": "شاشة سمارت 55 بوصة",
+    "brandAr": "إل جي",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-55qned70a6a.webp",
+    "variants": [
+      {
+        "variantId": "lg-55qned70a6a",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "55QNED70A6A، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-65nu830b6la",
+    "productNameAr": "شاشة سمارت 65 بوصة",
+    "brandAr": "إل جي",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-65nu830b6la.webp",
+    "variants": [
+      {
+        "variantId": "lg-65nu830b6la",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "65NU830B6LA، نانو 4K، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-55nu850b6la",
+    "productNameAr": "شاشة سمارت 55 بوصة",
+    "brandAr": "إل جي",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-55nu850b6la.webp",
+    "variants": [
+      {
+        "variantId": "lg-55nu850b6la",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "55NU850B6LA، نانو 4K، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-50nu840b6la",
+    "productNameAr": "شاشة سمارت 50 بوصة",
+    "brandAr": "إل جي",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-50nu840b6la.webp",
+    "variants": [
+      {
+        "variantId": "lg-50nu840b6la",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "50NU840B6LA، نانو 4K، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "toshiba-65m450rp",
+    "productNameAr": "شاشة سمارت 65 بوصة",
+    "brandAr": "توشيبا",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toshiba-65m450rp.webp",
+    "variants": [
+      {
+        "variantId": "toshiba-65m450rp",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "65M450RP، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "toshiba-58m450rp",
+    "productNameAr": "شاشة سمارت 58 بوصة",
+    "brandAr": "توشيبا",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toshiba-58m450rp.webp",
+    "variants": [
+      {
+        "variantId": "toshiba-58m450rp",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "58M450RP، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "toshiba-55c350rp",
+    "productNameAr": "شاشة سمارت 55 بوصة",
+    "brandAr": "توشيبا",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toshiba-55c350rp.webp",
+    "variants": [
+      {
+        "variantId": "toshiba-55c350rp",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "55C350RP، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "sary-tvl50a5000us",
+    "productNameAr": "شاشة سمارت 50 بوصة بدون إطار",
+    "brandAr": "ساري",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sary-tvl50a5000us.webp",
+    "variants": [
+      {
+        "variantId": "sary-tvl50a5000us",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "SA-TVL50A5000US"
+      }
+    ]
+  },
+  {
+    "productId": "skyline-55wos",
+    "productNameAr": "شاشة سمارت 55 بوصة بدون إطار",
+    "brandAr": "سكاي لاين",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/skyline-55wos.webp",
+    "variants": [
+      {
+        "variantId": "skyline-55wos",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "SKY-55WOS، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-50nu830b6la",
+    "productNameAr": "شاشة سمارت 50 بوصة",
+    "brandAr": "إل جي",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-50nu830b6la.webp",
+    "variants": [
+      {
+        "variantId": "lg-50nu830b6la",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "50NU830B6LA، نانو 4K، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-55ua3400e",
+    "productNameAr": "شاشة 55 بوصة",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-55ua3400e.webp",
+    "variants": [
+      {
+        "variantId": "tornado-55ua3400e",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "55UA3400E"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-50us4600e",
+    "productNameAr": "شاشة 50 بوصة",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-50us4600e.webp",
+    "variants": [
+      {
+        "variantId": "tornado-50us4600e",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "50US4600E"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-58us4600e",
+    "productNameAr": "شاشة 58 بوصة",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-58us4600e.webp",
+    "variants": [
+      {
+        "variantId": "tornado-58us4600e",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "58US4600E، دقة 4K"
+      }
+    ]
+  },
+  {
+    "productId": "toshiba-43v35rp",
+    "productNameAr": "شاشة سمارت 43 بوصة",
+    "brandAr": "توشيبا",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toshiba-43v35rp.webp",
+    "variants": [
+      {
+        "variantId": "toshiba-43v35rp",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "43V35RP، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "samsung-ua43f6000f",
+    "productNameAr": "شاشة سمارت 43 بوصة",
+    "brandAr": "سامسونج",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/samsung-ua43f6000f.webp",
+    "variants": [
+      {
+        "variantId": "samsung-ua43f6000f",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "UA43F6000F، فل HD، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-43nu850b6la",
+    "productNameAr": "شاشة سمارت 43 بوصة",
+    "brandAr": "إل جي",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-43nu850b6la.webp",
+    "variants": [
+      {
+        "variantId": "lg-43nu850b6la",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "43NU850B6LA، نانو 4K، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "lg-43lm6370pva",
+    "productNameAr": "شاشة سمارت 43 بوصة",
+    "brandAr": "إل جي",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lg-43lm6370pva.webp",
+    "variants": [
+      {
+        "variantId": "lg-43lm6370pva",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "43LM6370PVA، فل HD"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-43ec3300e",
+    "productNameAr": "شاشة 43 بوصة",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-43ec3300e.webp",
+    "variants": [
+      {
+        "variantId": "tornado-43ec3300e",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "43EC3300E، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "tcl-43s5k",
+    "productNameAr": "شاشة سمارت 43 بوصة",
+    "brandAr": "تي سي إل",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tcl-43s5k.webp",
+    "variants": [
+      {
+        "variantId": "tcl-43s5k",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "43S5K، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "skyline-43nf01",
+    "productNameAr": "شاشة 43 بوصة",
+    "brandAr": "سكاي لاين",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/skyline-43nf01.webp",
+    "variants": [
+      {
+        "variantId": "skyline-43nf01",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "43NF01"
+      }
+    ]
+  },
+  {
+    "productId": "skyline-43sf01",
+    "productNameAr": "شاشة سمارت 43 بوصة",
+    "brandAr": "سكاي لاين",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/skyline-43sf01.webp",
+    "variants": [
+      {
+        "variantId": "skyline-43sf01",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "43SF01"
+      }
+    ]
+  },
+  {
+    "productId": "sary-tvl43a4000fs",
+    "productNameAr": "شاشة 43 بوصة",
+    "brandAr": "ساري",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sary-tvl43a4000fs.webp",
+    "variants": [
+      {
+        "variantId": "sary-tvl43a4000fs",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "SA-TVL43A4000FS"
+      }
+    ]
+  },
+  {
+    "productId": "toshiba-32v35rp",
+    "productNameAr": "شاشة سمارت 32 بوصة",
+    "brandAr": "توشيبا",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toshiba-32v35rp.webp",
+    "variants": [
+      {
+        "variantId": "toshiba-32v35rp",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "32V35RP، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-32ea6500",
+    "productNameAr": "شاشة سمارت 32 بوصة بدون إطار",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-32ea6500.webp",
+    "variants": [
+      {
+        "variantId": "tornado-32ea6500",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "32EA6500، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "tornado-32ec3300e",
+    "productNameAr": "شاشة 32 بوصة",
+    "brandAr": "تورنيدو",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tornado-32ec3300e.webp",
+    "variants": [
+      {
+        "variantId": "tornado-32ec3300e",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "32EC3300E، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "hisense-32a4q",
+    "productNameAr": "شاشة سمارت 32 بوصة بدون إطار",
+    "brandAr": "هايسنس",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hisense-32a4q.webp",
+    "variants": [
+      {
+        "variantId": "hisense-32a4q",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "32A4Q، ريسيفر داخلي"
+      }
+    ]
+  },
+  {
+    "productId": "skyline-32-22a",
+    "productNameAr": "شاشة 32 بوصة",
+    "brandAr": "سكاي لاين",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/skyline-32-22a.webp",
+    "variants": [
+      {
+        "variantId": "skyline-32-22a",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "32-22A"
+      }
+    ]
+  },
+  {
+    "productId": "sary-tvl32x4000hr",
+    "productNameAr": "شاشة 32 بوصة بدون إطار",
+    "brandAr": "ساري",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sary-tvl32x4000hr.webp",
+    "variants": [
+      {
+        "variantId": "sary-tvl32x4000hr",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "SA-TVL32X4000HR"
+      }
+    ]
+  },
+  {
+    "productId": "skyline-32-22s",
+    "productNameAr": "شاشة سمارت 32 بوصة",
+    "brandAr": "سكاي لاين",
+    "categoryId": "cat_tv&audio",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/skyline-32-22s.webp",
+    "variants": [
+      {
+        "variantId": "skyline-32-22s",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "32-22S"
       }
     ]
   },
