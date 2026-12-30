@@ -2437,6 +2437,211 @@
     ]
   },
   {
+    "productId": "green-tilapia-fat-kg",
+    "productNameAr": "سمك أخضر سمين",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Coptodon_zillii_125127576_%28cropped%29.jpg/500px-Coptodon_zillii_125127576_%28cropped%29.jpg",
+    "variants": [
+      {
+        "variantId": "green-tilapia-fat-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "السعر شامل الشوي"
+      }
+    ]
+  },
+  {
+    "productId": "tilapia-small-kg",
+    "productNameAr": "سمك بلطي",
+    "optionAr": "صغير",
+    "optionOrder": 1,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Oreochromis-niloticus-Nairobi.JPG/500px-Oreochromis-niloticus-Nairobi.JPG",
+    "variants": [
+      {
+        "variantId": "tilapia-small-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "السعر شامل الشوي"
+      }
+    ]
+  },
+  {
+    "productId": "tilapia-medium-kg",
+    "productNameAr": "سمك بلطي",
+    "optionAr": "وسط",
+    "optionOrder": 2,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Oreochromis-niloticus-Nairobi.JPG/500px-Oreochromis-niloticus-Nairobi.JPG",
+    "variants": [
+      {
+        "variantId": "tilapia-medium-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "السعر شامل الشوي"
+      }
+    ]
+  },
+  {
+    "productId": "tilapia-large-kg",
+    "productNameAr": "سمك بلطي",
+    "optionAr": "كبير",
+    "optionOrder": 3,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Oreochromis-niloticus-Nairobi.JPG/500px-Oreochromis-niloticus-Nairobi.JPG",
+    "variants": [
+      {
+        "variantId": "tilapia-large-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "السعر شامل الشوي"
+      }
+    ]
+  },
+  {
+    "productId": "tobar-mullet-small-kg",
+    "productNameAr": "سمك طوبار",
+    "optionAr": "صغير",
+    "optionOrder": 1,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Liza_ramada_Egypt.jpg/500px-Liza_ramada_Egypt.jpg",
+    "variants": [
+      {
+        "variantId": "tobar-mullet-small-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "tobar-mullet-medium-kg",
+    "productNameAr": "سمك طوبار",
+    "optionAr": "وسط",
+    "optionOrder": 2,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Liza_ramada_Egypt.jpg/500px-Liza_ramada_Egypt.jpg",
+    "variants": [
+      {
+        "variantId": "tobar-mullet-medium-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "tobar-mullet-with-roe-kg",
+    "productNameAr": "سمك طوبار",
+    "optionAr": "مبطرخ",
+    "optionOrder": 3,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Liza_ramada_Egypt.jpg/500px-Liza_ramada_Egypt.jpg",
+    "variants": [
+      {
+        "variantId": "tobar-mullet-with-roe-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "balady-shrimp-small-kg",
+    "productNameAr": "جمبري بلدي",
+    "optionAr": "صغير",
+    "optionOrder": 1,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/White_prawn_%28Litopenaeus_vannamei%29.jpg/500px-White_prawn_%28Litopenaeus_vannamei%29.jpg",
+    "variants": [
+      {
+        "variantId": "balady-shrimp-small-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "balady-shrimp-medium-kg",
+    "productNameAr": "جمبري بلدي",
+    "optionAr": "وسط",
+    "optionOrder": 2,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/White_prawn_%28Litopenaeus_vannamei%29.jpg/500px-White_prawn_%28Litopenaeus_vannamei%29.jpg",
+    "variants": [
+      {
+        "variantId": "balady-shrimp-medium-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "balady-shrimp-large-kg",
+    "productNameAr": "جمبري بلدي",
+    "optionAr": "كبير",
+    "optionOrder": 3,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/White_prawn_%28Litopenaeus_vannamei%29.jpg/500px-White_prawn_%28Litopenaeus_vannamei%29.jpg",
+    "variants": [
+      {
+        "variantId": "balady-shrimp-large-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "balady-shrimp-jumbo-kg",
+    "productNameAr": "جمبري بلدي",
+    "optionAr": "جامبو",
+    "optionOrder": 4,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/White_prawn_%28Litopenaeus_vannamei%29.jpg/500px-White_prawn_%28Litopenaeus_vannamei%29.jpg",
+    "variants": [
+      {
+        "variantId": "balady-shrimp-jumbo-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "soheily-fish-kg",
+    "productNameAr": "سمك سهيلي",
+    "categoryId": "cat_freshfish",
+    "variants": [
+      {
+        "variantId": "soheily-fish-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "eel-hanshan-kg",
+    "productNameAr": "حنشان",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Anguilla_anguilla_on_grass.jpg/500px-Anguilla_anguilla_on_grass.jpg",
+    "variants": [
+      {
+        "variantId": "eel-hanshan-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "balady-seabream-large-kg",
+    "productNameAr": "سمك دنيس بلدي كبير",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Doraden.jpg/500px-Doraden.jpg",
+    "variants": [
+      {
+        "variantId": "balady-seabream-large-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
     "productId": "Avocado-wafra-32588",
     "productNameAr": "افوكادو",
     "productNameEn": "Avocado",
@@ -4262,7 +4467,7 @@
   },
   {
     "productId": "Grined Boneless Chicken Breast",
-    "productNameAr": "صدور دجاج مخلية",
+    "productNameAr": "صدور دجاج مفرومة",
     "productNameEn": "Grined Boneless Chicken Breast",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.salla.sa/YGvvq/1f042482-a317-4afe-8a87-f530658cc451-1000x1000-ceR8FlcABrKrBNyEqk83QEPH42KJAZd6g6lfoTsR.jpg",
@@ -4523,6 +4728,93 @@
         "packageSize": 1,
         "unit": "كيلو",
         "unitEn": "Kg"
+      }
+    ]
+  },
+  {
+    "productId": "mock-pigeon-chicken-kg",
+    "productNameAr": "حمام كداب",
+    "categoryId": "cat_freshpoultary",
+    "variants": [
+      {
+        "variantId": "mock-pigeon-chicken-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "chicken-breast-bone-in-with-wing-neck-kg",
+    "productNameAr": "صدور دجاج بالجناح والرقبة",
+    "categoryId": "cat_freshpoultary",
+    "variants": [
+      {
+        "variantId": "chicken-breast-bone-in-with-wing-neck-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "chicken-thigh-without-drumstick-kg",
+    "productNameAr": "فخدة دجاج بدون دبوس",
+    "categoryId": "cat_freshpoultary",
+    "variants": [
+      {
+        "variantId": "chicken-thigh-without-drumstick-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "وردة"
+      }
+    ]
+  },
+  {
+    "productId": "chicken-liver-gizzards-mix-kg",
+    "productNameAr": "كبد وقوانص دجاج",
+    "categoryId": "cat_freshpoultary",
+    "variants": [
+      {
+        "variantId": "chicken-liver-gizzards-mix-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "chicken-carcass-with-wing-kg",
+    "productNameAr": "هيكل دجاج بالجناح",
+    "categoryId": "cat_freshpoultary",
+    "variants": [
+      {
+        "variantId": "chicken-carcass-with-wing-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "zaghalel-pigeon-pair",
+    "productNameAr": "حمام",
+    "brandAr": "زغاليل",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://cdn.salla.sa/NNKNq/7ZmMQzp3mksZETAnlYcFmFDoqe9UvdOVb6dgqbZW.png",
+    "variants": [
+      {
+        "variantId": "zaghalel-pigeon-pair",
+        "packageSize": 1,
+        "unit": "الجوز"
+      }
+    ]
+  },
+  {
+    "productId": "semman-omahat",
+    "productNameAr": "سمان",
+    "brandAr": "أمهات",
+    "categoryId": "cat_freshpoultary",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOu6eL3EmAmNfaXIgfbpdhMlQc_7rPL7-holo8S7Q9XvktzhCvn1DRlUY&s=10",
+    "variants": [
+      {
+        "variantId": "semman-omahat"
       }
     ]
   },
@@ -5866,6 +6158,19 @@
     ]
   },
   {
+    "productId": "minced-chicken-breast-thigh-frozen-kg",
+    "productNameAr": "مفروم دجاج بانيه وشيش",
+    "categoryId": "cat_frozenchicken",
+    "variants": [
+      {
+        "variantId": "minced-chicken-breast-thigh-frozen-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "مجمد"
+      }
+    ]
+  },
+  {
     "productId": "kofta rich 850 gm",
     "productNameAr": "كفتة",
     "brandAr": "ريتش",
@@ -5961,6 +6266,45 @@
         "variantId": "koki-beef-kofta-900g",
         "packageSize": 900,
         "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "brazilian-minced-beef-frozen-kg",
+    "productNameAr": "لحم مفروم برازيلي",
+    "categoryId": "cat_frozenmeat",
+    "variants": [
+      {
+        "variantId": "brazilian-minced-beef-frozen-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "مجمد، بدون إضافات"
+      }
+    ]
+  },
+  {
+    "productId": "brazilian-beef-liver-frozen-kg",
+    "productNameAr": "كبدة بقري برازيلي",
+    "categoryId": "cat_frozenmeat",
+    "variants": [
+      {
+        "variantId": "brazilian-beef-liver-frozen-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "مجمدة"
+      }
+    ]
+  },
+  {
+    "productId": "brazilian-beef-fillet-frozen-kg",
+    "productNameAr": "عرق فلتو برازيلي",
+    "categoryId": "cat_frozenmeat",
+    "variants": [
+      {
+        "variantId": "brazilian-beef-fillet-frozen-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "مجمد"
       }
     ]
   },
@@ -8739,6 +9083,7 @@
     "productNameAr": "شوكولاتة روشيه",
     "brandAr": "فيريرو",
     "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ferrero-rocher-24pcs-300g.webp",
     "variants": [
       {
         "variantId": "ferrero-rocher-24pcs-300g",
@@ -8753,6 +9098,7 @@
     "productNameAr": "شوكولاتة روشيه",
     "brandAr": "فيريرو",
     "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ferrero-rocher-8pcs-100g.webp",
     "variants": [
       {
         "variantId": "ferrero-rocher-8pcs-100g",
@@ -8780,6 +9126,7 @@
     "productNameAr": "شوكولاتة روشيه",
     "brandAr": "فيريرو",
     "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ferrero-rocher-16pcs-200g.webp",
     "variants": [
       {
         "variantId": "ferrero-rocher-16pcs-200g",
@@ -8945,6 +9292,409 @@
         "packageSize": 1,
         "unit": "عبوة",
         "attributesAr": "فلفل حلو / ليمون وتوابل"
+      }
+    ]
+  },
+  {
+    "productId": "freska-choco-square-8packs",
+    "productNameAr": "ويفر سكوير مغطى بالشوكولاتة",
+    "brandAr": "فريسكا",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/freska-choco-square-8packs.webp",
+    "variants": [
+      {
+        "variantId": "freska-choco-square-8packs",
+        "packageSize": 8,
+        "unit": "عبوة",
+        "attributesAr": "كريمة البندق"
+      }
+    ]
+  },
+  {
+    "productId": "freska-choco-bar-minis-21pcs",
+    "productNameAr": "ويفر شوكو بار ميني",
+    "brandAr": "فريسكا",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/freska-choco-bar-minis-21pcs.webp",
+    "variants": [
+      {
+        "variantId": "freska-choco-bar-minis-21pcs",
+        "packageSize": 21,
+        "unit": "قطعة",
+        "attributesAr": "شوكولاتة"
+      }
+    ]
+  },
+  {
+    "productId": "freska-choco-bar-12packs",
+    "productNameAr": "ويفر شوكو بار",
+    "brandAr": "فريسكا",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/freska-choco-bar-12packs.webp",
+    "variants": [
+      {
+        "variantId": "freska-choco-bar-12packs",
+        "packageSize": 12,
+        "unit": "عبوة",
+        "attributesAr": "مغطى بالشوكولاتة ومحشو كريمة"
+      }
+    ]
+  },
+  {
+    "productId": "oniro-cookies-2pcs",
+    "productNameAr": "كوكيز محشو",
+    "brandAr": "أونيرو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oniro-cookies-2pcs.webp",
+    "variants": [
+      {
+        "variantId": "oniro-cookies-2pcs",
+        "packageSize": 2,
+        "unit": "قطعة",
+        "attributesAr": "شوكولاتة / فانيليا"
+      }
+    ]
+  },
+  {
+    "productId": "bimbo-oat-stevia-10packs",
+    "productNameAr": "بسكويت شوفان ستيفيا",
+    "brandAr": "بيمبو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/bimbo-oat-stevia-10packs.webp",
+    "variants": [
+      {
+        "variantId": "bimbo-oat-stevia-10packs",
+        "packageSize": 10,
+        "unit": "عبوة",
+        "attributesAr": "كلاسيك / زبيب، بدون سكر مضاف"
+      }
+    ]
+  },
+  {
+    "productId": "corona-chocolate-bar",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "كورونا",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/corona-chocolate-bar.webp",
+    "variants": [
+      {
+        "variantId": "corona-chocolate-bar",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "كرسبي / دارك / حليب / دارك قهوة / لايت / اكسترا ميلك"
+      }
+    ]
+  },
+  {
+    "productId": "borio-filled-6x10",
+    "productNameAr": "بسكويت محشو",
+    "brandAr": "بوريو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/borio-filled-6x10.webp",
+    "variants": [
+      {
+        "variantId": "borio-filled-6x10",
+        "packageSize": 6,
+        "unit": "عبوة",
+        "attributesAr": "العبوة 10 قطع"
+      }
+    ]
+  },
+  {
+    "productId": "oreo-filled-9x80g",
+    "productNameAr": "بسكويت",
+    "brandAr": "أوريو",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oreo-filled-9x80g.webp",
+    "variants": [
+      {
+        "variantId": "oreo-filled-9x80g",
+        "packageSize": 720,
+        "unit": "جم",
+        "attributesAr": "شوكولاتة / فانيليا، 9 عبوات، العبوة 80 جم"
+      }
+    ]
+  },
+  {
+    "productId": "bounty-miniatures-150g",
+    "productNameAr": "شوكولاتة ميني",
+    "brandAr": "باونتي",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/bounty-miniatures-150g.webp",
+    "variants": [
+      {
+        "variantId": "bounty-miniatures-150g",
+        "packageSize": 150,
+        "unit": "جم",
+        "attributesAr": "كيس"
+      }
+    ]
+  },
+  {
+    "productId": "mars-miniatures-150g",
+    "productNameAr": "شوكولاتة ميني",
+    "brandAr": "مارس",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mars-miniatures-150g.webp",
+    "variants": [
+      {
+        "variantId": "mars-miniatures-150g",
+        "packageSize": 150,
+        "unit": "جم",
+        "attributesAr": "كيس"
+      }
+    ]
+  },
+  {
+    "productId": "snickers-miniatures-150g",
+    "productNameAr": "شوكولاتة ميني",
+    "brandAr": "سنيكرز",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/snickers-miniatures-150g.webp",
+    "variants": [
+      {
+        "variantId": "snickers-miniatures-150g",
+        "packageSize": 150,
+        "unit": "جم",
+        "attributesAr": "كيس"
+      }
+    ]
+  },
+  {
+    "productId": "twix-miniatures-150g",
+    "productNameAr": "شوكولاتة ميني",
+    "brandAr": "تويكس",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/twix-miniatures-150g.webp",
+    "variants": [
+      {
+        "variantId": "twix-miniatures-150g",
+        "packageSize": 150,
+        "unit": "جم",
+        "attributesAr": "كيس"
+      }
+    ]
+  },
+  {
+    "productId": "galaxy-minis-162-5g",
+    "productNameAr": "شوكولاتة ميني",
+    "brandAr": "جلاكسي",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/galaxy-minis-162-5g.webp",
+    "variants": [
+      {
+        "variantId": "galaxy-minis-162-5g",
+        "packageSize": 162.5,
+        "unit": "جم",
+        "attributesAr": "حليب / بندق، 13 قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "galaxy-smooth-milk-56g",
+    "productNameAr": "شوكولاتة",
+    "brandAr": "جلاكسي",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/galaxy-smooth-milk-56g.webp",
+    "variants": [
+      {
+        "variantId": "galaxy-smooth-milk-56g",
+        "packageSize": 56,
+        "unit": "جم",
+        "attributesAr": "حليب"
+      }
+    ]
+  },
+  {
+    "productId": "today-souffle-6pcs",
+    "productNameAr": "كيك سوفليه",
+    "brandAr": "توداي",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/today-souffle-6pcs.webp",
+    "variants": [
+      {
+        "variantId": "today-souffle-6pcs",
+        "packageSize": 6,
+        "unit": "قطعة",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "toffix-toffee-200g",
+    "productNameAr": "طوفي",
+    "brandAr": "توفيكس",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/toffix-toffee-200g.webp",
+    "variants": [
+      {
+        "variantId": "toffix-toffee-200g",
+        "packageSize": 200,
+        "unit": "جم",
+        "attributesAr": "إكلير محشو كاكاو / محشو فاكهة"
+      }
+    ]
+  },
+  {
+    "productId": "ibon-fruity-bonbon-280g",
+    "productNameAr": "بونبوني",
+    "brandAr": "إيبون",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ibon-fruity-bonbon-280g.webp",
+    "variants": [
+      {
+        "variantId": "ibon-fruity-bonbon-280g",
+        "packageSize": 280,
+        "unit": "جم",
+        "attributesAr": "فواكه"
+      }
+    ]
+  },
+  {
+    "productId": "mcvities-joy-6packs",
+    "productNameAr": "بسكويت جوي",
+    "brandAr": "مكفيتيز",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mcvities-joy-6packs.webp",
+    "variants": [
+      {
+        "variantId": "mcvities-joy-6packs",
+        "packageSize": 6,
+        "unit": "عبوة",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "mcvities-hobnobs-minis-9packs",
+    "productNameAr": "بسكويت شوفان ذهبي ميني",
+    "brandAr": "مكفيتيز",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mcvities-hobnobs-minis-9packs.webp",
+    "variants": [
+      {
+        "variantId": "mcvities-hobnobs-minis-9packs",
+        "packageSize": 9,
+        "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "kitkat-4finger-4pack",
+    "productNameAr": "شوكولاتة 4 أصابع",
+    "brandAr": "كيت كات",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kitkat-4finger-4pack.webp",
+    "variants": [
+      {
+        "variantId": "kitkat-4finger-4pack",
+        "packageSize": 4,
+        "unit": "قطعة",
+        "attributesAr": "شرنك 4 قطع"
+      }
+    ]
+  },
+  {
+    "productId": "kitkat-miniatures-94-5g",
+    "productNameAr": "شوكولاتة ميني",
+    "brandAr": "كيت كات",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kitkat-miniatures-94-5g.webp",
+    "variants": [
+      {
+        "variantId": "kitkat-miniatures-94-5g",
+        "packageSize": 94.5,
+        "unit": "جم",
+        "attributesAr": "9 قطع"
+      }
+    ]
+  },
+  {
+    "productId": "kitkat-chunky-41g",
+    "productNameAr": "شوكولاتة تشانكي",
+    "brandAr": "كيت كات",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kitkat-chunky-41g.webp",
+    "variants": [
+      {
+        "variantId": "kitkat-chunky-41g",
+        "packageSize": 41,
+        "unit": "جم",
+        "attributesAr": "مانجو / فراولة"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-maamoul-chocolate-12pcs",
+    "productNameAr": "معمول بالشوكولاتة",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-maamoul-chocolate-12pcs.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-maamoul-chocolate-12pcs",
+        "packageSize": 12,
+        "unit": "قطعة",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-maamoul-medjool-12pcs",
+    "productNameAr": "معمول بعجوة المجدول",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-maamoul-medjool-12pcs.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-maamoul-medjool-12pcs",
+        "packageSize": 12,
+        "unit": "قطعة",
+        "attributesAr": "سادة / قرفة"
+      }
+    ]
+  },
+  {
+    "productId": "abu-auf-date-biscuit-12packs",
+    "productNameAr": "بسكويت محشو تمر",
+    "brandAr": "أبو عوف",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-auf-date-biscuit-12packs.webp",
+    "variants": [
+      {
+        "variantId": "abu-auf-date-biscuit-12packs",
+        "packageSize": 12,
+        "unit": "عبوة",
+        "attributesAr": "العبوة 4 قطع"
+      }
+    ]
+  },
+  {
+    "productId": "benson-marshmallow-60g",
+    "productNameAr": "مارشميلو",
+    "brandAr": "بينسون",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/benson-marshmallow-60g.webp",
+    "variants": [
+      {
+        "variantId": "benson-marshmallow-60g",
+        "packageSize": 60,
+        "unit": "جم",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "besty-plain-biscuit-9packs",
+    "productNameAr": "بسكويت سادة",
+    "brandAr": "بيستي",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/besty-plain-biscuit-9packs.webp",
+    "variants": [
+      {
+        "variantId": "besty-plain-biscuit-9packs",
+        "packageSize": 9,
+        "unit": "عبوة"
       }
     ]
   },

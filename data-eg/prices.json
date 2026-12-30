@@ -1,5 +1,390 @@
 [
   {
+    "priceId": "fathallahmarket-freska-choco-square-8packs",
+    "variantId": "freska-choco-square-8packs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 12900,
+    "regularPricePiastres": 14400,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-freska-choco-bar-minis-21pcs",
+    "variantId": "freska-choco-bar-minis-21pcs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 4000,
+    "regularPricePiastres": 5000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-freska-choco-bar-12packs",
+    "variantId": "freska-choco-bar-12packs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 9500,
+    "regularPricePiastres": 11100,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-oniro-cookies-2pcs",
+    "variantId": "oniro-cookies-2pcs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 800,
+    "regularPricePiastres": 1000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-bimbo-oat-stevia-10packs",
+    "variantId": "bimbo-oat-stevia-10packs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 6900,
+    "regularPricePiastres": 9500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-corona-chocolate-bar",
+    "variantId": "corona-chocolate-bar",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 1850,
+    "regularPricePiastres": 2400,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-borio-filled-6x10",
+    "variantId": "borio-filled-6x10",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 3500,
+    "regularPricePiastres": 5300,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-oreo-filled-9x80g",
+    "variantId": "oreo-filled-9x80g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 8000,
+    "regularPricePiastres": 12000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-bounty-miniatures-150g",
+    "variantId": "bounty-miniatures-150g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 12500,
+    "regularPricePiastres": 22500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-mars-miniatures-150g",
+    "variantId": "mars-miniatures-150g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 12500,
+    "regularPricePiastres": 22500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-snickers-miniatures-150g",
+    "variantId": "snickers-miniatures-150g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 12500,
+    "regularPricePiastres": 22500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-twix-miniatures-150g",
+    "variantId": "twix-miniatures-150g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 12500,
+    "regularPricePiastres": 22500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-galaxy-minis-162-5g",
+    "variantId": "galaxy-minis-162-5g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 14000,
+    "regularPricePiastres": 25000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-galaxy-smooth-milk-56g",
+    "variantId": "galaxy-smooth-milk-56g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 4500,
+    "regularPricePiastres": 7200,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-today-souffle-6pcs",
+    "variantId": "today-souffle-6pcs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 6500,
+    "regularPricePiastres": 8500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-toffix-toffee-200g",
+    "variantId": "toffix-toffee-200g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 2800,
+    "regularPricePiastres": 3950,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-ibon-fruity-bonbon-280g",
+    "variantId": "ibon-fruity-bonbon-280g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 4700,
+    "regularPricePiastres": 6600,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-mcvities-joy-6packs",
+    "variantId": "mcvities-joy-6packs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 4500,
+    "regularPricePiastres": 5700,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-mcvities-hobnobs-minis-9packs",
+    "variantId": "mcvities-hobnobs-minis-9packs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 6000,
+    "regularPricePiastres": 8500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-kitkat-4finger-4pack",
+    "variantId": "kitkat-4finger-4pack",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 8900,
+    "regularPricePiastres": 12700,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-kitkat-miniatures-94-5g",
+    "variantId": "kitkat-miniatures-94-5g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 11500,
+    "regularPricePiastres": 16000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-kitkat-chunky-41g",
+    "variantId": "kitkat-chunky-41g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 3500,
+    "regularPricePiastres": 4550,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-abu-auf-maamoul-chocolate-12pcs",
+    "variantId": "abu-auf-maamoul-chocolate-12pcs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 7000,
+    "regularPricePiastres": 11600,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-abu-auf-maamoul-medjool-12pcs",
+    "variantId": "abu-auf-maamoul-medjool-12pcs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 5900,
+    "regularPricePiastres": 10000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-abu-auf-date-biscuit-12packs",
+    "variantId": "abu-auf-date-biscuit-12packs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 6200,
+    "regularPricePiastres": 9800,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-benson-marshmallow-60g",
+    "variantId": "benson-marshmallow-60g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 1900,
+    "regularPricePiastres": 3500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-besty-plain-biscuit-9packs",
+    "variantId": "besty-plain-biscuit-9packs",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 4500,
+    "regularPricePiastres": 5500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-cadbury-dairy-milk-nuts-160g",
+    "variantId": "cadbury-dairy-milk-nuts-160g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 11000,
+    "regularPricePiastres": 15900,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-cadbury-minis-156g",
+    "variantId": "cadbury-minis-156g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 12000,
+    "regularPricePiastres": 19900,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-cadbury-fingers-124g",
+    "variantId": "cadbury-fingers-124g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 6500,
+    "regularPricePiastres": 9000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-celebrations-340g",
+    "variantId": "celebrations-340g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 31000,
+    "regularPricePiastres": 43000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-celebrations-550g",
+    "variantId": "celebrations-550g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 62000,
+    "regularPricePiastres": 85000,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-ferrero-rocher-8pcs-100g",
+    "variantId": "ferrero-rocher-8pcs-100g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 20450,
+    "regularPricePiastres": 22800,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-ferrero-rocher-16pcs-200g",
+    "variantId": "ferrero-rocher-16pcs-200g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 35750,
+    "regularPricePiastres": 39500,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
+    "priceId": "fathallahmarket-ferrero-rocher-24pcs-300g",
+    "variantId": "ferrero-rocher-24pcs-300g",
+    "storeId": "fathallahmarket",
+    "pricePiastres": 60500,
+    "regularPricePiastres": 66900,
+    "priceType": "weekly_offer",
+    "observationDate": "2026-12-26",
+    "validUntil": "2027-01-04",
+    "sourceAr": "مجلة مهرجان السعادة - فتح الله ماركت من 26 ديسمبر حتى 4 يناير"
+  },
+  {
     "priceId": "kazyonmarket-pepsi-400ml",
     "variantId": "pepsi-400ml",
     "storeId": "kazyonmarket",
@@ -3748,6 +4133,134 @@
     "sourceAr": "مجلة عروض زهران ماركت من 24 ديسمبر حتى 9 يناير أو حتى نفاذ الكمية"
   },
   {
+    "priceId": "elsehrawyfish-newdamietta - green-tilapia-fat-kg",
+    "variantId": "green-tilapia-fat-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 17000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - tilapia-small-kg",
+    "variantId": "tilapia-small-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 9000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - tilapia-medium-kg",
+    "variantId": "tilapia-medium-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 10500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - tilapia-large-kg",
+    "variantId": "tilapia-large-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 12000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - tobar-mullet-small-kg",
+    "variantId": "tobar-mullet-small-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 13500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - tobar-mullet-medium-kg",
+    "variantId": "tobar-mullet-medium-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 17000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - tobar-mullet-with-roe-kg",
+    "variantId": "tobar-mullet-with-roe-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 26000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - balady-shrimp-small-kg",
+    "variantId": "balady-shrimp-small-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 50000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - balady-shrimp-medium-kg",
+    "variantId": "balady-shrimp-medium-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 58000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - balady-shrimp-large-kg",
+    "variantId": "balady-shrimp-large-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 60000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - balady-shrimp-jumbo-kg",
+    "variantId": "balady-shrimp-jumbo-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 100000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - soheily-fish-kg",
+    "variantId": "soheily-fish-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 43000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - eel-hanshan-kg",
+    "variantId": "eel-hanshan-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 55000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
+    "priceId": "elsehrawyfish-newdamietta - balady-seabream-large-kg",
+    "variantId": "balady-seabream-large-kg",
+    "storeId": "elsehrawyfish-newdamietta",
+    "pricePiastres": 35000,
+    "regularPricePiastres": 48000,
+    "priceType": "daily_offer",
+    "observationDate": "2026-12-30",
+    "validUntil": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+  },
+  {
     "priceId": "abubakr-herbspice-newdamietta-derhem-qamar-eldin-roll-400g",
     "variantId": "derhem-qamar-eldin-roll-400g",
     "storeId": "abubakr-herbspice-newdamietta",
@@ -4681,6 +5194,366 @@
     "observationDate": "2026-12-29",
     "validUntil": "2027-01-05",
     "sourceAr": "صور عروض عطارة أبو بكر، سارية حتى 5 يناير"
+  },
+  {
+    "priceId": "eletewi - white-fresh-chicken",
+    "variantId": "white-fresh-chicken",
+    "storeId": "eletewi",
+    "pricePiastres": 8300,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - red-fresh-chicken",
+    "variantId": "red-fresh-chicken",
+    "storeId": "eletewi",
+    "pricePiastres": 12000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - home-raised chicken",
+    "variantId": "home-raised chicken",
+    "storeId": "eletewi",
+    "pricePiastres": 15000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - balady shamourt rabbits",
+    "variantId": "balady shamourt rabbits",
+    "storeId": "eletewi",
+    "pricePiastres": 17000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - morgan ducks",
+    "variantId": "morgan ducks",
+    "storeId": "eletewi",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - balady roumy roaster",
+    "variantId": "balady roumy roaster",
+    "storeId": "eletewi",
+    "pricePiastres": 17500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - bashayer semman",
+    "variantId": "bashayer semman",
+    "storeId": "eletewi",
+    "pricePiastres": 20000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - moled duck",
+    "variantId": "moled duck",
+    "storeId": "eletewi",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Chicken Breast Fillet",
+    "variantId": "Chicken Breast Fillet",
+    "storeId": "eletewi",
+    "pricePiastres": 23000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Chicken Breast Bone In",
+    "variantId": "Chicken Breast Bone In",
+    "storeId": "eletewi",
+    "pricePiastres": 17000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Chicken Wings",
+    "variantId": "Chicken Wings",
+    "storeId": "eletewi",
+    "pricePiastres": 7000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Boneless Chicken Legs",
+    "variantId": "Boneless Chicken Legs",
+    "storeId": "eletewi",
+    "pricePiastres": 20000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Chicken Legs",
+    "variantId": "Chicken Legs",
+    "storeId": "eletewi",
+    "pricePiastres": 11500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Chicken Drumstick",
+    "variantId": "Chicken Drumstick",
+    "storeId": "eletewi",
+    "pricePiastres": 15000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - mock-pigeon-chicken-kg",
+    "variantId": "mock-pigeon-chicken-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 20000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Chicken Liver",
+    "variantId": "Chicken Liver",
+    "storeId": "eletewi",
+    "pricePiastres": 14000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Grined Boneless Chicken Breast",
+    "variantId": "Grined Boneless Chicken Breast",
+    "storeId": "eletewi",
+    "pricePiastres": 25000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - Grined Boneless Chicken Legs",
+    "variantId": "Grined Boneless Chicken Legs",
+    "storeId": "eletewi",
+    "pricePiastres": 21000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - chicken-breast-bone-in-with-wing-neck-kg",
+    "variantId": "chicken-breast-bone-in-with-wing-neck-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - chicken-thigh-without-drumstick-kg",
+    "variantId": "chicken-thigh-without-drumstick-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 10000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - chicken-liver-gizzards-mix-kg",
+    "variantId": "chicken-liver-gizzards-mix-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 14000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - chicken-carcass-with-wing-kg",
+    "variantId": "chicken-carcass-with-wing-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 5000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - zaghalel-pigeon-pair",
+    "variantId": "zaghalel-pigeon-pair",
+    "storeId": "eletewi",
+    "pricePiastres": 25000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - semman-omahat",
+    "variantId": "semman-omahat",
+    "storeId": "eletewi",
+    "pricePiastres": 23000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - brazilian-minced-beef-frozen-kg",
+    "variantId": "brazilian-minced-beef-frozen-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 40000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - brazilian-beef-liver-frozen-kg",
+    "variantId": "brazilian-beef-liver-frozen-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 27000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - brazilian-beef-fillet-frozen-kg",
+    "variantId": "brazilian-beef-fillet-frozen-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 42000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "eletewi - minced-chicken-breast-thigh-frozen-kg",
+    "variantId": "minced-chicken-breast-thigh-frozen-kg",
+    "storeId": "eletewi",
+    "pricePiastres": 23500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - white-fresh-chicken",
+    "variantId": "white-fresh-chicken",
+    "storeId": "farkhahanem",
+    "pricePiastres": 8600,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - red-fresh-chicken",
+    "variantId": "red-fresh-chicken",
+    "storeId": "farkhahanem",
+    "pricePiastres": 11500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - home-raised chicken",
+    "variantId": "home-raised chicken",
+    "storeId": "farkhahanem",
+    "pricePiastres": 14500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - Chicken Breast Bone In",
+    "variantId": "Chicken Breast Bone In",
+    "storeId": "farkhahanem",
+    "pricePiastres": 17000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - Chicken Breast Fillet",
+    "variantId": "Chicken Breast Fillet",
+    "storeId": "farkhahanem",
+    "pricePiastres": 23000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - Chicken Legs",
+    "variantId": "Chicken Legs",
+    "storeId": "farkhahanem",
+    "pricePiastres": 10500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - Boneless Chicken Legs",
+    "variantId": "Boneless Chicken Legs",
+    "storeId": "farkhahanem",
+    "pricePiastres": 19000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - mock-pigeon-chicken-kg",
+    "variantId": "mock-pigeon-chicken-kg",
+    "storeId": "farkhahanem",
+    "pricePiastres": 17000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - Chicken Drumstick",
+    "variantId": "Chicken Drumstick",
+    "storeId": "farkhahanem",
+    "pricePiastres": 14000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - Chicken Wings",
+    "variantId": "Chicken Wings",
+    "storeId": "farkhahanem",
+    "pricePiastres": 6500,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - Chicken Liver",
+    "variantId": "Chicken Liver",
+    "storeId": "farkhahanem",
+    "pricePiastres": 11000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+  },
+  {
+    "priceId": "farkhahanem - Chicken Kidnies",
+    "variantId": "Chicken Kidnies",
+    "storeId": "farkhahanem",
+    "pricePiastres": 11000,
+    "priceType": "regular",
+    "observationDate": "2026-12-30",
+    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
   },
   {
     "priceId": "Set Al Sham - new damietta- Shawerma Sandwich Medium-Set Al Sham-cat_shawerma",
