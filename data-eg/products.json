@@ -719,6 +719,36 @@
     ]
   },
   {
+    "productId": "old-spice-spray-original-150ml",
+    "productNameAr": "سبراي مزيل عرق رجالي",
+    "brandAr": "أولد سبايس",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/old-spice-spray-original-150ml.webp",
+    "variants": [
+      {
+        "variantId": "old-spice-spray-original-150ml",
+        "packageSize": 150,
+        "unit": "مل",
+        "attributesAr": "أوريجينال"
+      }
+    ]
+  },
+  {
+    "productId": "old-spice-stick-deep-sea-50ml",
+    "productNameAr": "ستيك مزيل عرق رجالي",
+    "brandAr": "أولد سبايس",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/old-spice-stick-deep-sea-50ml.webp",
+    "variants": [
+      {
+        "variantId": "old-spice-stick-deep-sea-50ml",
+        "packageSize": 50,
+        "unit": "مل",
+        "attributesAr": "ديب سي"
+      }
+    ]
+  },
+  {
     "productId": "tide-automatic-gel-2-5kg",
     "productNameAr": "جل غسيل أوتوماتيك",
     "brandAr": "تايد",
@@ -1386,6 +1416,66 @@
         "packageSize": 6,
         "unit": "رول",
         "attributesAr": "5 رول + 1 هدية"
+      }
+    ]
+  },
+  {
+    "productId": "tide-automatic-gel-3-6kg",
+    "productNameAr": "جل غسيل أوتوماتيك",
+    "brandAr": "تايد",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tide-automatic-gel-3-6kg.webp",
+    "variants": [
+      {
+        "variantId": "tide-automatic-gel-3-6kg",
+        "packageSize": 3.6,
+        "unit": "كجم",
+        "attributesAr": "داوني / لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "tide-automatic-powder-8kg",
+    "productNameAr": "مسحوق غسيل أوتوماتيك",
+    "brandAr": "تايد",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tide-automatic-powder-8kg.webp",
+    "variants": [
+      {
+        "variantId": "tide-automatic-powder-8kg",
+        "packageSize": 8,
+        "unit": "كجم",
+        "attributesAr": "داوني / لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "ariel-gel-3-6kg",
+    "productNameAr": "جل غسيل",
+    "brandAr": "أريال",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ariel-gel-3-6kg.webp",
+    "variants": [
+      {
+        "variantId": "ariel-gel-3-6kg",
+        "packageSize": 3.6,
+        "unit": "كجم",
+        "attributesAr": "داوني / لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "ariel-automatic-powder-8kg",
+    "productNameAr": "مسحوق غسيل أوتوماتيك",
+    "brandAr": "أريال",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/ariel-automatic-powder-8kg.webp",
+    "variants": [
+      {
+        "variantId": "ariel-automatic-powder-8kg",
+        "packageSize": 8,
+        "unit": "كجم",
+        "attributesAr": "داوني / لافندر"
       }
     ]
   },
@@ -2404,6 +2494,178 @@
     ]
   },
   {
+    "productId": "pampers-premium-extra-care-size2-96",
+    "productNameAr": "حفاضات أطفال عناية مميزة إكسترا كير مقاس 2",
+    "brandAr": "بامبرز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pampers-premium-extra-care-size2-96.webp",
+    "variants": [
+      {
+        "variantId": "pampers-premium-extra-care-size2-96",
+        "packageSize": 96,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "pampers-premium-extra-care-size3-84",
+    "productNameAr": "حفاضات أطفال عناية مميزة إكسترا كير مقاس 3",
+    "brandAr": "بامبرز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pampers-premium-extra-care-size3-84.webp",
+    "variants": [
+      {
+        "variantId": "pampers-premium-extra-care-size3-84",
+        "packageSize": 84,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "pampers-premium-extra-care-size4-80",
+    "productNameAr": "حفاضات أطفال عناية مميزة إكسترا كير مقاس 4",
+    "brandAr": "بامبرز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pampers-premium-extra-care-size4-80.webp",
+    "variants": [
+      {
+        "variantId": "pampers-premium-extra-care-size4-80",
+        "packageSize": 80,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "pampers-premium-extra-care-size5-68",
+    "productNameAr": "حفاضات أطفال عناية مميزة إكسترا كير مقاس 5",
+    "brandAr": "بامبرز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pampers-premium-extra-care-size5-68.webp",
+    "variants": [
+      {
+        "variantId": "pampers-premium-extra-care-size5-68",
+        "packageSize": 68,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "pampers-premium-pants-size3-58",
+    "productNameAr": "حفاضات أطفال كيلوت بريميوم مقاس 3",
+    "brandAr": "بامبرز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pampers-premium-pants-size3-58.webp",
+    "variants": [
+      {
+        "variantId": "pampers-premium-pants-size3-58",
+        "packageSize": 58,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "pampers-premium-pants-size4-44",
+    "productNameAr": "حفاضات أطفال كيلوت بريميوم مقاس 4",
+    "brandAr": "بامبرز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pampers-premium-pants-size4-44.webp",
+    "variants": [
+      {
+        "variantId": "pampers-premium-pants-size4-44",
+        "packageSize": 44,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "pampers-premium-pants-size5-40",
+    "productNameAr": "حفاضات أطفال كيلوت بريميوم مقاس 5",
+    "brandAr": "بامبرز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pampers-premium-pants-size5-40.webp",
+    "variants": [
+      {
+        "variantId": "pampers-premium-pants-size5-40",
+        "packageSize": 40,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "pampers-premium-pants-size6-36",
+    "productNameAr": "حفاضات أطفال كيلوت بريميوم مقاس 6",
+    "brandAr": "بامبرز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pampers-premium-pants-size6-36.webp",
+    "variants": [
+      {
+        "variantId": "pampers-premium-pants-size6-36",
+        "packageSize": 36,
+        "unit": "حفاضة"
+      }
+    ]
+  },
+  {
+    "productId": "always-roxan-night-xlong-40",
+    "productNameAr": "فوط صحية روكسان ليلية طويلة جدًا",
+    "brandAr": "أولويز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/always-roxan-night-xlong-40.webp",
+    "variants": [
+      {
+        "variantId": "always-roxan-night-xlong-40",
+        "packageSize": 40,
+        "unit": "فوطة",
+        "attributesAr": "2 في 1 أحلام، سميكة"
+      }
+    ]
+  },
+  {
+    "productId": "always-roxan-long-44",
+    "productNameAr": "فوط صحية روكسان طويلة",
+    "brandAr": "أولويز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/always-roxan-long-44.webp",
+    "variants": [
+      {
+        "variantId": "always-roxan-long-44",
+        "packageSize": 44,
+        "unit": "فوطة",
+        "attributesAr": "2 في 1 نعومة الريش، سميكة"
+      }
+    ]
+  },
+  {
+    "productId": "always-new-protect-plus-long-44",
+    "productNameAr": "فوط صحية نيو بروتكت بلس طويلة",
+    "brandAr": "أولويز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/always-new-protect-plus-long-44.webp",
+    "variants": [
+      {
+        "variantId": "always-new-protect-plus-long-44",
+        "packageSize": 44,
+        "unit": "فوطة",
+        "attributesAr": "ماكسي ناعمة، سميكة"
+      }
+    ]
+  },
+  {
+    "productId": "always-new-protect-plus-xlong-40",
+    "productNameAr": "فوط صحية نيو بروتكت بلس طويلة جدًا",
+    "brandAr": "أولويز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/always-new-protect-plus-xlong-40.webp",
+    "variants": [
+      {
+        "variantId": "always-new-protect-plus-xlong-40",
+        "packageSize": 40,
+        "unit": "فوطة",
+        "attributesAr": "ماكسي ناعمة، سميكة"
+      }
+    ]
+  },
+  {
     "productId": "Farm Frites thin fries 1 kg",
     "productNameAr": "بطاطس مجمدة",
     "brandAr": "فارم فريتس",
@@ -2634,6 +2896,274 @@
     "variants": [
       {
         "variantId": "balady-seabream-large-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "tilapia-medium-raw-kg",
+    "productNameAr": "بلطي وسط",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tilapia-medium-raw-kg.webp",
+    "variants": [
+      {
+        "variantId": "tilapia-medium-raw-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "seabream-medium-kg",
+    "productNameAr": "دنيس وسط",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/seabream-medium-kg.webp",
+    "variants": [
+      {
+        "variantId": "seabream-medium-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "meagre-loot-kg",
+    "productNameAr": "لوت",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/meagre-loot-kg.webp",
+    "variants": [
+      {
+        "variantId": "meagre-loot-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "pandora-morgan-kg",
+    "productNameAr": "مرجان",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pandora-morgan-kg.webp",
+    "variants": [
+      {
+        "variantId": "pandora-morgan-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "female-crab-large-kg",
+    "productNameAr": "كابوريا نتي",
+    "optionAr": "كبير",
+    "optionOrder": 2,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/female-crab-large-kg.webp",
+    "variants": [
+      {
+        "variantId": "female-crab-large-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "female-crab-medium-kg",
+    "productNameAr": "كابوريا نتي",
+    "optionAr": "وسط",
+    "optionOrder": 1,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/female-crab-medium-kg.webp",
+    "variants": [
+      {
+        "variantId": "female-crab-medium-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "clams-gandofli-kg",
+    "productNameAr": "جندوفلي",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/clams-gandofli-kg.webp",
+    "variants": [
+      {
+        "variantId": "clams-gandofli-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "nile-perch-fillet-kg",
+    "productNameAr": "فيليه قشر بياض",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/nile-perch-fillet-kg.webp",
+    "variants": [
+      {
+        "variantId": "nile-perch-fillet-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "tilapia-fillet-kg",
+    "productNameAr": "فيليه بلطي",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tilapia-fillet-kg.webp",
+    "variants": [
+      {
+        "variantId": "tilapia-fillet-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "parrotfish-hareed-kg",
+    "productNameAr": "حريد",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/parrotfish-hareed-kg.webp",
+    "variants": [
+      {
+        "variantId": "parrotfish-hareed-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "tuna-fresh-kg",
+    "productNameAr": "تونة",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tuna-fresh-kg.webp",
+    "variants": [
+      {
+        "variantId": "tuna-fresh-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "shrimp-large-kg",
+    "productNameAr": "جمبري كبير",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shrimp-large-kg.webp",
+    "variants": [
+      {
+        "variantId": "shrimp-large-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "salmon-whole-kg",
+    "productNameAr": "سالمون كامل",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/salmon-whole-kg.webp",
+    "variants": [
+      {
+        "variantId": "salmon-whole-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "salmon-steaks-kg",
+    "productNameAr": "سالمون جزل",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/salmon-steaks-kg.webp",
+    "variants": [
+      {
+        "variantId": "salmon-steaks-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "cuttlefish-sobeit-kg",
+    "productNameAr": "سبيط",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cuttlefish-sobeit-kg.webp",
+    "variants": [
+      {
+        "variantId": "cuttlefish-sobeit-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "bouri-mullet-medium-kg",
+    "productNameAr": "بوري",
+    "optionAr": "وسط",
+    "optionOrder": 1,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/bouri-mullet-medium-kg.webp",
+    "variants": [
+      {
+        "variantId": "bouri-mullet-medium-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "bouri-mullet-with-roe-kg",
+    "productNameAr": "بوري",
+    "optionAr": "بطارخ",
+    "optionOrder": 2,
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/bouri-mullet-with-roe-kg.webp",
+    "variants": [
+      {
+        "variantId": "bouri-mullet-with-roe-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "fresh-roe-batarekh-kg",
+    "productNameAr": "بطارخ فريش",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fresh-roe-batarekh-kg.webp",
+    "variants": [
+      {
+        "variantId": "fresh-roe-batarekh-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "tilapia-large-raw-kg",
+    "productNameAr": "بلطي كبير",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tilapia-large-raw-kg.webp",
+    "variants": [
+      {
+        "variantId": "tilapia-large-raw-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "seabass-medium-kg",
+    "productNameAr": "قاروص وسط",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/seabass-medium-kg.webp",
+    "variants": [
+      {
+        "variantId": "seabass-medium-kg",
         "packageSize": 1,
         "unit": "كيلو"
       }
@@ -6164,6 +6694,32 @@
     ]
   },
   {
+    "productId": "frozen-sardine-kg",
+    "productNameAr": "سردين مجمد",
+    "categoryId": "cat_frozenfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/frozen-sardine-kg.webp",
+    "variants": [
+      {
+        "variantId": "frozen-sardine-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "frozen-mackerel-kg",
+    "productNameAr": "ماكريل مجمد",
+    "categoryId": "cat_frozenfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/frozen-mackerel-kg.webp",
+    "variants": [
+      {
+        "variantId": "frozen-mackerel-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
     "productId": "kofta rich 850 gm",
     "productNameAr": "كفتة",
     "brandAr": "ريتش",
@@ -7963,6 +8519,21 @@
     ]
   },
   {
+    "productId": "gillette-blue2-plus-20pcs",
+    "productNameAr": "ماكينة حلاقة بلو تو بلس",
+    "brandAr": "جيليت",
+    "categoryId": "cat_shaving&grooming",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/gillette-blue2-plus-20pcs.webp",
+    "variants": [
+      {
+        "variantId": "gillette-blue2-plus-20pcs",
+        "packageSize": 20,
+        "unit": "قطعة",
+        "attributesAr": "كيس 15 + 5"
+      }
+    ]
+  },
+  {
     "productId": "Abu Uof Mekasarat meshakela 275 gm",
     "productNameAr": "مكسرات مشكلة",
     "brandAr": "أبو عوف",
@@ -9691,6 +10262,92 @@
         "variantId": "besty-plain-biscuit-9packs",
         "packageSize": 9,
         "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "alyamen-crispy-peanuts-1kg",
+    "productNameAr": "سوداني كرسبي مقرمش",
+    "brandAr": "اليامن",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alyamen-crispy-peanuts-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alyamen-crispy-peanuts-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "alyamen-coloured-chocobon-1kg",
+    "productNameAr": "شوكوبون ملون",
+    "brandAr": "اليامن",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alyamen-coloured-chocobon-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alyamen-coloured-chocobon-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "roasted-spanish-corn-1kg",
+    "productNameAr": "ذرة إسباني محمصة",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/roasted-spanish-corn-1kg.webp",
+    "variants": [
+      {
+        "variantId": "roasted-spanish-corn-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "أنواع، بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "chocolate-coated-peanuts-1kg",
+    "productNameAr": "سوداني مغطى بالشوكولاتة",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/chocolate-coated-peanuts-1kg.webp",
+    "variants": [
+      {
+        "variantId": "chocolate-coated-peanuts-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "flavoured-coated-seeds-1kg",
+    "productNameAr": "لب مغطى بالنكهات",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/flavoured-coated-seeds-1kg.webp",
+    "variants": [
+      {
+        "variantId": "flavoured-coated-seeds-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "mixed-crunchy-snacks-1kg",
+    "productNameAr": "مقرمشات مشكلة",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mixed-crunchy-snacks-1kg.webp",
+    "variants": [
+      {
+        "variantId": "mixed-crunchy-snacks-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
       }
     ]
   },
