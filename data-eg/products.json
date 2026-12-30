@@ -19,6 +19,7 @@
     "brandAr": "كوكاكولا",
     "categoryId": "cat_beverages",
     "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/coca-cola-sprite-fanta-2-45l.webp",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "coca-cola-sprite-fanta-2-45l",
@@ -723,6 +724,7 @@
     "brandAr": "تايد",
     "categoryId": "cat_cleaning",
     "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/tide-automatic-gel-2-5kg.webp",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "tide-automatic-gel-2-5kg",
@@ -1392,7 +1394,6 @@
     "productNameAr": "جبنة جودة",
     "categoryId": "cat_dairies",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h08/h7d/51176019722270/112463_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Gooda Sada Holandi Cheese 250",
@@ -1598,7 +1599,6 @@
     "brandAr": "قتيلو",
     "categoryId": "cat_dairies",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7YqkDEHWTmJhcntaS52tM8clw4RLm1RW66jVOn5bIITFEePu568u07BU&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Katilo Natural Low Salt Cheese Box 500",
@@ -2228,7 +2228,6 @@
     "productNameEn": "Red Eggs",
     "categoryId": "cat_eggs",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h4d/hcf/49929884041246/228276_main.jpg",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Fresh Eggs RED - 30 pcs, No Brand Name carton pack",
@@ -2246,7 +2245,6 @@
     "productNameEn": "White Eggs",
     "categoryId": "cat_eggs",
     "imageUrl": "https://cdn.salla.sa/wpzly/WQfBIcSxCkV4Z2fTWn7UYNcF6pNvE6RMeL13fmha.jpg",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Fresh Eggs WHITE - 30 pcs, No Brand Name carton pack",
@@ -2264,7 +2262,6 @@
     "productNameEn": "Balady Eggs",
     "categoryId": "cat_eggs",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8oV3WkzEg3q8TltrW0sE5T5it6VAaTkwrtHhWiPO-5-Q7DZ_C3fi2FWrN&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Fresh Eggs BALADY - 30 pcs, No Brand Name carton pack",
@@ -2473,6 +2470,7 @@
     "optionOrder": 2,
     "categoryId": "cat_freshfish",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Oreochromis-niloticus-Nairobi.JPG/500px-Oreochromis-niloticus-Nairobi.JPG",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "tilapia-medium-kg",
@@ -2730,6 +2728,7 @@
     "brandEn": "Navel",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hee/h06/35139574333470/32487_main.jpg?im=Resize=(300,300)",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Navel-Orange-wafra-32487",
@@ -2815,7 +2814,6 @@
     "brandEn": "Red",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h59/hc5/35139577085982/369185_main.jpg?im=Resize=(300,300)",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Red-Apples-wafra-369185",
@@ -3155,7 +3153,6 @@
     "brandEn": "Chinese",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h3b/h0b/11007949439006/43857_main.jpg?im=Resize=(300,300)",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chinese-Pears-wafra-43857",
@@ -3171,7 +3168,6 @@
     "productNameEn": "Kiwi",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h2f/h03/35139574202398/287170_main.jpg?im=Resize=(300,300)",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Kiwi-wafra-287170",
@@ -3204,7 +3200,6 @@
     "productNameEn": "Mandarin",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hde/h6d/35139575283742/32496_main.jpg?im=Resize=(300,300)",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Mandarin-wafra-32496",
@@ -3220,7 +3215,6 @@
     "productNameEn": "Bananas",
     "categoryId": "cat_freshfruits",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h54/hae/35139577708574/458546_main.jpg?im=Resize=(300,300)",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Balady-Bananas-wafra-458546",
@@ -4068,7 +4062,6 @@
     "productNameEn": "Beef Liver",
     "categoryId": "cat_freshmeat",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h75/hb4/62041792512030/625174_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Beef Liver",
@@ -4327,7 +4320,6 @@
     "brandEn": "Red",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "red-fresh-chicken",
@@ -4343,7 +4335,6 @@
     "productNameEn": "Chicken Breast Fillet",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h42/h3e/30490076577822/31776_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Breast Fillet",
@@ -4359,7 +4350,6 @@
     "productNameEn": "Chicken Legs",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hee/h24/30490077397022/31779_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Legs",
@@ -4375,7 +4365,6 @@
     "productNameEn": "Chicken Breast Bone In",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hf6/hed/30490079068190/31827_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Breast Bone In",
@@ -4391,7 +4380,6 @@
     "productNameEn": "Chicken Drumstick",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hb7/h7b/45780733853726/31780_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Drumstick",
@@ -4407,7 +4395,6 @@
     "productNameEn": "Chicken Liver",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h28/h5f/13802373480478/31782_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Liver",
@@ -4423,7 +4410,6 @@
     "productNameEn": "Boneless Chicken Legs",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h1c/h41/45880926339102/31777_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Boneless Chicken Legs",
@@ -4439,7 +4425,6 @@
     "productNameEn": "Chicken Wings",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h51/h63/13802373316638/31784_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Wings",
@@ -4455,7 +4440,6 @@
     "productNameEn": "Grined Boneless Chicken Legs",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.salla.sa/YGvvq/1f042482-a317-4afe-8a87-f530658cc451-1000x1000-ceR8FlcABrKrBNyEqk83QEPH42KJAZd6g6lfoTsR.jpg",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Grined Boneless Chicken Legs",
@@ -4471,7 +4455,6 @@
     "productNameEn": "Grined Boneless Chicken Breast",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.salla.sa/YGvvq/1f042482-a317-4afe-8a87-f530658cc451-1000x1000-ceR8FlcABrKrBNyEqk83QEPH42KJAZd6g6lfoTsR.jpg",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Grined Boneless Chicken Breast",
@@ -4489,7 +4472,6 @@
     "brandEn": "Home Raised",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "home-raised chicken",
@@ -4507,7 +4489,6 @@
     "brandEn": "Faiuomy Faiuomy",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "faiuomy chicken",
@@ -4525,7 +4506,6 @@
     "brandEn": "Dokki",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "dokki chicken",
@@ -4543,7 +4523,6 @@
     "brandEn": "Rzzy",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1593949/1740504888/1593949_main.jpg?im=Resize=376",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "large rozzy chicken",
@@ -4561,7 +4540,6 @@
     "brandEn": "Balady White",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRLCBVDMOOUYhSw7cjXbfwdZYRpCEa4MR_vtMHYGp3SeIBpOsPsamlG6Vd&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "balady white duck",
@@ -4579,7 +4557,6 @@
     "brandEn": "Jumbo",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYu5WDsZUE2V0fVLj0FnkDxVim9u-tI2kOHDOFBgbnFW_a4_nIA7E1w&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "jumbo semman",
@@ -4597,7 +4574,6 @@
     "brandEn": "Mothers",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOu6eL3EmAmNfaXIgfbpdhMlQc_7rPL7-holo8S7Q9XvktzhCvn1DRlUY&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "semman omahat mothers couple",
@@ -4613,7 +4589,6 @@
     "productNameEn": "Chicken Kidnies",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.salla.sa/EDPnp/fec0843d-15b4-495e-8216-a3e85818e50d-1000x1000-0dSkaRkLPChJcLnl5eQDSzySvVCdLUS6z1BIRR4A.png",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Chicken Kidnies",
@@ -4631,7 +4606,6 @@
     "brandEn": "Local",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_lpRkXay3tNFtGHcmoZMHFLXGQFu6bQQ96-5EvEzZI4_1MppRQ-_Ek_g&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "balady shamourt rabbits",
@@ -4649,7 +4623,6 @@
     "brandEn": "Morgan",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRLCBVDMOOUYhSw7cjXbfwdZYRpCEa4MR_vtMHYGp3SeIBpOsPsamlG6Vd&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "morgan ducks",
@@ -4667,7 +4640,6 @@
     "brandEn": "Local",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtmF5OF9XFm3r2FcFohBmCQ0pv4BBhl3QPdgFBtwI_Jw&s",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "balady roumy roaster",
@@ -4685,7 +4657,6 @@
     "brandEn": "Bashayer",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYu5WDsZUE2V0fVLj0FnkDxVim9u-tI2kOHDOFBgbnFW_a4_nIA7E1w&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "bashayer semman",
@@ -4703,7 +4674,6 @@
     "brandEn": "Zaghalel",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://cdn.salla.sa/NNKNq/7ZmMQzp3mksZETAnlYcFmFDoqe9UvdOVb6dgqbZW.png",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "zaghalel pigeon",
@@ -4721,7 +4691,6 @@
     "brandEn": "Moled",
     "categoryId": "cat_freshpoultary",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRLCBVDMOOUYhSw7cjXbfwdZYRpCEa4MR_vtMHYGp3SeIBpOsPsamlG6Vd&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "moled duck",
@@ -4977,7 +4946,6 @@
     "brandEn": "Red",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h7c/heb/35139576823838/32762_main.jpg?im=Resize=(300,300)",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Red-Onions-wafra-32762",
@@ -5027,7 +4995,6 @@
     "brandEn": "for Cooking",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h07/hc6/35139577020446/32750_main.jpg?im=Resize=(300,300)",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Potato-for-Cooking-wafra-32750",
@@ -5509,7 +5476,6 @@
     "brandEn": "Mixed",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXbVcbNAW8DR0dt-6x6plVGkb9dWC3ZwL2p5JWJxoJ6-cI0Qe94EEYaasX&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Grade-A-Mixed-Capsicum-wafra-287358",
@@ -5887,7 +5853,6 @@
     "brandEn": "Small",
     "categoryId": "cat_freshvegetables",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h7c/heb/35139576823838/32762_main.jpg?im=Resize=(300,300)",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "small-Onions-wafra-32762",
@@ -6344,6 +6309,7 @@
     "brandAr": "حلواني",
     "categoryId": "cat_kitchenstaples",
     "imageUrl": "https://cdn.mafrservices.com/sys-master-root/hda/h74/17285713690654/372200_main.jpg",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "lanshoon baqari halawani 250.",
@@ -6716,6 +6682,7 @@
     "brandAr": "هاينز",
     "categoryId": "cat_kitchenstaples",
     "imageUrl": "https://m.media-amazon.com/images/S/aplus-media/sota/1a1a7125-8c36-4182-b5ad-e9daf49c02d1.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "heinze tomato salsa 360 gm jar",
@@ -7630,6 +7597,7 @@
     "brandAr": "الضحى",
     "categoryId": "cat_rice",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRav2Rfnzto7Va9mGIBBvxwAfPbagrBU835Sd0wxDqEJyKdyGh1u4St1u4&s=10",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "al doha rice 5 kg",
@@ -8000,7 +7968,6 @@
     "brandAr": "أبو عوف",
     "categoryId": "cat_spices",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEqdee_ZeM_HnL7vnr0HV3O6JM9I9afcSQzAHEbS8BnIN-eeszyHgijpjJ&s=10",
-    "homeSuggested": true,
     "variants": [
       {
         "variantId": "Abu uof Mekasarat mix 250 gm",
@@ -8788,6 +8755,7 @@
     "brandAr": "كادبوري",
     "categoryId": "cat_sweets",
     "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cadbury-dairy-milk-nuts-160g.webp",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "cadbury-dairy-milk-nuts-160g",
@@ -9732,6 +9700,7 @@
     "brandAr": "كريستال",
     "categoryId": "cat_vegoil",
     "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-sunflower-oil-5l.webp",
+    "homeSuggested": true,
     "variants": [
       {
         "variantId": "crystal-sunflower-oil-5l",
