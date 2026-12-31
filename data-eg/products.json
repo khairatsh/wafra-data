@@ -779,6 +779,80 @@
     ]
   },
   {
+    "productId": "lord-kenyan-tea-250g",
+    "productNameAr": "شاي كيني",
+    "brandAr": "لورد",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lord-kenyan-tea-250g.webp",
+    "variants": [
+      {
+        "variantId": "lord-kenyan-tea-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "algawhara-tea-250g",
+    "productNameAr": "شاي",
+    "brandAr": "الجوهرة",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/algawhara-tea-250g.webp",
+    "variants": [
+      {
+        "variantId": "algawhara-tea-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "red-label-tea-40g",
+    "productNameAr": "شاي",
+    "brandAr": "ريد ليبل",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/red-label-tea-40g.webp",
+    "variants": [
+      {
+        "variantId": "red-label-tea-40g",
+        "packageSize": 40,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-sahlab-plain-1kg",
+    "productNameAr": "سحلب بلدي سادة",
+    "optionAr": "1 كجم",
+    "optionOrder": 1,
+    "brandAr": "أبو صالح",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-sahlab-plain-1kg.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-sahlab-plain-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-sahlab-nuts-200g",
+    "productNameAr": "سحلب بلدي بالمكسرات",
+    "optionAr": "200 جم",
+    "optionOrder": 1,
+    "brandAr": "أبو صالح",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-sahlab-nuts-200g.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-sahlab-nuts-200g",
+        "packageSize": 200,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
     "productId": "mink-shower-gel-1-4l",
     "productNameAr": "صابون سائل للاستحمام",
     "brandAr": "مينك",
@@ -925,6 +999,62 @@
         "packageSize": 50,
         "unit": "مل",
         "attributesAr": "ديب سي"
+      }
+    ]
+  },
+  {
+    "productId": "shaheen-nabulsi-soap",
+    "productNameAr": "صابون نابلسي",
+    "brandAr": "شاهين",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shaheen-nabulsi-soap.webp",
+    "variants": [
+      {
+        "variantId": "shaheen-nabulsi-soap",
+        "packageSize": 1,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "royal-leather-soap-pack",
+    "productNameAr": "صابون",
+    "brandAr": "رويال ليذر",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/royal-leather-soap-pack.webp",
+    "variants": [
+      {
+        "variantId": "royal-leather-soap-pack",
+        "packageSize": 1,
+        "unit": "ربطة"
+      }
+    ]
+  },
+  {
+    "productId": "savana-soap-4pcs",
+    "productNameAr": "صابون",
+    "brandAr": "سافانا",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/savana-soap-4pcs.webp",
+    "variants": [
+      {
+        "variantId": "savana-soap-4pcs",
+        "packageSize": 4,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "fax-soap-pack",
+    "productNameAr": "صابون",
+    "brandAr": "فاكس",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fax-soap-pack.webp",
+    "variants": [
+      {
+        "variantId": "fax-soap-pack",
+        "packageSize": 1,
+        "unit": "ربطة"
       }
     ]
   },
@@ -1656,6 +1786,79 @@
         "packageSize": 8,
         "unit": "كجم",
         "attributesAr": "داوني / لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "feba-dish-liquid-500ml",
+    "productNameAr": "صابون أطباق سائل",
+    "brandAr": "فيبا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/feba-dish-liquid-500ml.webp",
+    "variants": [
+      {
+        "variantId": "feba-dish-liquid-500ml",
+        "packageSize": 500,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "feba-dish-liquid-lemon-4l",
+    "productNameAr": "صابون أطباق سائل",
+    "brandAr": "فيبا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/feba-dish-liquid-lemon-4l.webp",
+    "variants": [
+      {
+        "variantId": "feba-dish-liquid-lemon-4l",
+        "packageSize": 4,
+        "unit": "لتر",
+        "attributesAr": "ليمون"
+      }
+    ]
+  },
+  {
+    "productId": "full-dish-liquid-bottle",
+    "productNameAr": "صابون أطباق سائل",
+    "brandAr": "فل",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/full-dish-liquid-bottle.webp",
+    "variants": [
+      {
+        "variantId": "full-dish-liquid-bottle",
+        "packageSize": 1,
+        "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "frida-lavan-air-freshener",
+    "productNameAr": "معطر جو",
+    "brandAr": "فريدا",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/frida-lavan-air-freshener.webp",
+    "variants": [
+      {
+        "variantId": "frida-lavan-air-freshener",
+        "packageSize": 1,
+        "unit": "عبوة",
+        "attributesAr": "لافان"
+      }
+    ]
+  },
+  {
+    "productId": "pyrosol-yellow-spray",
+    "productNameAr": "مبيد حشرات سبراي",
+    "brandAr": "بيروسول",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pyrosol-yellow-spray.webp",
+    "variants": [
+      {
+        "variantId": "pyrosol-yellow-spray",
+        "packageSize": 1,
+        "unit": "عبوة",
+        "attributesAr": "أصفر"
       }
     ]
   },
@@ -2489,6 +2692,48 @@
         "variantId": "sunny-blended-butter-1kg",
         "packageSize": 1,
         "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "rodes-cheese-500g",
+    "productNameAr": "جبنة",
+    "brandAr": "رودس",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rodes-cheese-500g.webp",
+    "variants": [
+      {
+        "variantId": "rodes-cheese-500g",
+        "packageSize": 500,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "rodes-cheese-250g",
+    "productNameAr": "جبنة",
+    "brandAr": "رودس",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rodes-cheese-250g.webp",
+    "variants": [
+      {
+        "variantId": "rodes-cheese-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "rodes-cheese-125g",
+    "productNameAr": "جبنة",
+    "brandAr": "رودس",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rodes-cheese-125g.webp",
+    "variants": [
+      {
+        "variantId": "rodes-cheese-125g",
+        "packageSize": 125,
+        "unit": "جم"
       }
     ]
   },
@@ -4552,6 +4797,21 @@
         "packageSize": 1,
         "unit": "كيلو",
         "attributesAr": "مستورد"
+      }
+    ]
+  },
+  {
+    "productId": "rotab-hayany-black-kg",
+    "productNameAr": "بلح رطب",
+    "brandAr": "حياني",
+    "categoryId": "cat_freshfruits",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rotab-hayany-black-kg.webp",
+    "variants": [
+      {
+        "variantId": "rotab-hayany-black-kg",
+        "packageSize": 1,
+        "unit": "كيلو",
+        "attributesAr": "أسود"
       }
     ]
   },
@@ -8224,6 +8484,439 @@
     ]
   },
   {
+    "productId": "daria-tuna-plain",
+    "productNameAr": "تونة",
+    "brandAr": "دريا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/daria-tuna-plain.webp",
+    "variants": [
+      {
+        "variantId": "daria-tuna-plain",
+        "packageSize": 1,
+        "unit": "عبوة",
+        "attributesAr": "بارد"
+      }
+    ]
+  },
+  {
+    "productId": "daria-tuna-hot",
+    "productNameAr": "تونة",
+    "brandAr": "دريا",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/daria-tuna-hot.webp",
+    "variants": [
+      {
+        "variantId": "daria-tuna-hot",
+        "packageSize": 1,
+        "unit": "عبوة",
+        "attributesAr": "حار"
+      }
+    ]
+  },
+  {
+    "productId": "alamira-ketchup-400g",
+    "productNameAr": "كاتشب",
+    "brandAr": "الأميرة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alamira-ketchup-400g.webp",
+    "variants": [
+      {
+        "variantId": "alamira-ketchup-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "hamonnaise-ketchup-1kg",
+    "productNameAr": "كاتشب",
+    "brandAr": "هامونيز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hamonnaise-ketchup-1kg.webp",
+    "variants": [
+      {
+        "variantId": "hamonnaise-ketchup-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "hamonnaise-mayonnaise-1kg",
+    "productNameAr": "مايونيز",
+    "brandAr": "هامونيز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hamonnaise-mayonnaise-1kg.webp",
+    "variants": [
+      {
+        "variantId": "hamonnaise-mayonnaise-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "hamonnaise-bbq-sauce-1kg",
+    "productNameAr": "صوص باربكيو",
+    "brandAr": "هامونيز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hamonnaise-bbq-sauce-1kg.webp",
+    "variants": [
+      {
+        "variantId": "hamonnaise-bbq-sauce-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "royal-pasta-400g",
+    "productNameAr": "مكرونة",
+    "brandAr": "رويال",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/royal-pasta-400g.webp",
+    "variants": [
+      {
+        "variantId": "royal-pasta-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "عدة أشكال"
+      }
+    ]
+  },
+  {
+    "productId": "almaleka-pasta-400g",
+    "productNameAr": "مكرونة",
+    "brandAr": "الملكة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/almaleka-pasta-400g.webp",
+    "variants": [
+      {
+        "variantId": "almaleka-pasta-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "عدة أشكال"
+      }
+    ]
+  },
+  {
+    "productId": "star-pasta-400g",
+    "productNameAr": "مكرونة",
+    "brandAr": "ستار",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/star-pasta-400g.webp",
+    "variants": [
+      {
+        "variantId": "star-pasta-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "عدة أشكال"
+      }
+    ]
+  },
+  {
+    "productId": "star-pasta-1kg",
+    "productNameAr": "مكرونة",
+    "brandAr": "ستار",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/star-pasta-1kg.webp",
+    "variants": [
+      {
+        "variantId": "star-pasta-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "عدة أشكال"
+      }
+    ]
+  },
+  {
+    "productId": "helw-elsham-om-ali-plain",
+    "productNameAr": "أم علي سادة",
+    "brandAr": "حلو الشام",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/helw-elsham-om-ali-plain.webp",
+    "variants": [
+      {
+        "variantId": "helw-elsham-om-ali-plain",
+        "packageSize": 1,
+        "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "helw-elsham-om-ali-nuts",
+    "productNameAr": "أم علي بالمكسرات",
+    "brandAr": "حلو الشام",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/helw-elsham-om-ali-nuts.webp",
+    "variants": [
+      {
+        "variantId": "helw-elsham-om-ali-nuts",
+        "packageSize": 1,
+        "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "helw-elsham-om-ali-cream",
+    "productNameAr": "أم علي بالقشطة",
+    "brandAr": "حلو الشام",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/helw-elsham-om-ali-cream.webp",
+    "variants": [
+      {
+        "variantId": "helw-elsham-om-ali-cream",
+        "packageSize": 1,
+        "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "alhout-honey-2jars",
+    "productNameAr": "عسل",
+    "brandAr": "الحوت",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alhout-honey-2jars.webp",
+    "variants": [
+      {
+        "variantId": "alhout-honey-2jars",
+        "packageSize": 2,
+        "unit": "عبوة",
+        "attributesAr": "عرض عبوتين"
+      }
+    ]
+  },
+  {
+    "productId": "alamira-nuts-honey",
+    "productNameAr": "مكسرات بالعسل",
+    "brandAr": "الأميرة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alamira-nuts-honey.webp",
+    "variants": [
+      {
+        "variantId": "alamira-nuts-honey",
+        "packageSize": 1,
+        "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "weels-spices-2bags",
+    "productNameAr": "توابل",
+    "brandAr": "ويلز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/weels-spices-2bags.webp",
+    "variants": [
+      {
+        "variantId": "weels-spices-2bags",
+        "packageSize": 2,
+        "unit": "كيس",
+        "attributesAr": "عدة أنواع"
+      }
+    ]
+  },
+  {
+    "productId": "elbawadi-strawberry-jam-680g",
+    "productNameAr": "مربى فراولة",
+    "brandAr": "البوادي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elbawadi-strawberry-jam-680g.webp",
+    "variants": [
+      {
+        "variantId": "elbawadi-strawberry-jam-680g",
+        "packageSize": 680,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "elbawadi-strawberry-jam-365g",
+    "productNameAr": "مربى فراولة",
+    "brandAr": "البوادي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elbawadi-strawberry-jam-365g.webp",
+    "variants": [
+      {
+        "variantId": "elbawadi-strawberry-jam-365g",
+        "packageSize": 365,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "elbawadi-strawberry-jam-200g",
+    "productNameAr": "مربى فراولة",
+    "brandAr": "البوادي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elbawadi-strawberry-jam-200g.webp",
+    "variants": [
+      {
+        "variantId": "elbawadi-strawberry-jam-200g",
+        "packageSize": 200,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "elbawadi-black-honey-680g",
+    "productNameAr": "عسل أسود",
+    "brandAr": "البوادي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elbawadi-black-honey-680g.webp",
+    "variants": [
+      {
+        "variantId": "elbawadi-black-honey-680g",
+        "packageSize": 680,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "elbawadi-black-honey-small",
+    "productNameAr": "عسل أسود",
+    "brandAr": "البوادي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elbawadi-black-honey-small.webp",
+    "variants": [
+      {
+        "variantId": "elbawadi-black-honey-small",
+        "packageSize": 1,
+        "unit": "عبوة",
+        "attributesAr": "عبوة صغيرة"
+      }
+    ]
+  },
+  {
+    "productId": "elbawadi-halawa-500g",
+    "productNameAr": "حلاوة طحينية",
+    "brandAr": "البوادي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elbawadi-halawa-500g.webp",
+    "variants": [
+      {
+        "variantId": "elbawadi-halawa-500g",
+        "packageSize": 500,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "elbawadi-halawa-250g",
+    "productNameAr": "حلاوة طحينية",
+    "brandAr": "البوادي",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elbawadi-halawa-250g.webp",
+    "variants": [
+      {
+        "variantId": "elbawadi-halawa-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "sonda-white-sugar-1kg",
+    "productNameAr": "سكر",
+    "brandAr": "سندة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sonda-white-sugar-1kg.webp",
+    "variants": [
+      {
+        "variantId": "sonda-white-sugar-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "alfredo-blended-ghee-500g",
+    "productNameAr": "سمن خليط",
+    "brandAr": "ألفريدو",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alfredo-blended-ghee-500g.webp",
+    "variants": [
+      {
+        "variantId": "alfredo-blended-ghee-500g",
+        "packageSize": 500,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "alfredo-blended-ghee-1kg",
+    "productNameAr": "سمن خليط",
+    "brandAr": "ألفريدو",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alfredo-blended-ghee-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alfredo-blended-ghee-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-cow-ghee-500g",
+    "productNameAr": "سمن بلدي بقري",
+    "optionAr": "500 جم",
+    "optionOrder": 1,
+    "brandAr": "أبو صالح",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-cow-ghee-500g.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-cow-ghee-500g",
+        "packageSize": 500,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-ghee-1kg",
+    "productNameAr": "سمنة",
+    "optionAr": "1 كجم",
+    "optionOrder": 1,
+    "brandAr": "أبو صالح",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-ghee-1kg.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-ghee-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "helw-elsham-flour-1kg",
+    "productNameAr": "دقيق",
+    "brandAr": "حلو الشام",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/helw-elsham-flour-1kg.webp",
+    "variants": [
+      {
+        "variantId": "helw-elsham-flour-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "whole-grain-flour-loose-1kg",
+    "productNameAr": "دقيق الحبة الكاملة",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/whole-grain-flour-loose-1kg.webp",
+    "variants": [
+      {
+        "variantId": "whole-grain-flour-loose-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
     "productId": "lg-gtf402sban",
     "productNameAr": "ثلاجة 401 لتر ديجيتال",
     "brandAr": "إل جي",
@@ -8866,6 +9559,63 @@
     ]
   },
   {
+    "productId": "sanabel-olive-oil-250g",
+    "productNameAr": "زيت زيتون",
+    "brandAr": "سنابل",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sanabel-olive-oil-250g.webp",
+    "variants": [
+      {
+        "variantId": "sanabel-olive-oil-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "virgin-olive-oil-loose-1kg",
+    "productNameAr": "زيت زيتون بكر",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/virgin-olive-oil-loose-1kg.webp",
+    "variants": [
+      {
+        "variantId": "virgin-olive-oil-loose-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "Mini Pancake Nutella-Set Al Sham-cat_pastry",
+    "productNameAr": "ميني بان كيك نوتيلا",
+    "productNameEn": "Mini Pancake Nutella",
+    "brandAr": "ست الشام",
+    "brandEn": "Set Al Sham",
+    "categoryId": "cat_pastry",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-mini-pancake-nutella.webp",
+    "variants": [
+      {
+        "variantId": "Mini Pancake Nutella-Set Al Sham-cat_pastry",
+        "attributesAr": "12 قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "Waffle Nutella-Set Al Sham-cat_pastry",
+    "productNameAr": "وافل نوتيلا",
+    "productNameEn": "Waffle Nutella",
+    "brandAr": "ست الشام",
+    "brandEn": "Set Al Sham",
+    "categoryId": "cat_pastry",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-waffle-nutella.webp",
+    "variants": [
+      {
+        "variantId": "Waffle Nutella-Set Al Sham-cat_pastry"
+      }
+    ]
+  },
+  {
     "productId": "Al doha basmati rice golden tailand 1 kg",
     "productNameAr": "أرز بسمتي",
     "brandAr": "الضحى",
@@ -9248,6 +9998,212 @@
         "packageSize": 5,
         "unit": "كجم",
         "attributesAr": "مصري"
+      }
+    ]
+  },
+  {
+    "productId": "walima-rice-25kg",
+    "productNameAr": "أرز",
+    "brandAr": "وليمة رويزق",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/walima-rice-25kg.webp",
+    "variants": [
+      {
+        "variantId": "walima-rice-25kg",
+        "packageSize": 25,
+        "unit": "كجم",
+        "attributesAr": "رفيع"
+      }
+    ]
+  },
+  {
+    "productId": "altuffahtain-rice-slim-25kg",
+    "productNameAr": "أرز",
+    "brandAr": "التفاحتين",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/altuffahtain-rice-slim-25kg.webp",
+    "variants": [
+      {
+        "variantId": "altuffahtain-rice-slim-25kg",
+        "packageSize": 25,
+        "unit": "كجم",
+        "attributesAr": "رفيع"
+      }
+    ]
+  },
+  {
+    "productId": "altuffahtain-rice-wide-25kg",
+    "productNameAr": "أرز",
+    "brandAr": "التفاحتين",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/altuffahtain-rice-wide-25kg.webp",
+    "variants": [
+      {
+        "variantId": "altuffahtain-rice-wide-25kg",
+        "packageSize": 25,
+        "unit": "كجم",
+        "attributesAr": "عريض"
+      }
+    ]
+  },
+  {
+    "productId": "altuffahtain-rice-slim-10kg",
+    "productNameAr": "أرز",
+    "brandAr": "التفاحتين",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/altuffahtain-rice-slim-10kg.webp",
+    "variants": [
+      {
+        "variantId": "altuffahtain-rice-slim-10kg",
+        "packageSize": 10,
+        "unit": "كجم",
+        "attributesAr": "رفيع"
+      }
+    ]
+  },
+  {
+    "productId": "altuffahtain-rice-slim-5kg",
+    "productNameAr": "أرز",
+    "brandAr": "التفاحتين",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/altuffahtain-rice-slim-5kg.webp",
+    "variants": [
+      {
+        "variantId": "altuffahtain-rice-slim-5kg",
+        "packageSize": 5,
+        "unit": "كجم",
+        "attributesAr": "رفيع"
+      }
+    ]
+  },
+  {
+    "productId": "altuffahtain-rice-wide-5kg",
+    "productNameAr": "أرز",
+    "brandAr": "التفاحتين",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/altuffahtain-rice-wide-5kg.webp",
+    "variants": [
+      {
+        "variantId": "altuffahtain-rice-wide-5kg",
+        "packageSize": 5,
+        "unit": "كجم",
+        "attributesAr": "عريض"
+      }
+    ]
+  },
+  {
+    "productId": "alaraf-rice-1kg",
+    "productNameAr": "أرز",
+    "brandAr": "العراف",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alaraf-rice-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alaraf-rice-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "cowpeas-baladi-1kg",
+    "productNameAr": "لوبيا",
+    "optionAr": "بلدي",
+    "optionOrder": 3,
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cowpeas-baladi-1kg.webp",
+    "variants": [
+      {
+        "variantId": "cowpeas-baladi-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "wide-rice-loose-1kg",
+    "productNameAr": "أرز عريض",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/wide-rice-loose-1kg.webp",
+    "variants": [
+      {
+        "variantId": "wide-rice-loose-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "fava-tadmees-1kg",
+    "productNameAr": "فول تدميس",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fava-tadmees-1kg.webp",
+    "variants": [
+      {
+        "variantId": "fava-tadmees-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "turkish-lentils-grade1-1kg",
+    "productNameAr": "عدس تركي",
+    "optionAr": "درجة أولى",
+    "optionOrder": 1,
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/turkish-lentils-grade1-1kg.webp",
+    "variants": [
+      {
+        "variantId": "turkish-lentils-grade1-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "turkish-lentils-grade2-1kg",
+    "productNameAr": "عدس تركي",
+    "optionAr": "درجة ثانية",
+    "optionOrder": 2,
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/turkish-lentils-grade2-1kg.webp",
+    "variants": [
+      {
+        "variantId": "turkish-lentils-grade2-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "basmati-rice-grade1-1kg",
+    "productNameAr": "أرز بسمتي",
+    "optionAr": "درجة أولى",
+    "optionOrder": 1,
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/basmati-rice-grade1-1kg.webp",
+    "variants": [
+      {
+        "variantId": "basmati-rice-grade1-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "basmati-rice-grade2-1kg",
+    "productNameAr": "أرز بسمتي",
+    "optionAr": "درجة ثانية",
+    "optionOrder": 2,
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/basmati-rice-grade2-1kg.webp",
+    "variants": [
+      {
+        "variantId": "basmati-rice-grade2-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
       }
     ]
   },
@@ -10984,6 +11940,166 @@
     ]
   },
   {
+    "productId": "kenouz-dates-700g",
+    "productNameAr": "تمر",
+    "brandAr": "كنوز",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/kenouz-dates-700g.webp",
+    "variants": [
+      {
+        "variantId": "kenouz-dates-700g",
+        "packageSize": 700,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "alandalus-dates-1kg",
+    "productNameAr": "تمر",
+    "brandAr": "الأندلس",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alandalus-dates-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alandalus-dates-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "abu-ghazil-dates-5kg",
+    "productNameAr": "تمر",
+    "brandAr": "أبو غزيل",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abu-ghazil-dates-5kg.webp",
+    "variants": [
+      {
+        "variantId": "abu-ghazil-dates-5kg",
+        "packageSize": 5,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "alqassim-dates-3kg",
+    "productNameAr": "تمر القصيم",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alqassim-dates-3kg.webp",
+    "variants": [
+      {
+        "variantId": "alqassim-dates-3kg",
+        "packageSize": 3,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "alqassim-dates-1kg",
+    "productNameAr": "تمر القصيم",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/alqassim-dates-1kg.webp",
+    "variants": [
+      {
+        "variantId": "alqassim-dates-1kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "black-pepper-brazilian-250g",
+    "productNameAr": "فلفل أسود برازيلي",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/black-pepper-brazilian-250g.webp",
+    "variants": [
+      {
+        "variantId": "black-pepper-brazilian-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "cumin-baladi-250g",
+    "productNameAr": "كمون بلدي",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/cumin-baladi-250g.webp",
+    "variants": [
+      {
+        "variantId": "cumin-baladi-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "coriander-hasa-baladi-250g",
+    "productNameAr": "كسبرة حصى بلدي",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/coriander-hasa-baladi-250g.webp",
+    "variants": [
+      {
+        "variantId": "coriander-hasa-baladi-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "seven-spices-250g",
+    "productNameAr": "7 بهارات",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/seven-spices-250g.webp",
+    "variants": [
+      {
+        "variantId": "seven-spices-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "assorted-spice-mixes-250g",
+    "productNameAr": "بهارات مختارة",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/assorted-spice-mixes-250g.webp",
+    "variants": [
+      {
+        "variantId": "assorted-spice-mixes-250g",
+        "packageSize": 250,
+        "unit": "جم",
+        "attributesAr": "فراخ / لحمة / محشي / كبدة / مشويات"
+      }
+    ]
+  },
+  {
+    "productId": "egyptian-gold-raisins-250g",
+    "productNameAr": "زبيب مصري جولد",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/egyptian-gold-raisins-250g.webp",
+    "variants": [
+      {
+        "variantId": "egyptian-gold-raisins-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "coconut-rice-full-fat-250g",
+    "productNameAr": "جوز هند أرز كامل الدسم",
+    "categoryId": "cat_spices",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/coconut-rice-full-fat-250g.webp",
+    "variants": [
+      {
+        "variantId": "coconut-rice-full-fat-250g",
+        "packageSize": 250,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
     "productId": "abu-auf-mm-chocolate-250g",
     "productNameAr": "شيكولاتة إم آند إم",
     "brandAr": "أبو عوف",
@@ -12061,6 +13177,132 @@
     ]
   },
   {
+    "productId": "aldakkak-asaleya",
+    "productNameAr": "عسلية",
+    "brandAr": "الدقاق",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/aldakkak-asaleya.webp",
+    "variants": [
+      {
+        "variantId": "aldakkak-asaleya",
+        "packageSize": 1,
+        "unit": "عبوة"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-lamma-snacks-bundle",
+    "productNameAr": "عرض اللمة",
+    "optionAr": "7 أصناف",
+    "optionOrder": 1,
+    "brandAr": "أبو صالح",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-lamma-snacks-bundle.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-lamma-snacks-bundle",
+        "packageSize": 1,
+        "unit": "عرض",
+        "attributesAr": "لب سوري وسوبر وأبيض وفول (100 جم من كل نوع) وكيس مقرمشات وكيس فول أطعم وعلبة كاندي"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-syrian-seeds-100g",
+    "productNameAr": "لب سوري",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-syrian-seeds-100g.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-syrian-seeds-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-super-seeds-100g",
+    "productNameAr": "لب سوبر",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-super-seeds-100g.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-super-seeds-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-white-seeds-100g",
+    "productNameAr": "لب أبيض",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-white-seeds-100g.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-white-seeds-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "بالوزن"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-peanuts-100g",
+    "productNameAr": "فول سوداني",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-peanuts-100g.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-peanuts-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "ملح / أسواني / بقشره"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-crunchy-snacks-bag",
+    "productNameAr": "كيس مقرمشات",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-crunchy-snacks-bag.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-crunchy-snacks-bag",
+        "packageSize": 1,
+        "unit": "كيس"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-crispy-peanuts-bag",
+    "productNameAr": "كيس فول أطعم",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-crispy-peanuts-bag.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-crispy-peanuts-bag",
+        "packageSize": 1,
+        "unit": "كيس"
+      }
+    ]
+  },
+  {
+    "productId": "abusaleh-candy-box",
+    "productNameAr": "علبة كاندي",
+    "categoryId": "cat_sweets",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/abusaleh-candy-box.webp",
+    "variants": [
+      {
+        "variantId": "abusaleh-candy-box",
+        "packageSize": 1,
+        "unit": "علبة"
+      }
+    ]
+  },
+  {
     "productId": "samsung-ua50u8000h",
     "productNameAr": "شاشة سمارت 50 بوصة",
     "brandAr": "سامسونج",
@@ -12910,6 +14152,131 @@
     ]
   },
   {
+    "productId": "habouba-blended-oil-700ml",
+    "productNameAr": "زيت خليط",
+    "brandAr": "حبوبة",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/habouba-blended-oil-700ml.webp",
+    "variants": [
+      {
+        "variantId": "habouba-blended-oil-700ml",
+        "packageSize": 700,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "habouba-blended-oil-1l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "حبوبة",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/habouba-blended-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "habouba-blended-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "habouba-blended-oil-1-8l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "حبوبة",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/habouba-blended-oil-1-8l.webp",
+    "variants": [
+      {
+        "variantId": "habouba-blended-oil-1-8l",
+        "packageSize": 1.8,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "hanady-blended-oil-2-1l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "هنادي",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/hanady-blended-oil-2-1l.webp",
+    "variants": [
+      {
+        "variantId": "hanady-blended-oil-2-1l",
+        "packageSize": 2.1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "sonda-blended-oil-1l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "سندة",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sonda-blended-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "sonda-blended-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "salsal-oil-1l",
+    "productNameAr": "زيت",
+    "brandAr": "سلسال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/salsal-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "salsal-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "afia-sunflower-oil-1-6l",
+    "productNameAr": "زيت عباد",
+    "brandAr": "عافية",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/afia-sunflower-oil-1-6l.webp",
+    "variants": [
+      {
+        "variantId": "afia-sunflower-oil-1-6l",
+        "packageSize": 1.6,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "crystal-corn-oil-1l",
+    "productNameAr": "زيت ذرة",
+    "brandAr": "كريستال",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/crystal-corn-oil-1l.webp",
+    "variants": [
+      {
+        "variantId": "crystal-corn-oil-1l",
+        "packageSize": 1,
+        "unit": "لتر"
+      }
+    ]
+  },
+  {
+    "productId": "flaxseed-hot-oil-125g",
+    "productNameAr": "زيت حار",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/flaxseed-hot-oil-125g.webp",
+    "variants": [
+      {
+        "variantId": "flaxseed-hot-oil-125g",
+        "packageSize": 125,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
     "productId": "Shawerma Sandwich Medium-Set Al Sham-cat_shawerma",
     "productNameAr": "ساندويتش شاورما وسط",
     "optionAr": "وسط",
@@ -12918,7 +14285,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_shawerma",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-shawerma-sandwich.webp",
     "variants": [
       {
         "variantId": "Shawerma Sandwich Medium-Set Al Sham-cat_shawerma"
@@ -12934,7 +14301,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_shawerma",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-shawerma-sandwich.webp",
     "variants": [
       {
         "variantId": "Shawerma Sandwich Large-Set Al Sham-cat_shawerma"
@@ -12950,7 +14317,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_shawerma",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-shawerma-sandwich.webp",
     "variants": [
       {
         "variantId": "Shawerma Sandwich Double Large-Set Al Sham-cat_shawerma"
@@ -13186,7 +14553,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_shawerma",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-maria-shawerma.webp",
     "variants": [
       {
         "variantId": "Maria Shawerma-Set Al Sham-cat_shawerma"
@@ -13214,7 +14581,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_sandwishes",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-maria-crispy.webp",
     "variants": [
       {
         "variantId": "Maria Crespy-Set Al Sham-cat_sandwishes"
@@ -13848,7 +15215,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_grills",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-grilled-chicken.webp",
     "variants": [
       {
         "variantId": "Whole Chicken Grilled-Set Al Sham-cat_grills",
@@ -14909,7 +16276,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_pizza",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-shawerma-pizza.webp",
     "variants": [
       {
         "variantId": "Shawerma Pizza Small-Set Al Sham-cat_pizza"
@@ -14925,7 +16292,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_pizza",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-shawerma-pizza.webp",
     "variants": [
       {
         "variantId": "Shawerma Pizza Large-Set Al Sham-cat_pizza"
@@ -14941,7 +16308,7 @@
     "brandAr": "ست الشام",
     "brandEn": "Set Al Sham",
     "categoryId": "cat_pizza",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-nvCxvObPb2v4uNJ6a6sdw0V2OqwxJjrbWyZ5vtjlA&s",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-shawerma-pizza.webp",
     "variants": [
       {
         "variantId": "Shawerma Pizza Medium-Set Al Sham-cat_pizza"
@@ -15521,6 +16888,20 @@
     "variants": [
       {
         "variantId": "hot dog Pizza Medium-Set Al Sham-cat_pizza"
+      }
+    ]
+  },
+  {
+    "productId": "Fahita Frakh Crepe-Set Al Sham-cat_crepes",
+    "productNameAr": "كريب فاهيتا فراخ",
+    "productNameEn": "Fahita Chicken Crepe",
+    "brandAr": "ست الشام",
+    "brandEn": "Set Al Sham",
+    "categoryId": "cat_crepes",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/setalsham-crepe-fahita-chicken.webp",
+    "variants": [
+      {
+        "variantId": "Fahita Frakh Crepe-Set Al Sham-cat_crepes"
       }
     ]
   },
