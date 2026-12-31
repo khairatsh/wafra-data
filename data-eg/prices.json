@@ -3341,6 +3341,418 @@
     "sourceAr": "مجلة عروض كازيون ماركت من 29 ديسمبر حتى 4 يناير أو حتى نفاذ الكمية"
   },
   {
+    "priceId": "kazyonmarket-sheraton-natural-ghee-400g",
+    "variantId": "sheraton-natural-ghee-400g",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 24495,
+    "regularPricePiastres": 25495,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-elmizan-tahina-225g",
+    "variantId": "elmizan-tahina-225g",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 5995,
+    "regularPricePiastres": 6495,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-elmizan-halawa-plain-700g",
+    "variantId": "elmizan-halawa-plain-700g",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 12495,
+    "regularPricePiastres": 14750,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-heinz-ketchup-doypack-2x285g",
+    "variantId": "heinz-ketchup-doypack-2x285g",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 7595,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-safi-extra-virgin-olive-oil-250ml",
+    "variantId": "safi-extra-virgin-olive-oil-250ml",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 19995,
+    "regularPricePiastres": 21995,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-daria-golden-rice-thai-1kg",
+    "variantId": "daria-golden-rice-thai-1kg",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 8995,
+    "regularPricePiastres": 9995,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-panda-triangles-16",
+    "variantId": "panda-triangles-16",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 4995,
+    "regularPricePiastres": 5995,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-fox-juice-250ml",
+    "variantId": "fox-juice-250ml",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 1000,
+    "priceType": "regular",
+    "observationDate": "2026-12-31",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير (3 عبوات كانت بـ30)"
+  },
+  {
+    "priceId": "kazyonmarket-oxi-dish-liquid-lemon-2-5l",
+    "variantId": "oxi-dish-liquid-lemon-2-5l",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 10695,
+    "regularPricePiastres": 12495,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-mood-hand-wash-500ml",
+    "variantId": "mood-hand-wash-500ml",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 5995,
+    "regularPricePiastres": 7995,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-mood-shower-gel-750ml",
+    "variantId": "mood-shower-gel-750ml",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 7995,
+    "regularPricePiastres": 10995,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-rivoli-soap-2x165g",
+    "variantId": "rivoli-soap-2x165g",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 4795,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-joy-soap-2x165g",
+    "variantId": "joy-soap-2x165g",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 4795,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-rexona-women-spray-150ml",
+    "variantId": "rexona-women-spray-150ml",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 14495,
+    "regularPricePiastres": 15895,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-garnier-fast-fairness-face-wash-100ml",
+    "variantId": "garnier-fast-fairness-face-wash-100ml",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 9495,
+    "regularPricePiastres": 10895,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-pure-roll-on-50ml",
+    "variantId": "pure-roll-on-50ml",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 3495,
+    "regularPricePiastres": 4395,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-signal-cavity-fighter-120ml",
+    "variantId": "signal-cavity-fighter-120ml",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 4495,
+    "regularPricePiastres": 5295,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "kazyonmarket-americana-fava-plain-easy-open-400g",
+    "variantId": "americana-fava-plain-easy-open-400g",
+    "storeId": "kazyonmarket",
+    "pricePiastres": 2195,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-04",
+    "sourceAr": "عروض الويك إند - كازيون 31 ديسمبر إلى 4 يناير"
+  },
+  {
+    "priceId": "supecoegypt-shiny-dish-liquid-lemon-4kg",
+    "variantId": "shiny-dish-liquid-lemon-4kg",
+    "storeId": "supecoegypt",
+    "pricePiastres": 8999,
+    "regularPricePiastres": 11499,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-city-rose-tissues-500x3",
+    "variantId": "city-rose-tissues-500x3",
+    "storeId": "supecoegypt",
+    "pricePiastres": 5699,
+    "regularPricePiastres": 6499,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-happies-size1-60",
+    "variantId": "happies-size1-60",
+    "storeId": "supecoegypt",
+    "pricePiastres": 24999,
+    "regularPricePiastres": 44999,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-happies-size2-58",
+    "variantId": "happies-size2-58",
+    "storeId": "supecoegypt",
+    "pricePiastres": 24999,
+    "regularPricePiastres": 44999,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-happies-size3-58",
+    "variantId": "happies-size3-58",
+    "storeId": "supecoegypt",
+    "pricePiastres": 30999,
+    "regularPricePiastres": 51499,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-happies-size4-58",
+    "variantId": "happies-size4-58",
+    "storeId": "supecoegypt",
+    "pricePiastres": 30999,
+    "regularPricePiastres": 51499,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-happies-size5-58",
+    "variantId": "happies-size5-58",
+    "storeId": "supecoegypt",
+    "pricePiastres": 36499,
+    "regularPricePiastres": 56999,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-happies-size6-48",
+    "variantId": "happies-size6-48",
+    "storeId": "supecoegypt",
+    "pricePiastres": 30999,
+    "regularPricePiastres": 51499,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-private-super-30pads",
+    "variantId": "private-super-30pads",
+    "storeId": "supecoegypt",
+    "pricePiastres": 6899,
+    "regularPricePiastres": 8950,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-private-night-24pads",
+    "variantId": "private-night-24pads",
+    "storeId": "supecoegypt",
+    "pricePiastres": 6199,
+    "regularPricePiastres": 7999,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-danone-dango-milk-190ml",
+    "variantId": "danone-dango-milk-190ml",
+    "storeId": "supecoegypt",
+    "pricePiastres": 999,
+    "regularPricePiastres": 1250,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-yasmina-butter-mix-1kg",
+    "variantId": "yasmina-butter-mix-1kg",
+    "storeId": "supecoegypt",
+    "pricePiastres": 11799,
+    "regularPricePiastres": 14999,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-montana-okra-fine-400g",
+    "variantId": "montana-okra-fine-400g",
+    "storeId": "supecoegypt",
+    "pricePiastres": 2499,
+    "regularPricePiastres": 3099,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-montana-molokhia-400g",
+    "variantId": "montana-molokhia-400g",
+    "storeId": "supecoegypt",
+    "pricePiastres": 1699,
+    "regularPricePiastres": 1999,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-gawaher-pasta-350g",
+    "variantId": "gawaher-pasta-350g",
+    "storeId": "supecoegypt",
+    "pricePiastres": 1099,
+    "regularPricePiastres": 1499,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-latino-gold-instant-coffee-100g",
+    "variantId": "latino-gold-instant-coffee-100g",
+    "storeId": "supecoegypt",
+    "pricePiastres": 15499,
+    "regularPricePiastres": 23499,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-rabea-strongest-tea-100bags",
+    "variantId": "rabea-strongest-tea-100bags",
+    "storeId": "supecoegypt",
+    "pricePiastres": 10699,
+    "regularPricePiastres": 11199,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-lahimy-minced-beef-frozen-1kg",
+    "variantId": "lahimy-minced-beef-frozen-1kg",
+    "storeId": "supecoegypt",
+    "pricePiastres": 20999,
+    "regularPricePiastres": 24999,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-sahar-blended-oil-4l",
+    "variantId": "sahar-blended-oil-4l",
+    "storeId": "supecoegypt",
+    "pricePiastres": 31899,
+    "regularPricePiastres": 34999,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
+    "priceId": "supecoegypt-ariel-automatic-powder-8kg",
+    "variantId": "ariel-automatic-powder-8kg",
+    "storeId": "supecoegypt",
+    "pricePiastres": 44999,
+    "regularPricePiastres": 62899,
+    "priceType": "weekend_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-03",
+    "sourceAr": "عروض نهاية الأسبوع - سوبيكو 31 ديسمبر إلى 3 يناير"
+  },
+  {
     "priceId": "zahranmarket-Balady Minced Beef",
     "variantId": "Balady Minced Beef",
     "storeId": "zahranmarket",
@@ -6286,31 +6698,151 @@
     "sourceAr": "مجلة عروض زهران ماركت من 24 ديسمبر حتى 9 يناير أو حتى نفاذ الكمية"
   },
   {
+    "priceId": "megahedbasha-newdamietta - veal-ajali-kg",
+    "variantId": "veal-ajali-kg",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 42000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - lamb-meat-kg",
+    "variantId": "lamb-meat-kg",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 42000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - kaware-large-kg",
+    "variantId": "kaware-large-kg",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 45000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - kersha-kg",
+    "variantId": "kersha-kg",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 15000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - head-meat-kg",
+    "variantId": "head-meat-kg",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 20000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - hawawshi-mix-kg",
+    "variantId": "hawawshi-mix-kg",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 40000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - Balady Minced Beef",
+    "variantId": "Balady Minced Beef",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 40000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - Beef Liver",
+    "variantId": "Beef Liver",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 42000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - Mombar",
+    "variantId": "Mombar",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 20000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - Beef Burger",
+    "variantId": "Beef Burger",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 38000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - Beef Sausage",
+    "variantId": "Beef Sausage",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 38000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
+    "priceId": "megahedbasha-newdamietta - Beef Kofta",
+    "variantId": "Beef Kofta",
+    "storeId": "megahedbasha-newdamietta",
+    "pricePiastres": 40000,
+    "priceType": "limited_time_offer",
+    "observationDate": "2026-12-31",
+    "validUntil": "2027-01-02",
+    "sourceAr": "عروض الـ3 أيام - جزارة مجاهد باشا، 31 ديسمبر إلى 2 يناير"
+  },
+  {
     "priceId": "elsehrawyfish-newdamietta - green-tilapia-fat-kg",
     "variantId": "green-tilapia-fat-kg",
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 17000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tilapia-small-kg",
     "variantId": "tilapia-small-kg",
     "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 9000,
+    "pricePiastres": 8500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tilapia-medium-kg",
     "variantId": "tilapia-medium-kg",
     "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 10500,
+    "pricePiastres": 11000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tilapia-large-kg",
@@ -6318,8 +6850,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 12000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tobar-mullet-small-kg",
@@ -6327,26 +6859,26 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 13500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tobar-mullet-medium-kg",
     "variantId": "tobar-mullet-medium-kg",
     "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 17000,
+    "pricePiastres": 17500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tobar-mullet-with-roe-kg",
     "variantId": "tobar-mullet-with-roe-kg",
     "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 26000,
+    "pricePiastres": 28000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - balady-shrimp-small-kg",
@@ -6354,8 +6886,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 50000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - balady-shrimp-medium-kg",
@@ -6363,8 +6895,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 58000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - balady-shrimp-large-kg",
@@ -6372,8 +6904,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 60000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - balady-shrimp-jumbo-kg",
@@ -6381,17 +6913,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 100000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
-  },
-  {
-    "priceId": "elsehrawyfish-newdamietta - soheily-fish-kg",
-    "variantId": "soheily-fish-kg",
-    "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 43000,
-    "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - eel-hanshan-kg",
@@ -6399,19 +6922,17 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 55000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
-    "priceId": "elsehrawyfish-newdamietta - balady-seabream-large-kg",
-    "variantId": "balady-seabream-large-kg",
+    "priceId": "elsehrawyfish-newdamietta - balady-sardine-kg",
+    "variantId": "balady-sardine-kg",
     "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 35000,
-    "regularPricePiastres": 48000,
-    "priceType": "daily_offer",
-    "observationDate": "2026-12-30",
-    "validUntil": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم الأربعاء 30 ديسمبر"
+    "pricePiastres": 16000,
+    "priceType": "regular",
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
   },
   {
     "priceId": "aswaqaljohr - Balady-Bananas-wafra-458546",
@@ -6419,8 +6940,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 4000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Guava-wafra-32558",
@@ -6428,8 +6949,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 4000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Mango-Keitt-wafra-32523",
@@ -6437,8 +6958,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 12000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - extra-syrian-apples",
@@ -6446,8 +6967,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 10000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - super-syrian-apples",
@@ -6455,8 +6976,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 14000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - iranian-premium-apples",
@@ -6464,8 +6985,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 14000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Imported-Green-Apples-wafra-283461",
@@ -6473,8 +6994,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Navel-Orange-wafra-32487",
@@ -6482,8 +7003,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - sugary-oranges",
@@ -6491,8 +7012,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Mandarin-wafra-32496",
@@ -6500,8 +7021,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - South-African-Pear-wafra-292807",
@@ -6509,8 +7030,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 28000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Pomegranate-wafra-397729",
@@ -6518,8 +7039,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 7000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - syrian-sugary-Plum-barqoq-wafra-32501",
@@ -6527,8 +7048,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Persimmon-wafra-32569",
@@ -6536,8 +7057,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 10000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Avocado-wafra-32588",
@@ -6545,8 +7066,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 22000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Strawberry-wafra-447663",
@@ -6554,8 +7075,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 6000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-yellow-Dragon-Fruit",
@@ -6563,8 +7084,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 50000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-Red-dragon-fruit",
@@ -6572,8 +7093,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 40000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-safargal-fruit",
@@ -6581,8 +7102,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 20000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-grandilla-glass fruit-per piece",
@@ -6590,8 +7111,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 18000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-strawberry-apple-plate -125 gm",
@@ -6599,8 +7120,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 10000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-red-imported-kiwi",
@@ -6608,8 +7129,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-gold-imported-kiwi",
@@ -6617,8 +7138,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 12000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-litchi-estewaei",
@@ -6626,8 +7147,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - premium-harankash",
@@ -6635,8 +7156,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - premium-cremmison-grapes",
@@ -6644,8 +7165,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported- black-grapes",
@@ -6653,8 +7174,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-scarlett-grapes",
@@ -6662,8 +7183,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 22000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-kastinaa- abu farw",
@@ -6671,8 +7192,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 19900,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Grade-A-Tomato-wafra-479987",
@@ -6680,8 +7201,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - sowab-Cucumber-wafra-32594",
@@ -6689,8 +7210,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Carrot-wafra-32634",
@@ -6698,8 +7219,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 1500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Eggplant-wafra-33091",
@@ -6707,8 +7228,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Black-Eggplants-wafra-32608",
@@ -6716,8 +7237,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - White-Eggplants-wafra-32607",
@@ -6725,8 +7246,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Grade-A-Mixed-Capsicum-wafra-287358",
@@ -6734,8 +7255,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 8000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Potato-for-Frying-wafra-157967",
@@ -6743,8 +7264,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2800,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Baby-Potato-wafra-662685",
@@ -6752,8 +7273,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Sweet-Potatoes-wafra-32882",
@@ -6761,8 +7282,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Beet-wafra-377134",
@@ -6770,8 +7291,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Taro-wafra-32640",
@@ -6779,8 +7300,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Red-Radish-wafra-32598",
@@ -6788,8 +7309,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Red-Onions-wafra-32762",
@@ -6797,8 +7318,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - White-Onion-wafra-32763",
@@ -6806,8 +7327,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - small-Onions-wafra-32762",
@@ -6815,8 +7336,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Local-Garlic-wafra-32761",
@@ -6824,8 +7345,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 10000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Chinese-Garlic-wafra-32760",
@@ -6833,8 +7354,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 4000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Zucchini-wafra-32609",
@@ -6842,8 +7363,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Balady-Lemon-wafra-32483",
@@ -6851,8 +7372,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 5000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Adalia-Lemon-wafra-32485",
@@ -6860,8 +7381,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 5000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - fool-greeen",
@@ -6869,8 +7390,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 4500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - fresh-peans-basla",
@@ -6878,8 +7399,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 5000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Brocolli-wafra-32820",
@@ -6887,8 +7408,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 8000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - small-mahshi-Cabbage-wafra-32603-per piece",
@@ -6896,8 +7417,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 3000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - medium-mahshi-Cabbage-wafra-32603-per piece",
@@ -6905,8 +7426,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 4000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - large-mahshi-Cabbage-wafra-32603-per piece",
@@ -6914,8 +7435,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 5000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - italian-sugary-apples-kg",
@@ -6923,8 +7444,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 9000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - imported-mandarin-kg",
@@ -6932,8 +7453,8 @@
     "storeId": "aswaqaljohr",
     "pricePiastres": 2500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر 2026"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر 2026"
   },
   {
     "priceId": "aswaqaljohr - Iceberg-wafra-218900",
@@ -8958,19 +9479,19 @@
     "priceId": "eletewi - white-fresh-chicken",
     "variantId": "white-fresh-chicken",
     "storeId": "eletewi",
-    "pricePiastres": 8300,
+    "pricePiastres": 8600,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - red-fresh-chicken",
     "variantId": "red-fresh-chicken",
     "storeId": "eletewi",
-    "pricePiastres": 12000,
+    "pricePiastres": 12500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - home-raised chicken",
@@ -8978,8 +9499,8 @@
     "storeId": "eletewi",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - balady shamourt rabbits",
@@ -8987,8 +9508,8 @@
     "storeId": "eletewi",
     "pricePiastres": 17000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - morgan ducks",
@@ -8996,8 +9517,8 @@
     "storeId": "eletewi",
     "pricePiastres": 16000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - balady roumy roaster",
@@ -9005,8 +9526,8 @@
     "storeId": "eletewi",
     "pricePiastres": 17500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - bashayer semman",
@@ -9014,8 +9535,8 @@
     "storeId": "eletewi",
     "pricePiastres": 20000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - moled duck",
@@ -9023,17 +9544,17 @@
     "storeId": "eletewi",
     "pricePiastres": 16000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Chicken Breast Fillet",
     "variantId": "Chicken Breast Fillet",
     "storeId": "eletewi",
-    "pricePiastres": 23000,
+    "pricePiastres": 24000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Chicken Breast Bone In",
@@ -9041,8 +9562,8 @@
     "storeId": "eletewi",
     "pricePiastres": 17000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Chicken Wings",
@@ -9050,8 +9571,8 @@
     "storeId": "eletewi",
     "pricePiastres": 7000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Boneless Chicken Legs",
@@ -9059,17 +9580,17 @@
     "storeId": "eletewi",
     "pricePiastres": 20000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Chicken Legs",
     "variantId": "Chicken Legs",
     "storeId": "eletewi",
-    "pricePiastres": 11500,
+    "pricePiastres": 12000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Chicken Drumstick",
@@ -9077,8 +9598,8 @@
     "storeId": "eletewi",
     "pricePiastres": 15000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - mock-pigeon-chicken-kg",
@@ -9086,8 +9607,8 @@
     "storeId": "eletewi",
     "pricePiastres": 20000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Chicken Liver",
@@ -9095,8 +9616,8 @@
     "storeId": "eletewi",
     "pricePiastres": 14000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Grined Boneless Chicken Breast",
@@ -9104,8 +9625,8 @@
     "storeId": "eletewi",
     "pricePiastres": 25000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - Grined Boneless Chicken Legs",
@@ -9113,8 +9634,8 @@
     "storeId": "eletewi",
     "pricePiastres": 21000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - chicken-breast-bone-in-with-wing-neck-kg",
@@ -9122,8 +9643,8 @@
     "storeId": "eletewi",
     "pricePiastres": 16000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - chicken-thigh-without-drumstick-kg",
@@ -9131,8 +9652,8 @@
     "storeId": "eletewi",
     "pricePiastres": 10000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - chicken-liver-gizzards-mix-kg",
@@ -9140,8 +9661,8 @@
     "storeId": "eletewi",
     "pricePiastres": 14000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - chicken-carcass-with-wing-kg",
@@ -9149,8 +9670,8 @@
     "storeId": "eletewi",
     "pricePiastres": 5000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - zaghalel-pigeon-pair",
@@ -9158,8 +9679,8 @@
     "storeId": "eletewi",
     "pricePiastres": 25000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - semman-omahat",
@@ -9167,8 +9688,8 @@
     "storeId": "eletewi",
     "pricePiastres": 23000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - brazilian-minced-beef-frozen-kg",
@@ -9176,8 +9697,8 @@
     "storeId": "eletewi",
     "pricePiastres": 40000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - brazilian-beef-liver-frozen-kg",
@@ -9185,8 +9706,8 @@
     "storeId": "eletewi",
     "pricePiastres": 27000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - brazilian-beef-fillet-frozen-kg",
@@ -9194,8 +9715,8 @@
     "storeId": "eletewi",
     "pricePiastres": 42000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "eletewi - minced-chicken-breast-thigh-frozen-kg",
@@ -9203,17 +9724,17 @@
     "storeId": "eletewi",
     "pricePiastres": 23500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - white-fresh-chicken",
     "variantId": "white-fresh-chicken",
     "storeId": "farkhahanem",
-    "pricePiastres": 8600,
+    "pricePiastres": 8900,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - red-fresh-chicken",
@@ -9221,8 +9742,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 11500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - home-raised chicken",
@@ -9230,8 +9751,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 14500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - Chicken Breast Bone In",
@@ -9239,8 +9760,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 17000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - Chicken Breast Fillet",
@@ -9248,8 +9769,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 23000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - Chicken Legs",
@@ -9257,8 +9778,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 10500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - Boneless Chicken Legs",
@@ -9266,8 +9787,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 19000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - mock-pigeon-chicken-kg",
@@ -9275,8 +9796,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 17000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - Chicken Drumstick",
@@ -9284,8 +9805,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 14000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - Chicken Wings",
@@ -9293,8 +9814,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 6500,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - Chicken Liver",
@@ -9302,8 +9823,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 11000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "farkhahanem - Chicken Kidnies",
@@ -9311,8 +9832,8 @@
     "storeId": "farkhahanem",
     "pricePiastres": 11000,
     "priceType": "regular",
-    "observationDate": "2026-12-30",
-    "sourceAr": "قائمة أسعار المتجر يوم 30 ديسمبر"
+    "observationDate": "2026-12-31",
+    "sourceAr": "قائمة أسعار المتجر يوم 31 ديسمبر"
   },
   {
     "priceId": "Set Al Sham - new damietta- Shawerma Sandwich Medium-Set Al Sham-cat_shawerma",

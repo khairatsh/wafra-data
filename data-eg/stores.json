@@ -572,5 +572,17 @@
       "dept_spices"
     ],
     "featuredInCat": true
+  },
+  {
+    "storeId": "megahedbasha-newdamietta",
+    "storeNameAr": "جزارة مجاهد باشا",
+    "storeNameEn": "Megahed Basha Butcher's",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/stores/megahedbasha.webp",
+    "homeScreenDisplay": true,
+    "categoryId": "cat_butchers",
+    "departmentIds": [
+      "dept_fresh"
+    ],
+    "featuredInCat": true
   }
 ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 11,
-  "dataVersion": "2026.12.31.001",
+  "dataVersion": "2026.12.31.002",
   "files": {
     "locations": "locations.json",
     "categories": "categories.json",

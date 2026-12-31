@@ -853,6 +853,50 @@
     ]
   },
   {
+    "productId": "fox-juice-250ml",
+    "productNameAr": "عصير",
+    "brandAr": "فوكس",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/fox-juice-250ml.webp",
+    "variants": [
+      {
+        "variantId": "fox-juice-250ml",
+        "packageSize": 250,
+        "unit": "مل",
+        "attributesAr": "أنواع مختلفة"
+      }
+    ]
+  },
+  {
+    "productId": "latino-gold-instant-coffee-100g",
+    "productNameAr": "قهوة سريعة التحضير جولد",
+    "brandAr": "لاتينو",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/latino-gold-instant-coffee-100g.webp",
+    "variants": [
+      {
+        "variantId": "latino-gold-instant-coffee-100g",
+        "packageSize": 100,
+        "unit": "جم",
+        "attributesAr": "مستورد، برطمان"
+      }
+    ]
+  },
+  {
+    "productId": "rabea-strongest-tea-100bags",
+    "productNameAr": "شاي ناعم الأقوى",
+    "brandAr": "ربيع",
+    "categoryId": "cat_beverages",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rabea-strongest-tea-100bags.webp",
+    "variants": [
+      {
+        "variantId": "rabea-strongest-tea-100bags",
+        "packageSize": 100,
+        "unit": "فتلة"
+      }
+    ]
+  },
+  {
     "productId": "mink-shower-gel-1-4l",
     "productNameAr": "صابون سائل للاستحمام",
     "brandAr": "مينك",
@@ -1055,6 +1099,95 @@
         "variantId": "fax-soap-pack",
         "packageSize": 1,
         "unit": "ربطة"
+      }
+    ]
+  },
+  {
+    "productId": "mood-shower-gel-750ml",
+    "productNameAr": "صابون سائل للاستحمام",
+    "brandAr": "موود",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mood-shower-gel-750ml.webp",
+    "variants": [
+      {
+        "variantId": "mood-shower-gel-750ml",
+        "packageSize": 750,
+        "unit": "مل",
+        "attributesAr": "أنواع مختلفة"
+      }
+    ]
+  },
+  {
+    "productId": "rivoli-soap-2x165g",
+    "productNameAr": "صابون",
+    "brandAr": "ريفولي",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rivoli-soap-2x165g.webp",
+    "variants": [
+      {
+        "variantId": "rivoli-soap-2x165g",
+        "packageSize": 330,
+        "unit": "جم",
+        "attributesAr": "قطعتان، القطعة 165 جم"
+      }
+    ]
+  },
+  {
+    "productId": "joy-soap-2x165g",
+    "productNameAr": "صابون",
+    "brandAr": "جوي",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/joy-soap-2x165g.webp",
+    "variants": [
+      {
+        "variantId": "joy-soap-2x165g",
+        "packageSize": 330,
+        "unit": "جم",
+        "attributesAr": "قطعتان، القطعة 165 جم"
+      }
+    ]
+  },
+  {
+    "productId": "rexona-women-spray-150ml",
+    "productNameAr": "سبراي حريمي",
+    "brandAr": "ريكسونا",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/rexona-women-spray-150ml.webp",
+    "variants": [
+      {
+        "variantId": "rexona-women-spray-150ml",
+        "packageSize": 150,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "garnier-fast-fairness-face-wash-100ml",
+    "productNameAr": "غسول وجه",
+    "brandAr": "غارنييه",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/garnier-fast-fairness-face-wash-100ml.webp",
+    "variants": [
+      {
+        "variantId": "garnier-fast-fairness-face-wash-100ml",
+        "packageSize": 100,
+        "unit": "مل",
+        "attributesAr": "فاست فيرنس بخلاصة الليمون"
+      }
+    ]
+  },
+  {
+    "productId": "pure-roll-on-50ml",
+    "productNameAr": "رول أون",
+    "brandAr": "بيور",
+    "categoryId": "cat_body&bath",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/pure-roll-on-50ml.webp",
+    "variants": [
+      {
+        "variantId": "pure-roll-on-50ml",
+        "packageSize": 50,
+        "unit": "مل",
+        "attributesAr": "حريمي / رجالي"
       }
     ]
   },
@@ -1859,6 +1992,111 @@
         "packageSize": 1,
         "unit": "عبوة",
         "attributesAr": "أصفر"
+      }
+    ]
+  },
+  {
+    "productId": "oxi-dish-liquid-lemon-2-5l",
+    "productNameAr": "صابون أطباق سائل",
+    "brandAr": "أوكسي",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/oxi-dish-liquid-lemon-2-5l.webp",
+    "variants": [
+      {
+        "variantId": "oxi-dish-liquid-lemon-2-5l",
+        "packageSize": 2.5,
+        "unit": "لتر",
+        "attributesAr": "ليمون"
+      }
+    ]
+  },
+  {
+    "productId": "mood-hand-wash-500ml",
+    "productNameAr": "صابون يدين سائل",
+    "brandAr": "موود",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/mood-hand-wash-500ml.webp",
+    "variants": [
+      {
+        "variantId": "mood-hand-wash-500ml",
+        "packageSize": 500,
+        "unit": "مل",
+        "attributesAr": "أنواع مختلفة"
+      }
+    ]
+  },
+  {
+    "productId": "shiny-dish-liquid-lemon-4kg",
+    "productNameAr": "صابون أطباق سائل",
+    "brandAr": "شايني",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/shiny-dish-liquid-lemon-4kg.webp",
+    "variants": [
+      {
+        "variantId": "shiny-dish-liquid-lemon-4kg",
+        "packageSize": 4,
+        "unit": "كجم",
+        "attributesAr": "ليمون"
+      }
+    ]
+  },
+  {
+    "productId": "city-rose-tissues-500x3",
+    "productNameAr": "مناديل وجه",
+    "brandAr": "سيتي روز",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/city-rose-tissues-500x3.webp",
+    "variants": [
+      {
+        "variantId": "city-rose-tissues-500x3",
+        "packageSize": 3,
+        "unit": "عبوة",
+        "attributesAr": "ميديام، العبوة 500 منديل"
+      }
+    ]
+  },
+  {
+    "productId": "persil-power-gel-lavender-3-9kg",
+    "productNameAr": "جل غسيل",
+    "brandAr": "برسيل",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/persil-power-gel-lavender-3-9kg.webp",
+    "variants": [
+      {
+        "variantId": "persil-power-gel-lavender-3-9kg",
+        "packageSize": 3.9,
+        "unit": "كجم",
+        "attributesAr": "باور جل لافندر"
+      }
+    ]
+  },
+  {
+    "productId": "persil-black-gel-800g",
+    "productNameAr": "جل غسيل للملابس السوداء",
+    "brandAr": "برسيل",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/persil-black-gel-800g.webp",
+    "variants": [
+      {
+        "variantId": "persil-black-gel-800g",
+        "packageSize": 800,
+        "unit": "جم",
+        "attributesAr": "كلاسيك"
+      }
+    ]
+  },
+  {
+    "productId": "persil-gel-lavender-black-bundle",
+    "productNameAr": "عرض برسيل جل لافندر + برسيل أسود",
+    "brandAr": "برسيل",
+    "categoryId": "cat_cleaning",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/persil-gel-lavender-black-bundle.webp",
+    "variants": [
+      {
+        "variantId": "persil-gel-lavender-black-bundle",
+        "packageSize": 1,
+        "unit": "عرض",
+        "attributesAr": "جل لافندر 3.9 كجم + جل للملابس السوداء 800 جم"
       }
     ]
   },
@@ -2738,6 +2976,50 @@
     ]
   },
   {
+    "productId": "panda-triangles-16",
+    "productNameAr": "جبنة مثلثات",
+    "brandAr": "باندا",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/panda-triangles-16.webp",
+    "variants": [
+      {
+        "variantId": "panda-triangles-16",
+        "packageSize": 16,
+        "unit": "قطعة"
+      }
+    ]
+  },
+  {
+    "productId": "danone-dango-milk-190ml",
+    "productNameAr": "لبن بنكهات",
+    "brandAr": "دانون دانجو",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/danone-dango-milk-190ml.webp",
+    "variants": [
+      {
+        "variantId": "danone-dango-milk-190ml",
+        "packageSize": 190,
+        "unit": "مل",
+        "attributesAr": "شوكولاتة / موز / فراولة"
+      }
+    ]
+  },
+  {
+    "productId": "yasmina-butter-mix-1kg",
+    "productNameAr": "زبدة ميكس",
+    "brandAr": "ياسمينا",
+    "categoryId": "cat_dairies",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/yasmina-butter-mix-1kg.webp",
+    "variants": [
+      {
+        "variantId": "yasmina-butter-mix-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "بيضاء / صفراء، مجمدة"
+      }
+    ]
+  },
+  {
     "productId": "Fresh Eggs RED - 30 pcs, No Brand Name carton pack",
     "productNameAr": "بيض أحمر",
     "productNameEn": "Red Eggs",
@@ -3087,6 +3369,126 @@
         "packageSize": 40,
         "unit": "فوطة",
         "attributesAr": "ماكسي ناعمة، سميكة"
+      }
+    ]
+  },
+  {
+    "productId": "happies-size1-60",
+    "productNameAr": "حفاضات أطفال مقاس 1",
+    "brandAr": "هابيز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/happies-size1-60.webp",
+    "variants": [
+      {
+        "variantId": "happies-size1-60",
+        "packageSize": 60,
+        "unit": "حفاضة",
+        "attributesAr": "حديثي الولادة، 2 إلى 5 كجم"
+      }
+    ]
+  },
+  {
+    "productId": "happies-size2-58",
+    "productNameAr": "حفاضات أطفال مقاس 2",
+    "brandAr": "هابيز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/happies-size2-58.webp",
+    "variants": [
+      {
+        "variantId": "happies-size2-58",
+        "packageSize": 58,
+        "unit": "حفاضة",
+        "attributesAr": "3 إلى 6 كجم"
+      }
+    ]
+  },
+  {
+    "productId": "happies-size3-58",
+    "productNameAr": "حفاضات أطفال مقاس 3",
+    "brandAr": "هابيز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/happies-size3-58.webp",
+    "variants": [
+      {
+        "variantId": "happies-size3-58",
+        "packageSize": 58,
+        "unit": "حفاضة",
+        "attributesAr": "5 إلى 9 كجم"
+      }
+    ]
+  },
+  {
+    "productId": "happies-size4-58",
+    "productNameAr": "حفاضات أطفال مقاس 4",
+    "brandAr": "هابيز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/happies-size4-58.webp",
+    "variants": [
+      {
+        "variantId": "happies-size4-58",
+        "packageSize": 58,
+        "unit": "حفاضة",
+        "attributesAr": "8 إلى 16 كجم"
+      }
+    ]
+  },
+  {
+    "productId": "happies-size5-58",
+    "productNameAr": "حفاضات أطفال مقاس 5",
+    "brandAr": "هابيز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/happies-size5-58.webp",
+    "variants": [
+      {
+        "variantId": "happies-size5-58",
+        "packageSize": 58,
+        "unit": "حفاضة",
+        "attributesAr": "12 إلى 20 كجم"
+      }
+    ]
+  },
+  {
+    "productId": "happies-size6-48",
+    "productNameAr": "حفاضات أطفال مقاس 6",
+    "brandAr": "هابيز",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/happies-size6-48.webp",
+    "variants": [
+      {
+        "variantId": "happies-size6-48",
+        "packageSize": 48,
+        "unit": "حفاضة",
+        "attributesAr": "أكثر من 17 كجم"
+      }
+    ]
+  },
+  {
+    "productId": "private-super-30pads",
+    "productNameAr": "فوط صحية ماكسي سوبر بالأجنحة",
+    "brandAr": "برايفت",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/private-super-30pads.webp",
+    "variants": [
+      {
+        "variantId": "private-super-30pads",
+        "packageSize": 30,
+        "unit": "فوطة",
+        "attributesAr": "20 فوطة + 10 مجانًا"
+      }
+    ]
+  },
+  {
+    "productId": "private-night-24pads",
+    "productNameAr": "فوط صحية ماكسي ليلي بالأجنحة",
+    "brandAr": "برايفت",
+    "categoryId": "cat_feminine&babycare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/private-night-24pads.webp",
+    "variants": [
+      {
+        "variantId": "private-night-24pads",
+        "packageSize": 24,
+        "unit": "فوطة",
+        "attributesAr": "16 فوطة + 8 مجانًا"
       }
     ]
   },
@@ -3589,6 +3991,19 @@
     "variants": [
       {
         "variantId": "seabass-medium-kg",
+        "packageSize": 1,
+        "unit": "كيلو"
+      }
+    ]
+  },
+  {
+    "productId": "balady-sardine-kg",
+    "productNameAr": "سردين بلدي",
+    "categoryId": "cat_freshfish",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/frozen-sardine-kg.webp",
+    "variants": [
+      {
+        "variantId": "balady-sardine-kg",
         "packageSize": 1,
         "unit": "كيلو"
       }
@@ -5289,6 +5704,92 @@
         "unitEn": "Kg",
         "attributesAr": "بيت كلاوي ضاني",
         "attributesEn": "Balady Lamb Tenderloin"
+      }
+    ]
+  },
+  {
+    "productId": "veal-ajali-kg",
+    "productNameAr": "لحم عجالي",
+    "categoryId": "cat_freshmeat",
+    "variants": [
+      {
+        "variantId": "veal-ajali-kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "lamb-meat-kg",
+    "productNameAr": "لحم ضاني",
+    "categoryId": "cat_freshmeat",
+    "variants": [
+      {
+        "variantId": "lamb-meat-kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "kaware-large-kg",
+    "productNameAr": "كوارع",
+    "categoryId": "cat_freshmeat",
+    "variants": [
+      {
+        "variantId": "kaware-large-kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "كبيرة"
+      }
+    ]
+  },
+  {
+    "productId": "kersha-kg",
+    "productNameAr": "كرشة",
+    "categoryId": "cat_freshmeat",
+    "variants": [
+      {
+        "variantId": "kersha-kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "head-meat-kg",
+    "productNameAr": "لحمة راس",
+    "categoryId": "cat_freshmeat",
+    "variants": [
+      {
+        "variantId": "head-meat-kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "hawawshi-mix-kg",
+    "productNameAr": "خلطة حواوشي",
+    "categoryId": "cat_freshmeat",
+    "variants": [
+      {
+        "variantId": "hawawshi-mix-kg",
+        "packageSize": 1,
+        "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "hawawshi-raw-piece",
+    "productNameAr": "حواوشي",
+    "categoryId": "cat_freshmeat",
+    "variants": [
+      {
+        "variantId": "hawawshi-raw-piece",
+        "packageSize": 1,
+        "unit": "قطعة",
+        "attributesAr": "جاهز للتسوية"
       }
     ]
   },
@@ -7298,6 +7799,21 @@
     ]
   },
   {
+    "productId": "lahimy-minced-beef-frozen-1kg",
+    "productNameAr": "مفروم بقري",
+    "brandAr": "اللحيمي",
+    "categoryId": "cat_frozenmeat",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/lahimy-minced-beef-frozen-1kg.webp",
+    "variants": [
+      {
+        "variantId": "lahimy-minced-beef-frozen-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "مجمد"
+      }
+    ]
+  },
+  {
     "productId": "jefrix molokhia makhroota 400 gm",
     "productNameAr": "ملوخية",
     "brandAr": "جيفركس",
@@ -7309,6 +7825,36 @@
         "packageSize": 400,
         "unit": "جم",
         "attributesAr": "مخروطة"
+      }
+    ]
+  },
+  {
+    "productId": "montana-okra-fine-400g",
+    "productNameAr": "بامية فاين",
+    "brandAr": "مونتانا",
+    "categoryId": "cat_frozenvegetables",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/montana-okra-fine-400g.webp",
+    "variants": [
+      {
+        "variantId": "montana-okra-fine-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "مجمدة"
+      }
+    ]
+  },
+  {
+    "productId": "montana-molokhia-400g",
+    "productNameAr": "ملوخية",
+    "brandAr": "مونتانا",
+    "categoryId": "cat_frozenvegetables",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/montana-molokhia-400g.webp",
+    "variants": [
+      {
+        "variantId": "montana-molokhia-400g",
+        "packageSize": 400,
+        "unit": "جم",
+        "attributesAr": "مجمدة"
       }
     ]
   },
@@ -8917,6 +9463,78 @@
     ]
   },
   {
+    "productId": "sheraton-natural-ghee-400g",
+    "productNameAr": "سمن طبيعي",
+    "brandAr": "شيراتون",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sheraton-natural-ghee-400g.webp",
+    "variants": [
+      {
+        "variantId": "sheraton-natural-ghee-400g",
+        "packageSize": 400,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "elmizan-tahina-225g",
+    "productNameAr": "طحينة",
+    "brandAr": "الرشيدي الميزان",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elmizan-tahina-225g.webp",
+    "variants": [
+      {
+        "variantId": "elmizan-tahina-225g",
+        "packageSize": 225,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "elmizan-halawa-plain-700g",
+    "productNameAr": "حلاوة طحينية سادة",
+    "brandAr": "الرشيدي الميزان",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/elmizan-halawa-plain-700g.webp",
+    "variants": [
+      {
+        "variantId": "elmizan-halawa-plain-700g",
+        "packageSize": 700,
+        "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "heinz-ketchup-doypack-2x285g",
+    "productNameAr": "كاتشب",
+    "brandAr": "هاينز",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/heinz-ketchup-doypack-2x285g.webp",
+    "variants": [
+      {
+        "variantId": "heinz-ketchup-doypack-2x285g",
+        "packageSize": 570,
+        "unit": "جم",
+        "attributesAr": "دوباك، قطعتان، القطعة 285 جم"
+      }
+    ]
+  },
+  {
+    "productId": "gawaher-pasta-350g",
+    "productNameAr": "مكرونة",
+    "brandAr": "جواهر",
+    "categoryId": "cat_kitchenstaples",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/gawaher-pasta-350g.webp",
+    "variants": [
+      {
+        "variantId": "gawaher-pasta-350g",
+        "packageSize": 350,
+        "unit": "جم",
+        "attributesAr": "عدة أشكال"
+      }
+    ]
+  },
+  {
     "productId": "lg-gtf402sban",
     "productNameAr": "ثلاجة 401 لتر ديجيتال",
     "brandAr": "إل جي",
@@ -9587,6 +10205,35 @@
     ]
   },
   {
+    "productId": "safi-extra-virgin-olive-oil-250ml",
+    "productNameAr": "زيت زيتون بكر ممتاز",
+    "brandAr": "صافي",
+    "categoryId": "cat_oliveoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/safi-extra-virgin-olive-oil-250ml.webp",
+    "variants": [
+      {
+        "variantId": "safi-extra-virgin-olive-oil-250ml",
+        "packageSize": 250,
+        "unit": "مل"
+      }
+    ]
+  },
+  {
+    "productId": "signal-cavity-fighter-120ml",
+    "productNameAr": "معجون أسنان",
+    "brandAr": "سيجنال",
+    "categoryId": "cat_oralcare",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/signal-cavity-fighter-120ml.webp",
+    "variants": [
+      {
+        "variantId": "signal-cavity-fighter-120ml",
+        "packageSize": 120,
+        "unit": "مل",
+        "attributesAr": "مكافح للتسوس"
+      }
+    ]
+  },
+  {
     "productId": "Mini Pancake Nutella-Set Al Sham-cat_pastry",
     "productNameAr": "ميني بان كيك نوتيلا",
     "productNameEn": "Mini Pancake Nutella",
@@ -10204,6 +10851,21 @@
         "variantId": "basmati-rice-grade2-1kg",
         "packageSize": 1,
         "unit": "كجم"
+      }
+    ]
+  },
+  {
+    "productId": "daria-golden-rice-thai-1kg",
+    "productNameAr": "أرز ذهبي",
+    "brandAr": "دريا",
+    "categoryId": "cat_rice",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/daria-golden-rice-thai-1kg.webp",
+    "variants": [
+      {
+        "variantId": "daria-golden-rice-thai-1kg",
+        "packageSize": 1,
+        "unit": "كجم",
+        "attributesAr": "تايلاندي طويل الحبة"
       }
     ]
   },
@@ -14273,6 +14935,20 @@
         "variantId": "flaxseed-hot-oil-125g",
         "packageSize": 125,
         "unit": "جم"
+      }
+    ]
+  },
+  {
+    "productId": "sahar-blended-oil-4l",
+    "productNameAr": "زيت خليط",
+    "brandAr": "سهر",
+    "categoryId": "cat_vegoil",
+    "imageUrl": "https://khairatsh.github.io/wafra-data/images/products/sahar-blended-oil-4l.webp",
+    "variants": [
+      {
+        "variantId": "sahar-blended-oil-4l",
+        "packageSize": 4,
+        "unit": "لتر"
       }
     ]
   },

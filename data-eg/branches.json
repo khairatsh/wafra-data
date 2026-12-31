@@ -2726,5 +2726,16 @@
     "addressAr": "غير متاح",
     "addressEn": "Not available",
     "category": "cat_spicesstore"
+  },
+  {
+    "branchId": "megahedbasha - eg_damietta - newdamietta",
+    "storeId": "megahedbasha-newdamietta",
+    "branchNameAr": "جزارة مجاهد باشا",
+    "branchNameEn": "Megahed Basha Butcher's",
+    "governorateId": "eg_damietta",
+    "cityId": "newdamietta",
+    "addressAr": "دمياط الجديدة",
+    "addressEn": "New Damietta",
+    "category": "cat_butchers"
   }
 ]
