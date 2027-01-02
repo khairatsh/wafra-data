@@ -7688,8 +7688,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 17000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tilapia-small-kg",
@@ -7697,17 +7697,17 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 8500,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tilapia-medium-kg",
     "variantId": "tilapia-medium-kg",
     "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 11000,
+    "pricePiastres": 10500,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tilapia-large-kg",
@@ -7715,17 +7715,17 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 12000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tobar-mullet-small-kg",
     "variantId": "tobar-mullet-small-kg",
     "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 13500,
+    "pricePiastres": 14000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tobar-mullet-medium-kg",
@@ -7733,8 +7733,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 17500,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - tobar-mullet-with-roe-kg",
@@ -7742,17 +7742,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 28000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
-  },
-  {
-    "priceId": "elsehrawyfish-newdamietta - balady-shrimp-small-kg",
-    "variantId": "balady-shrimp-small-kg",
-    "storeId": "elsehrawyfish-newdamietta",
-    "pricePiastres": 50000,
-    "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - balady-shrimp-medium-kg",
@@ -7760,8 +7751,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 58000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - balady-shrimp-large-kg",
@@ -7769,8 +7760,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 60000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - balady-shrimp-jumbo-kg",
@@ -7778,8 +7769,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 100000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - eel-hanshan-kg",
@@ -7787,8 +7778,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 55000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "elsehrawyfish-newdamietta - balady-sardine-kg",
@@ -7796,8 +7787,8 @@
     "storeId": "elsehrawyfish-newdamietta",
     "pricePiastres": 16000,
     "priceType": "regular",
-    "observationDate": "2026-12-31",
-    "sourceAr": "قائمة أسعار المتجر يوم الخميس 31 ديسمبر"
+    "observationDate": "2027-01-02",
+    "sourceAr": "قائمة أسعار المتجر يوم السبت 2 يناير"
   },
   {
     "priceId": "aswaqaljohr - Balady-Bananas-wafra-458546",
@@ -14319,5 +14310,990 @@
     "observationDate": "2026-12-30",
     "validUntil": "2027-01-01",
     "sourceAr": "مجلة الخضار والفاكهة - أسواق القواس من 30 ديسمبر حتى 1 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - royal-herbs-20bags",
+    "variantId": "royal-herbs-20bags",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2275,
+    "regularPricePiastres": 2500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - nescafe-3in1-original-box-24x18g",
+    "variantId": "nescafe-3in1-original-box-24x18g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 13500,
+    "regularPricePiastres": 14900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - nesquik-chocolate-135g",
+    "variantId": "nesquik-chocolate-135g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 6200,
+    "regularPricePiastres": 6800,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - nescafe-3in1-milky-box-12x20g",
+    "variantId": "nescafe-3in1-milky-box-12x20g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 12000,
+    "regularPricePiastres": 13000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - nescafe-3in1-shot-box-24x9g",
+    "variantId": "nescafe-3in1-shot-box-24x9g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 7600,
+    "regularPricePiastres": 8200,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - eau-o-water-carton-20x600ml",
+    "variantId": "eau-o-water-carton-20x600ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 9500,
+    "regularPricePiastres": 10000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - lipton-yellow-label-loose-100g",
+    "variantId": "lipton-yellow-label-loose-100g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2750,
+    "regularPricePiastres": 3200,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - corona-raw-cocoa-75g",
+    "variantId": "corona-raw-cocoa-75g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 6500,
+    "regularPricePiastres": 7200,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - shana-honey-clover-950g",
+    "variantId": "shana-honey-clover-950g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 19000,
+    "regularPricePiastres": 21000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - shana-nuts-honey-470g",
+    "variantId": "shana-nuts-honey-470g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 15900,
+    "regularPricePiastres": 17000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - healthy-sweet-corn-400g",
+    "variantId": "healthy-sweet-corn-400g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 3800,
+    "regularPricePiastres": 4200,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - haneyah-beef-340g",
+    "variantId": "haneyah-beef-340g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 4400,
+    "regularPricePiastres": 4900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - best-beef-canned-340g",
+    "variantId": "best-beef-canned-340g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 5990,
+    "regularPricePiastres": 6500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - healthy-fava-plain-400g",
+    "variantId": "healthy-fava-plain-400g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 1700,
+    "regularPricePiastres": 1900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - masreya-pasta-450g",
+    "variantId": "masreya-pasta-450g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2075,
+    "regularPricePiastres": 2400,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-pastrami-luncheon-1kg",
+    "variantId": "freshfood-pastrami-luncheon-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 24500,
+    "regularPricePiastres": 27500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-assorted-luncheon-1kg",
+    "variantId": "freshfood-assorted-luncheon-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 21500,
+    "regularPricePiastres": 24000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-smoked-turkey-1kg",
+    "variantId": "freshfood-smoked-turkey-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 32500,
+    "regularPricePiastres": 40000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-beef-luncheon-1kg",
+    "variantId": "freshfood-beef-luncheon-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 15500,
+    "regularPricePiastres": 17500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - almarai-assorted-luncheon-1kg",
+    "variantId": "almarai-assorted-luncheon-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 21000,
+    "regularPricePiastres": 27000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - dreem-whipped-topping-45g",
+    "variantId": "dreem-whipped-topping-45g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 1850,
+    "regularPricePiastres": 2100,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - dreem-vanilla-100x2g",
+    "variantId": "dreem-vanilla-100x2g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 9750,
+    "regularPricePiastres": 10900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - knorr-vegetar-35g",
+    "variantId": "knorr-vegetar-35g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 450,
+    "regularPricePiastres": 550,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - slite-sunflower-oil-750ml",
+    "variantId": "slite-sunflower-oil-750ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 7700,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - slite-sunflower-oil-2-25l",
+    "variantId": "slite-sunflower-oil-2-25l",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 22600,
+    "regularPricePiastres": 24000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - hanady-blended-oil-1l",
+    "variantId": "hanady-blended-oil-1l",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 9400,
+    "regularPricePiastres": 10500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - hanady-blended-oil-700ml",
+    "variantId": "hanady-blended-oil-700ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 7100,
+    "regularPricePiastres": 7500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - hala-sunflower-oil-700ml",
+    "variantId": "hala-sunflower-oil-700ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 8300,
+    "regularPricePiastres": 8800,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - alya-blended-oil-2-1l",
+    "variantId": "alya-blended-oil-2-1l",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 19300,
+    "regularPricePiastres": 20500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - spritz-cooking-spray-200ml",
+    "variantId": "spritz-cooking-spray-200ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 16500,
+    "regularPricePiastres": 18000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - almarai-full-cream-milk-1-5l",
+    "variantId": "almarai-full-cream-milk-1-5l",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 6900,
+    "regularPricePiastres": 7750,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-beef-kofta-900g",
+    "variantId": "freshfood-beef-kofta-900g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 19900,
+    "regularPricePiastres": 22000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-beef-kofta-350g",
+    "variantId": "freshfood-beef-kofta-350g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 8500,
+    "regularPricePiastres": 9500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-beef-burger-8pcs",
+    "variantId": "freshfood-beef-burger-8pcs",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 8500,
+    "regularPricePiastres": 9500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-beef-sausage-900g",
+    "variantId": "freshfood-beef-sausage-900g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 21500,
+    "regularPricePiastres": 23000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - freshfood-beef-sausage-350g",
+    "variantId": "freshfood-beef-sausage-350g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 9500,
+    "regularPricePiastres": 10500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - nouryano-beef-burger-800g",
+    "variantId": "nouryano-beef-burger-800g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 23000,
+    "regularPricePiastres": 26000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - nouryano-beef-kofta-800g",
+    "variantId": "nouryano-beef-kofta-800g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 23000,
+    "regularPricePiastres": 26000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - popcorn-corn-1kg",
+    "variantId": "popcorn-corn-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 4600,
+    "regularPricePiastres": 7000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - wheat-husked-1kg",
+    "variantId": "wheat-husked-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2600,
+    "regularPricePiastres": 3000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - chickpeas-sham-1kg",
+    "variantId": "chickpeas-sham-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 8800,
+    "regularPricePiastres": 9500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - downy-concentrate-softener-1l",
+    "variantId": "downy-concentrate-softener-1l",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 15900,
+    "regularPricePiastres": 20000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - bonux-automatic-powder-4-5kg",
+    "variantId": "bonux-automatic-powder-4-5kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 24000,
+    "regularPricePiastres": 26500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - tide-automatic-powder-2-5kg",
+    "variantId": "tide-automatic-powder-2-5kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 17700,
+    "regularPricePiastres": 19800,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - ariel-automatic-powder-2-9kg",
+    "variantId": "ariel-automatic-powder-2-9kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 19900,
+    "regularPricePiastres": 22400,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - ariel-automatic-powder-6kg",
+    "variantId": "ariel-automatic-powder-6kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 39900,
+    "regularPricePiastres": 44900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - oxi-automatic-powder-9kg",
+    "variantId": "oxi-automatic-powder-9kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 49000,
+    "regularPricePiastres": 52000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - oxi-automatic-powder-2-5kg",
+    "variantId": "oxi-automatic-powder-2-5kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 19000,
+    "regularPricePiastres": 20500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - oxi-automatic-gel-3kg",
+    "variantId": "oxi-automatic-gel-3kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 22900,
+    "regularPricePiastres": 24500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - persil-automatic-powder-5kg",
+    "variantId": "persil-automatic-powder-5kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 32500,
+    "regularPricePiastres": 37000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - xtra-automatic-powder-8kg",
+    "variantId": "xtra-automatic-powder-8kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 39900,
+    "regularPricePiastres": 46000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - velveta-sport-gel-1-5l",
+    "variantId": "velveta-sport-gel-1-5l",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 7500,
+    "regularPricePiastres": 9900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - finish-power-tabs-60",
+    "variantId": "finish-power-tabs-60",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 49900,
+    "regularPricePiastres": 53000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - clorox-colors-950ml",
+    "variantId": "clorox-colors-950ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 5900,
+    "regularPricePiastres": 6300,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - cetris-multi-cleaner-1l",
+    "variantId": "cetris-multi-cleaner-1l",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 9900,
+    "regularPricePiastres": 11000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - white-compressed-toilet-6rolls",
+    "variantId": "white-compressed-toilet-6rolls",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 5900,
+    "regularPricePiastres": 6300,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - white-bubbles-toilet-6rolls",
+    "variantId": "white-bubbles-toilet-6rolls",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 5900,
+    "regularPricePiastres": 6300,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - white-bubbles-toilet-8rolls",
+    "variantId": "white-bubbles-toilet-8rolls",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 7800,
+    "regularPricePiastres": 8350,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - fine-fluffy-tissues-400x3",
+    "variantId": "fine-fluffy-tissues-400x3",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 4995,
+    "regularPricePiastres": 5500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - fine-prestige-tissues-500x3",
+    "variantId": "fine-prestige-tissues-500x3",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 7300,
+    "regularPricePiastres": 8000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - closeup-red-hot-100ml",
+    "variantId": "closeup-red-hot-100ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 4250,
+    "regularPricePiastres": 4800,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molfix-size1-60",
+    "variantId": "molfix-size1-60",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 31500,
+    "regularPricePiastres": 34000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molfix-size2-60",
+    "variantId": "molfix-size2-60",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 31500,
+    "regularPricePiastres": 34000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molfix-size3-56",
+    "variantId": "molfix-size3-56",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 36500,
+    "regularPricePiastres": 39900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molfix-size4-56",
+    "variantId": "molfix-size4-56",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 36500,
+    "regularPricePiastres": 39900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molfix-size5-56",
+    "variantId": "molfix-size5-56",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 41500,
+    "regularPricePiastres": 46500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - bebem-natural-size1-58",
+    "variantId": "bebem-natural-size1-58",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 26500,
+    "regularPricePiastres": 28800,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - bebem-natural-size2-58",
+    "variantId": "bebem-natural-size2-58",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 26500,
+    "regularPricePiastres": 28800,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - bebem-natural-size3-56",
+    "variantId": "bebem-natural-size3-56",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 32000,
+    "regularPricePiastres": 34500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - bebem-natural-size4-56",
+    "variantId": "bebem-natural-size4-56",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 32000,
+    "regularPricePiastres": 34500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - bebem-natural-size5-56",
+    "variantId": "bebem-natural-size5-56",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 36500,
+    "regularPricePiastres": 39500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molped-musk-long-24pads",
+    "variantId": "molped-musk-long-24pads",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 7450,
+    "regularPricePiastres": 8600,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molped-xlong-6pads",
+    "variantId": "molped-xlong-6pads",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2800,
+    "regularPricePiastres": 3250,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molped-ultra-long-7pads",
+    "variantId": "molped-ultra-long-7pads",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2800,
+    "regularPricePiastres": 3250,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molped-long-8pads",
+    "variantId": "molped-long-8pads",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2800,
+    "regularPricePiastres": 3250,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molped-long-16pads",
+    "variantId": "molped-long-16pads",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 5500,
+    "regularPricePiastres": 6250,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - molped-antibacterial-xlong-40pads",
+    "variantId": "molped-antibacterial-xlong-40pads",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 12750,
+    "regularPricePiastres": 13800,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - nesquik-chocolate-270g",
+    "variantId": "nesquik-chocolate-270g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 11500,
+    "regularPricePiastres": 13200,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - nescafe-gold-3in1-box-12x21g",
+    "variantId": "nescafe-gold-3in1-box-12x21g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 14500,
+    "regularPricePiastres": 16000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - harvest-tomato-paste-jar-320g",
+    "variantId": "harvest-tomato-paste-jar-320g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2700,
+    "priceType": "regular",
+    "observationDate": "2027-01-02",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - harvest-fava-400g",
+    "variantId": "harvest-fava-400g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 1750,
+    "priceType": "regular",
+    "observationDate": "2027-01-02",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - glade-concentrate-480ml",
+    "variantId": "glade-concentrate-480ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 3750,
+    "regularPricePiastres": 4200,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - feba-dish-liquid-lemon-4l",
+    "variantId": "feba-dish-liquid-lemon-4l",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 14900,
+    "regularPricePiastres": 19000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - feba-plus-dish-liquid-3kg",
+    "variantId": "feba-plus-dish-liquid-3kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 22000,
+    "regularPricePiastres": 24500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - oxi-powder-5kg",
+    "variantId": "oxi-powder-5kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 32000,
+    "regularPricePiastres": 33500,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - afia-sunflower-oil-700ml",
+    "variantId": "afia-sunflower-oil-700ml",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 8600,
+    "regularPricePiastres": 9250,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - almaleka-pasta-400g",
+    "variantId": "almaleka-pasta-400g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 1475,
+    "regularPricePiastres": 1700,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - al maleka macarona anwa3 1 kg",
+    "variantId": "al maleka macarona anwa3 1 kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 3450,
+    "regularPricePiastres": 3900,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - italiano-pasta-400g",
+    "variantId": "italiano-pasta-400g",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 2275,
+    "regularPricePiastres": 2600,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
+  },
+  {
+    "priceId": "aswaq-alqawas - yellow-lentils-1kg",
+    "variantId": "yellow-lentils-1kg",
+    "storeId": "aswaq-alqawas",
+    "pricePiastres": 4900,
+    "regularPricePiastres": 6000,
+    "priceType": "weekly_offer",
+    "observationDate": "2027-01-02",
+    "validUntil": "2027-01-09",
+    "sourceAr": "عروض الأسبوع - أسواق القواس من 2 حتى 9 يناير"
   }
 ]
