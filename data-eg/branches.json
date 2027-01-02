@@ -2448,8 +2448,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_damietta",
     "cityId": "newdamietta",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "دمياط الجديدة",
+    "addressEn": "New Damietta",
     "category": "cat_supermarket"
   },
   {
@@ -2459,8 +2459,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_alexandria",
     "cityId": "alexeast",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "السيوف شماعة: شارع السيوف | سموحة: شارع الشهيد محمود شكري عبد المنعم، داخل الملتقى مول | سيدي جابر: 10 شارع زكي رجب، عزبة سعد | وينجت: شارع إسحق نديم | شدس: 2 شارع الفتح، ناصية شارع بالي",
+    "addressEn": "El Seyouf Shamaa: Seyouf St. | Smouha: El Shaheed Mahmoud Shokry Abdel Moneim St., inside El Moltaka Mall | Sidi Gaber: 10 Zaki Ragab St., Ezbet Saad | Wingat: Ishaq Nadim St. | Schutz: 2 El Fath St., corner of Bally St.",
     "category": "cat_supermarket"
   },
   {
@@ -2470,8 +2470,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_alexandria",
     "cityId": "alexcenter",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "محرم بك: أبراج الثغر، طريق القاهرة الإسكندرية الزراعي، عزبة الرحمة",
+    "addressEn": "Moharam Bek: Al Thaghr Towers, Cairo-Alexandria Agricultural Rd., Ezbet El Rahma",
     "category": "cat_supermarket"
   },
   {
@@ -2481,8 +2481,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_alexandria",
     "cityId": "alexwest",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "الهانوفيل: طريق إسكندرية مطروح، داخل أليكس سيتي مول",
+    "addressEn": "Hanoville: Alexandria-Matrouh Rd., inside Alex City Mall",
     "category": "cat_supermarket"
   },
   {
@@ -2492,8 +2492,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_cairo",
     "cityId": "cairoeast",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "النزهة الجديدة: شارع جسر السويس، داخل النزهة سيتي سنتر | عين شمس: 41 شارع عين شمس | مدينة نصر: محور شينزو آبي، المنطقة الحرة | مصر الجديدة: شارع القدس الشريف | مدينة السلام: مشروع أهالينا 2 | مدينة السلام: شارع السادات، بجوار ماكرو | مدينة بدر: شارع الحرية، سيتي سنتر 2، داخل مول C3",
+    "addressEn": "New Nozha: Gesr El Suez St., inside Nozha City Center | Ain Shams: 41 Ain Shams St. | Nasr City: Shinzo Abe Axis, Free Zone | Heliopolis: El Quds El Sharif St. | El Salam: Ahalina 2 project | El Salam: El Sadat St., next to Makro | Badr City: El Horreya St., City Center 2, inside C3 Mall",
     "category": "cat_supermarket"
   },
   {
@@ -2503,8 +2503,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_cairo",
     "cityId": "cairocenter",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "الأزهر: 393 شارع بورسعيد، داخل مول وكالة الأزهر | الوايلي: 1001 شارع بورسعيد | العباسية: ميدان العباسية، داخل مول خان العباسية",
+    "addressEn": "El Azhar: 393 Port Said St., inside Al Azhar Agency Mall | El Waili: 1001 Port Said St. | Abbassia: Abbassia Sq., inside Khan El Abbassia Mall",
     "category": "cat_supermarket"
   },
   {
@@ -2514,8 +2514,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_cairo",
     "cityId": "cairosouth",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "المعادي: 55 كورنيش النيل | حلوان: 34 شارع أحمد أنسي، تقاطع شارع مصطفى فهمي | المقطم: شارع أحمد فؤاد نجم، الأسمرات، داخل دايموند هاب مول",
+    "addressEn": "Maadi: 55 Corniche El Nil | Helwan: 34 Ahmed Ansi St., at Mostafa Fahmy St. | Mokattam: Ahmed Fouad Negm St., El Asmarat, inside Diamond Hub Mall",
     "category": "cat_supermarket"
   },
   {
@@ -2525,8 +2525,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_cairo",
     "cityId": "caironorth",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "شبرا مصر: 15 شارع سنجر",
+    "addressEn": "Shubra Masr: 15 Singer St.",
     "category": "cat_supermarket"
   },
   {
@@ -2536,8 +2536,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_cairo",
     "cityId": "newcairo",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "القاهرة الجديدة: قطعة 37 شارع المستقبل، متفرع من محور جمال عبد الناصر، داخل ميجا مول",
+    "addressEn": "New Cairo: Plot 37, El Mostaqbal St., off Gamal Abdel Nasser Axis, inside Mega Mall",
     "category": "cat_supermarket"
   },
   {
@@ -2547,8 +2547,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_fayioum",
     "cityId": "fayioum",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "1 شارع كيمان فارس، داخل ميجا مول، وسط البلد، الفيوم",
+    "addressEn": "1 Keman Fares St., inside Mega Mall, Downtown, Fayoum",
     "category": "cat_supermarket"
   },
   {
@@ -2558,8 +2558,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_sharkia",
     "cityId": "zagazig",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "شارع اللواء علي عبد العزيز، برج نيو سيتي، الزقازيق",
+    "addressEn": "El Lwaa Ali Abdel Aziz St., New City Tower, Zagazig",
     "category": "cat_supermarket"
   },
   {
@@ -2569,8 +2569,8 @@
     "branchNameEn": "Supeco",
     "governorateId": "eg_beheira",
     "cityId": "damanhour",
-    "addressAr": "غير متاح",
-    "addressEn": "Not available",
+    "addressAr": "قطعة 1 شارع عبد السلام، دمنهور",
+    "addressEn": "Plot 1, Abdel Salam St., Damanhour",
     "category": "cat_supermarket"
   },
   {
@@ -2737,5 +2737,60 @@
     "addressAr": "دمياط الجديدة",
     "addressEn": "New Damietta",
     "category": "cat_butchers"
+  },
+  {
+    "branchId": "supecoegypt - eg_giza - gizanorth",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_giza",
+    "cityId": "gizanorth",
+    "addressAr": "إمبابة: 3 شارع ترعة السواحل، برج 2 | بشتيل: شارع المطار، داخل محطة بشتيل لقطارات الصعيد",
+    "addressEn": "Imbaba: 3 Teraet El Sawahil St., Tower 2 | Bashtil: El Matar St., inside Bashtil railway station",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_giza - gizawest",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_giza",
+    "cityId": "gizawest",
+    "addressAr": "6 أكتوبر: حي البشاير، داخل سنتر الياسمين | 6 أكتوبر: 55 شارع عباس العقاد",
+    "addressEn": "6th of October: El Bashayer District, inside Yasmine Center | 6th of October: 55 Abbas El Akkad St.",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_giza - gizasouth",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_giza",
+    "cityId": "gizasouth",
+    "addressAr": "العمرانية: شارع الدكتور محمد فؤاد",
+    "addressEn": "Omraneya: Dr. Mohamed Fouad St.",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_dakahlia - mamsoura",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_dakahlia",
+    "cityId": "mamsoura",
+    "addressAr": "شارع عبد السلام عارف، المنصورة",
+    "addressEn": "Abdel Salam Aref St., Mansoura",
+    "category": "cat_supermarket"
+  },
+  {
+    "branchId": "supecoegypt - eg_menoufia - shebinalkoum",
+    "storeId": "supecoegypt",
+    "branchNameAr": "سوبيكو",
+    "branchNameEn": "Supeco",
+    "governorateId": "eg_menoufia",
+    "cityId": "shebinalkoum",
+    "addressAr": "شارع صبري أبو علم، تقاطع شارع عاطف السادات، شبين الكوم",
+    "addressEn": "Sabry Abu Alam St., at Atef El Sadat St., Shebin El Kom",
+    "category": "cat_supermarket"
   }
 ]
